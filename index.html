@@ -1116,6 +1116,268 @@ body.immersion #immExit{display:block}
 .n1-conf ul { margin: 0; padding-left: 18px; font-size: 13px; line-height: 1.5; } .n1-conf li { margin: 4px 0; }
 .n1-srcs { font-size: 11.5px; color: #6f86a3; margin: 4px 0 14px; }
 
+/* =====================================================================================================
+   v8.0 — LE GUIDE : thème clair, bandeau des chapitres à gauche, une page par sous-chapitre
+   ===================================================================================================== */
+body.gd-on #topbar, body.gd-on #instructor, body.gd-on #toolbar, body.gd-on #miniMap { display: none !important; }
+body.gd-on { background: #f3f1ec; }
+#ess.gd { background: #f3f1ec; color: #1f2733; overflow: hidden; padding: 0; z-index: 12; top: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+#ess.gd button { font-family: inherit; color: inherit; }
+.gd-ic { width: 20px; height: 20px; display: inline-block; vertical-align: middle; -webkit-flex: none; flex: none; }
+.gd-ic.sm { width: 15px; height: 15px; }
+.gd-app { position: absolute; left: 0; top: 0; right: 0; bottom: 0; display: -webkit-flex; display: flex; }
+
+/* ---- bandeau gauche ---- */
+.gd-side { width: 272px; -webkit-flex: none; flex: none; background: #fbfaf7; border-right: 1px solid #e4e0d6; display: -webkit-flex; display: flex; -webkit-flex-direction: column; flex-direction: column; overflow-y: auto; -webkit-overflow-scrolling: touch; padding-top: env(safe-area-inset-top); }
+.gd-brand { display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; padding: 20px 18px 16px; border-bottom: 1px solid #ebe7de; }
+.gd-brand img { width: 42px; height: 42px; border-radius: 10px; margin-right: 12px; }
+.gd-brand b { display: block; font-size: 17px; letter-spacing: .06em; color: #18202b; } .gd-brand b i { font-style: normal; color: #8b93a1; font-weight: 600; }
+.gd-brand small { display: block; font-size: 11.5px; color: #7b8290; letter-spacing: .04em; margin-top: 1px; }
+.gd-nav { position: relative; padding: 14px 10px; -webkit-flex: 1; flex: 1; }
+.gd-nav:before { content: ''; position: absolute; left: 34px; top: 30px; bottom: 30px; width: 2px; background: #e6e2d8; }
+.gd-chw { position: relative; border-radius: 12px; margin-bottom: 4px; }
+.gd-chw.on { background: #fff; box-shadow: 0 1px 2px rgba(25,30,40,.06), 0 6px 18px rgba(25,30,40,.06); }
+.gd-chw.on:before { content: ''; position: absolute; left: -10px; top: 10px; bottom: 10px; width: 4px; border-radius: 0 4px 4px 0; background: var(--cc); }
+.gd-ch { display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; width: 100%; text-align: left; background: none; border: 0; padding: 10px 10px 10px 12px; border-radius: 12px; }
+.gd-ch:hover { background: rgba(0,0,0,.025); } .gd-chw.on .gd-ch:hover { background: none; }
+.gd-num { position: relative; z-index: 1; width: 28px; height: 28px; line-height: 26px; -webkit-flex: none; flex: none; text-align: center; border-radius: 50%; background: #fbfaf7; border: 2px solid #d6d1c6; color: #7b8290; font-weight: 800; font-size: 13px; margin-right: 12px; }
+.gd-num .gd-ic { margin-top: -3px; }
+.gd-chw.on .gd-num { background: var(--cc); border-color: var(--cc); color: #fff; }
+.gd-ct { -webkit-flex: 1; flex: 1; min-width: 0; } .gd-ct b { display: block; font-size: 14.5px; color: #2a323e; font-weight: 700; }
+.gd-ct small { display: block; font-size: 11.5px; color: #8a909b; margin-top: 1px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.gd-chw.on .gd-ct b { color: var(--cc); }
+.gd-chev { color: #a5abb5; font-size: 12px; margin-left: 6px; }
+.gd-subs { padding: 0 10px 10px 52px; }
+.gd-sub { display: block; width: 100%; text-align: left; background: none; border: 0; border-left: 2px solid #ebe7de; padding: 7px 10px; font-size: 13.5px; color: #4a5260; }
+.gd-sub:hover { color: #1f2733; } .gd-sub.on { border-left-color: var(--cc); color: var(--cc); font-weight: 700; background: #f6f4ef; border-radius: 0 8px 8px 0; }
+.gd-foot { border-top: 1px solid #ebe7de; padding: 12px 14px calc(12px + env(safe-area-inset-bottom)); }
+.gd-pilot { display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; width: 100%; text-align: left; background: #fff; border: 1px solid #e6e2d9; border-radius: 12px; padding: 7px 10px; }
+.gd-av { width: 36px; height: 36px; margin-right: 10px; border-radius: 50%; overflow: hidden; -webkit-flex: none; flex: none; }
+.gd-av svg { width: 36px; height: 36px; display: block; }
+.gd-pilot b { display: block; font-size: 14px; color: #1f2733; } .gd-pilot small { display: block; font-size: 11.5px; color: #7b8290; }
+.gd-tools { display: -webkit-flex; display: flex; -webkit-justify-content: space-between; justify-content: space-between; margin-top: 10px; }
+.gd-tools button { width: 40px; height: 36px; border-radius: 10px; border: 1px solid #e6e2d9; background: #fff; color: #4a5260 !important; }
+.gd-tools button:hover { color: #1f2733 !important; border-color: #cfc9bc; }
+.gd-ver { font-size: 11px; color: #a0a6b0; margin-top: 8px; text-align: center; }
+
+/* ---- page ---- */
+.gd-main { -webkit-flex: 1; flex: 1; min-width: 0; overflow-y: auto; -webkit-overflow-scrolling: touch; position: relative; }
+.gd-mbar { display: none; }
+.gd-scrim { display: none; }
+.gd-page { max-width: 1000px; margin: 0 auto; padding: 38px 44px 30px; padding-top: calc(38px + env(safe-area-inset-top)); }
+.gd-kick { font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--cc); }
+.gd-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--cc); margin-right: 8px; vertical-align: 1px; }
+.gd-head h1 { font-size: 32px; line-height: 1.15; margin: 8px 0 6px; color: #151c26; font-weight: 800; letter-spacing: -.01em; }
+.gd-lead { font-size: 16px; color: #5b6472; margin: 0 0 18px; line-height: 1.5; }
+.gd-tabs { display: none; }
+.gd-body { margin-top: 8px; }
+.gd-h2 { font-size: 13px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: #7b8290; margin: 30px 0 12px; }
+.gd-note { font-size: 12.5px; color: #8a909b; margin: 10px 0 0; line-height: 1.5; } .gd-note.top { margin: -4px 0 12px; }
+.gd-src { font-size: 12.5px; color: #8a909b; margin: 14px 0 0; }
+.gd-btn { display: inline-block; padding: 11px 18px; border-radius: 10px; border: 1px solid #d9d4c9; background: #fff; color: #1f2733 !important; font-size: 14.5px; font-weight: 700; margin: 0 8px 8px 0; cursor: pointer; }
+.gd-btn:hover { border-color: #bdb6a8; }
+.gd-btn.pri { background: var(--cc); border-color: var(--cc); color: #fff !important; box-shadow: 0 2px 8px rgba(0,0,0,.12); }
+.gd-btn.ghost { background: transparent; border-color: transparent; color: #4a5260 !important; padding: 8px 10px; font-weight: 600; }
+.gd-btn.ghost:hover { background: rgba(0,0,0,.04); }
+.gd-btn .gd-ic { width: 16px; height: 16px; margin: -2px 4px 0 0; }
+.gd-acts { margin-top: 16px; } .gd-acts.small { margin-top: 10px; } .gd-acts.small .gd-btn { padding: 8px 13px; font-size: 13.5px; }
+.gd-tool { background: #fff; border: 1px solid #e6e2d9; border-radius: 16px; padding: 22px 24px; box-shadow: 0 1px 2px rgba(25,30,40,.04), 0 8px 24px rgba(25,30,40,.05); }
+.gd-tool-h { display: -webkit-flex; display: flex; -webkit-align-items: flex-start; align-items: flex-start; }
+.gd-tool-h > div { -webkit-flex: 1; flex: 1; }
+.gd-tool-i { width: 48px; height: 48px; border-radius: 12px; background: var(--cc); color: #fff; display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; -webkit-justify-content: center; justify-content: center; margin-right: 16px; -webkit-flex: none; flex: none; }
+.gd-tool-i .gd-ic { width: 24px; height: 24px; }
+.gd-tool-h b { display: block; font-size: 19px; color: #151c26; } .gd-tool-h small { display: block; font-size: 14.5px; color: #5b6472; margin-top: 4px; line-height: 1.5; }
+.gd-ul { margin: 16px 0 0; padding: 0 0 0 20px; color: #3d4653; font-size: 14.5px; line-height: 1.6; } .gd-ul li { margin: 3px 0; }
+.gd-stars { font-size: 18px; color: #d8d2c4; letter-spacing: 2px; } .gd-stars i { font-style: normal; } .gd-stars i.on { color: #c99a17; }
+.gd-list { margin: 16px 0 0; padding: 0; list-style: none; counter-reset: gl; }
+.gd-list li { counter-increment: gl; position: relative; padding: 10px 0 10px 40px; border-top: 1px solid #efebe3; }
+.gd-list li:before { content: counter(gl); position: absolute; left: 0; top: 10px; width: 26px; height: 26px; line-height: 26px; text-align: center; border-radius: 50%; background: #f1eee7; color: #5b6472; font-weight: 800; font-size: 12.5px; }
+.gd-list b { display: block; font-size: 14.5px; color: #1f2733; } .gd-list small { display: block; font-size: 13px; color: #6b7280; margin-top: 2px; }
+
+/* étapes d'un flow chart PDP */
+.gd-steps { display: -webkit-flex; display: flex; position: relative; margin: 6px 0 4px; }
+.gd-steps:before { content: ''; position: absolute; left: 10%; right: 10%; top: 17px; height: 2px; background: #e2ddd2; }
+.gd-step { -webkit-flex: 1; flex: 1; text-align: center; padding: 0 6px; position: relative; }
+.gd-step-n { display: inline-block; width: 36px; height: 36px; line-height: 32px; border-radius: 50%; background: #fff; border: 2px solid var(--cc); color: var(--cc); font-weight: 800; font-size: 15px; position: relative; }
+.gd-step b { display: block; font-size: 14px; color: #1f2733; margin-top: 10px; } .gd-step small { display: block; font-size: 12.5px; color: #6b7280; margin-top: 3px; line-height: 1.4; }
+.gd-modes { display: -webkit-flex; display: flex; margin: 26px -6px 0; }
+.gd-mode { -webkit-flex: 1; flex: 1; margin: 0 6px; text-align: left; background: #fff; border: 1px solid #e6e2d9; border-radius: 14px; padding: 16px 18px; box-shadow: 0 1px 2px rgba(25,30,40,.04); }
+.gd-mode b { display: block; font-size: 16px; color: #151c26; } .gd-mode small { display: block; font-size: 13px; color: #6b7280; margin-top: 4px; line-height: 1.4; }
+.gd-mode.pri { border-color: var(--cc); box-shadow: inset 0 0 0 1px var(--cc); } .gd-mode.pri b { color: var(--cc); }
+.gd-mode:hover { border-color: var(--cc); }
+
+/* Flow 3D : les étapes */
+.gd-phases { list-style: none; margin: 0; padding: 0; display: -webkit-flex; display: flex; -webkit-flex-wrap: wrap; flex-wrap: wrap; margin: 0 -5px; }
+.gd-phases li { width: 33.333%; padding: 5px; box-sizing: border-box; }
+.gd-phases button { display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; width: 100%; height: 100%; text-align: left; background: #fff; border: 1px solid #e6e2d9; border-radius: 12px; padding: 11px 12px; }
+.gd-phases button:hover { border-color: var(--cc); }
+.gd-phases button.cur { border-color: var(--cc); box-shadow: inset 3px 0 0 var(--cc); }
+.gd-ph-n { width: 28px; height: 28px; line-height: 28px; text-align: center; border-radius: 8px; background: #f1eee7; color: #5b6472; font-weight: 800; font-size: 13px; margin-right: 10px; -webkit-flex: none; flex: none; }
+.gd-phases button.cur .gd-ph-n { background: var(--cc); color: #fff; }
+.gd-phases b { display: block; font-size: 14px; color: #1f2733; } .gd-phases small { display: block; font-size: 11.5px; color: #8a909b; margin-top: 1px; }
+
+/* chiffres clés, vols MEP */
+.gd-kpis { display: -webkit-flex; display: flex; -webkit-flex-wrap: wrap; flex-wrap: wrap; -webkit-align-items: center; align-items: center; background: #fff; border: 1px solid #e6e2d9; border-radius: 16px; padding: 16px 8px; margin: 16px 0; }
+.gd-kpis > div { -webkit-flex: 1 1 120px; flex: 1 1 120px; padding: 4px 16px; border-right: 1px solid #efebe3; }
+.gd-kpis > div:last-child { border-right: 0; }
+.gd-kpis b { display: block; font-size: 24px; color: #151c26; } .gd-kpis small { display: block; font-size: 12px; color: #7b8290; }
+.gd-kpis .gd-kpi-wide { -webkit-flex: 3 1 260px; flex: 3 1 260px; } .gd-kpis .gd-kpi-wide b { font-size: 16px; margin-top: 2px; }
+.gd-kpis .gd-kpi-act { -webkit-flex: 0 0 auto; flex: 0 0 auto; } .gd-kpis .gd-kpi-act .gd-btn { margin: 0; }
+.gd-sess { display: -webkit-flex; display: flex; -webkit-flex-wrap: wrap; flex-wrap: wrap; margin: 0 -6px; }
+.gd-ses { width: calc(50% - 12px); margin: 0 6px 12px; box-sizing: border-box; background: #fff; border: 1px solid #e6e2d9; border-radius: 14px; padding: 16px 18px; }
+.gd-ses.cur { border-color: var(--cc); box-shadow: inset 0 3px 0 var(--cc); }
+.gd-ses-h { display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; } .gd-ses-h > div { -webkit-flex: 1; flex: 1; }
+.gd-ses-n { font-size: 12px; font-weight: 800; letter-spacing: .06em; color: #fff; background: var(--cc); border-radius: 8px; padding: 5px 8px; margin-right: 12px; white-space: nowrap; }
+.gd-ses-h b { display: block; font-size: 15.5px; color: #151c26; } .gd-ses-h small { display: block; font-size: 12.5px; color: #7b8290; }
+.gd-pct { font-weight: 800; color: #3d4653; }
+.gd-bar { height: 6px; border-radius: 3px; background: #efebe3; overflow: hidden; margin: 10px 0 4px; } .gd-bar i { display: block; height: 100%; background: var(--cc); border-radius: 3px; }
+.gd-obj { font-size: 13px; color: #5b6472; line-height: 1.5; margin: 8px 0 0; }
+.gd-grid3 { display: -webkit-flex; display: flex; -webkit-flex-wrap: wrap; flex-wrap: wrap; margin: 0 -5px; }
+.gd-mini { width: calc(33.333% - 10px); margin: 0 5px 10px; text-align: left; background: #fff; border: 1px solid #e6e2d9; border-radius: 12px; padding: 12px 14px; }
+.gd-mini:hover { border-color: var(--cc); } .gd-mini:disabled { opacity: .5; }
+.gd-mini-n { float: right; font-size: 12px; font-weight: 800; color: #a0a6b0; }
+.gd-mini b { display: block; font-size: 14px; color: #1f2733; min-height: 36px; } .gd-mini small { font-size: 11.5px; color: #8a909b; }
+
+/* introduction */
+.gd-hero { display: -webkit-flex; display: flex; background: #fff; border: 1px solid #e6e2d9; border-radius: 18px; overflow: hidden; box-shadow: 0 1px 2px rgba(25,30,40,.04), 0 10px 30px rgba(25,30,40,.06); }
+.gd-photo { width: 42%; -webkit-flex: none; flex: none; background: #e9e5dc; }
+.gd-photo img { display: block; width: 100%; height: 100%; min-height: 260px; object-fit: cover; }
+.gd-word { -webkit-flex: 1; flex: 1; padding: 30px 34px; }
+.gd-word h1 { font-size: 38px; margin: 8px 0 16px; color: #151c26; letter-spacing: .02em; } .gd-word h1 span { color: #a0a6b0; font-weight: 600; font-size: 26px; }
+.gd-msg { font-size: 16.5px; line-height: 1.65; color: #2f3845; }
+.gd-sign { margin-top: 12px; font-style: italic; color: #5b6472; }
+.gd-ta, .gd-in { display: block; width: 100%; box-sizing: border-box; border: 1px solid #d9d4c9; border-radius: 10px; padding: 12px; font: 15.5px/1.55 -apple-system, Helvetica, Arial, sans-serif; color: #1f2733; background: #fcfbf8; margin-bottom: 8px; }
+.gd-word .gd-acts .gd-btn.ghost { padding-left: 0; margin-right: 14px; }
+.gd-word label.gd-btn { cursor: pointer; }
+.gd-resume { display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; width: 100%; text-align: left; margin-top: 16px; background: #fff; border: 1px solid #e6e2d9; border-left: 4px solid var(--cc); border-radius: 12px; padding: 14px 18px; }
+.gd-resume small { font-size: 12px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--cc); margin-right: 14px; }
+.gd-resume b { -webkit-flex: 1; flex: 1; font-size: 15px; color: #1f2733; } .gd-resume span { color: var(--cc); font-size: 20px; font-weight: 800; }
+.gd-toc { display: -webkit-flex; display: flex; -webkit-flex-wrap: wrap; flex-wrap: wrap; margin: 0 -6px; }
+.gd-tc { position: relative; width: calc(33.333% - 12px); margin: 0 6px 12px; text-align: left; background: #fff; border: 1px solid #e6e2d9; border-top: 3px solid var(--cc); border-radius: 14px; padding: 18px 18px 16px; box-sizing: border-box; }
+.gd-tc:hover { box-shadow: 0 8px 22px rgba(25,30,40,.08); }
+.gd-tc-n { position: absolute; right: 16px; top: 12px; font-size: 28px; font-weight: 800; color: #ece8df; }
+.gd-tc-i { display: inline-block; width: 38px; height: 38px; line-height: 44px; text-align: center; border-radius: 10px; background: var(--cc); color: #fff; }
+.gd-tc b { display: block; font-size: 16.5px; color: #151c26; margin-top: 12px; }
+.gd-tc small { display: block; font-size: 13px; color: #5b6472; margin-top: 4px; line-height: 1.45; }
+.gd-tc em { display: block; font-style: normal; font-size: 11.5px; color: #9aa0aa; margin-top: 10px; line-height: 1.45; }
+
+/* précédent / suivant */
+.gd-pager { display: -webkit-flex; display: flex; -webkit-justify-content: space-between; justify-content: space-between; margin-top: 40px; padding-top: 20px; border-top: 1px solid #e4e0d6; }
+.gd-pager button { max-width: 48%; text-align: left; background: #fff; border: 1px solid #e6e2d9; border-radius: 12px; padding: 12px 16px; }
+.gd-pager button.nx { text-align: right; margin-left: auto; } .gd-pager button:hover { border-color: var(--cc); }
+.gd-pager small { display: block; font-size: 12px; color: #8a909b; } .gd-pager b { display: block; font-size: 14.5px; color: #1f2733; margin-top: 2px; }
+
+/* ---- contenus existants, en clair ---- */
+#ess.gd .gd-legacy { color: #1f2733; }
+#ess.gd .btn { background: #fff; border: 1px solid #d9d4c9; color: #1f2733; font-weight: 700; border-radius: 10px; }
+#ess.gd .btn.primary { background: var(--cc); border-color: var(--cc); color: #fff; }
+#ess.gd .btn.danger { background: #b4323c; border-color: #b4323c; color: #fff; }
+#ess.gd .btn.link { background: none; border: 0; color: var(--cc); }
+#ess.gd .ess-src { background: #fbf6e8; border: 1px solid #ecdfbd; color: #6a5a32; }
+#ess.gd .ess-intro, #ess.gd .sc-note { color: #4a5260; }
+#ess.gd .doubt { background: #8a94a3; }
+#ess.gd .ess-card { background: #fff; border: 1px solid #e6e2d9; box-shadow: 0 1px 2px rgba(25,30,40,.04); border-radius: 14px; }
+#ess.gd .ess-card .ec-h { color: #151c26; }
+#ess.gd .ec-f { border-top: 1px solid #efebe3; } #ess.gd .ec-k { color: #4a5260; }
+#ess.gd .ess-card .ec-v b { color: #1f2733; } #ess.gd .ess-card .ec-v small { color: #7b8290; }
+#ess.gd .ec-v.hid b, #ess.gd .ec-v.hid small { color: transparent !important; background: #ece8df; }
+#ess.gd .ec-v.hid:after { color: #9aa0aa; }
+#ess.gd .i-btn { background: #fff; border-color: #b8c7d9; color: #2c5a87; } #ess.gd .i-btn.on { background: #2c5a87; color: #fff; }
+#ess.gd .ec-def { background: #f3f6fa; border: 1px solid #d8e2ee; color: #2b3a4b; }
+#ess.gd .asi-leg { color: #7b8290; } #ess.gd .asi-white { background: #fff; box-shadow: 0 0 0 1px #b8b2a5; }
+#ess.gd .caution { background: #fdf5e1; border: 1px solid #ecd9a3; color: #6a5112; } #ess.gd .caution b { color: #6a5112; }
+#ess.gd .feedback.ok { background: #e9f6ee; border-color: #9fd3b2; color: #1d5e37; }
+#ess.gd .feedback.err { background: #fbecec; border-color: #e3aeb1; color: #8a2630; }
+#ess.gd .feedback.info { background: #eef4fa; border-color: #bfd3e8; color: #23466b; }
+#ess.gd .toconfirm { background: #fdf0d8; color: #7a5200; }
+/* flow pas à pas (frise) */
+#ess.gd .tl:before { background: #e2ddd2; }
+#ess.gd .tl-dot { background: #fff; border-color: var(--cc); color: #1f2733; }
+#ess.gd .tl-card { background: #fff; border: 1px solid #e6e2d9; box-shadow: 0 1px 2px rgba(25,30,40,.04); }
+#ess.gd .tl-h b { color: #151c26; } #ess.gd .tl-h small, #ess.gd .tl-ref { color: #7b8290; }
+#ess.gd .fchip { background: #eef5f5; border-color: #bcd7da; color: #1d5b63; }
+#ess.gd .fchip.say { background: #fff6dc; border-color: #e6cf8d; color: #6b4e00; }
+#ess.gd .fchip.call { background: #f8e9f3; border-color: #ddaecd; color: #7a2a63; }
+#ess.gd .tl-chips .sep { color: #b5ae9f; }
+#ess.gd .ess-best { color: #a07800; } #ess.gd .ess-best.none { color: #9aa0aa; } #ess.gd .ess-stars { color: #c99a17; }
+#ess.gd .addb { background: #e5edf7; color: #2c5a87; }
+#ess.gd .kv { background: #e8f0f6; color: #1d3f5e; } #ess.gd .kv:before { color: #2c5a87; }
+/* tour avion */
+#ess.gd .wk-svg { border-color: #d9d4c9; }
+#ess.gd .wk-list button { background: #fff; border: 1px solid #e0dbd0; color: #3d4653; }
+#ess.gd .wk-list button.on { background: var(--cc); border-color: var(--cc); color: #fff; }
+/* briefing */
+#ess.gd .bf { color: #6b7280; } #ess.gd .bf input { background: #fff; border: 1px solid #d9d4c9; color: #1f2733; }
+#ess.gd .bf-card { border: 1px solid #e6dcc4; box-shadow: none; }
+/* class test */
+#ess.gd .ct-card { background: #fff; border: 1px solid #e6e2d9; }
+#ess.gd .ct-n { background: var(--cc); }
+#ess.gd .ct-o { background: #fbfaf7; border: 1px solid #e0dbd0; color: #1f2733; }
+#ess.gd .ct-o.good { background: #e9f6ee; border-color: #6fbf8c; color: #1d5e37; }
+#ess.gd .ct-o.bad { background: #fbecec; border-color: #d98c92; color: #8a2630; }
+#ess.gd .ct-src { color: #2c5a87; } #ess.gd .ct-meta, #ess.gd .hm-sub { color: #6b7280; } #ess.gd .hm-hello { color: #151c26; }
+#ess.gd .ct-prog { background: #ece8df; } #ess.gd .ct-prog i { background: var(--cc); }
+#ess.gd .gauge { background: #ece8df; } #ess.gd .gauge i { background: var(--cc); }
+/* mémoire cockpit */
+#ess.gd .mem-grid .btn { background: #fff; } #ess.gd .mem-grid .btn.primary { background: var(--cc); }
+/* panne N-1 */
+#ess.gd .n1-intro { background: #fdf5e1; border-color: #ecd9a3; color: #5f4a10; }
+#ess.gd .n1-chain span { background: #fff; border-color: #e0dbd0; color: #3d4653; } #ess.gd .n1-chain i { color: var(--cc); }
+#ess.gd .n1-n { background: var(--cc); color: #fff; }
+#ess.gd .n1-w { background: #fdf5e1; border-color: #ecd9a3; color: #6a5112; }
+#ess.gd .n1-doubt, #ess.gd .n1-src, #ess.gd .n1-s, #ess.gd .n1-srcs { color: #8a909b; }
+#ess.gd .n1-h { color: #a12a1f; }
+#ess.gd .n1-mem { background: #fff7f6; border-color: #e7b9b3; } #ess.gd .n1-mem .ec-h { color: #a12a1f; }
+#ess.gd .n1-l { border-top-color: #efebe3; } #ess.gd .n1-l b { color: var(--cc); }
+#ess.gd .n1-conf li { color: #3d4653; }
+
+/* ---- iPad portrait et téléphone ---- */
+@media (max-width: 1100px) {
+  .gd-page { padding: 30px 28px 26px; }
+  .gd-phases li { width: 50%; }
+  .gd-tc { width: calc(50% - 12px); }
+}
+@media (max-width: 860px) {
+  .gd-side { width: 240px; }
+  .gd-subs { padding-left: 46px; }
+  .gd-hero { display: block; } .gd-photo { width: 100%; } .gd-photo img { min-height: 0; max-height: 300px; }
+  .gd-mini { width: calc(50% - 10px); }
+  .gd-ses { width: calc(100% - 12px); }
+}
+@media (max-width: 760px) {
+  body.gd-on #ess { top: 0 !important; }
+  .gd-side { position: fixed; left: 0; top: 0; bottom: 0; width: 286px; z-index: 5; -webkit-transform: translateX(-102%); transform: translateX(-102%); -webkit-transition: -webkit-transform .22s ease; transition: transform .22s ease; box-shadow: 0 0 40px rgba(0,0,0,.2); }
+  .gd-app.drawer .gd-side { -webkit-transform: none; transform: none; }
+  .gd-app.drawer .gd-scrim { display: block; position: fixed; left: 0; top: 0; right: 0; bottom: 0; z-index: 4; background: rgba(20,24,31,.35); }
+  .gd-mbar { display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; position: -webkit-sticky; position: sticky; top: 0; z-index: 3; background: rgba(251,250,247,.96); border-bottom: 1px solid #e4e0d6; padding: 8px 12px; padding-top: calc(8px + env(safe-area-inset-top)); }
+  .gd-burger { width: 42px; height: 40px; border-radius: 10px; border: 1px solid #e0dbd0; background: #fff; margin-right: 12px; }
+  .gd-mb-t small { display: block; font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--cc); } .gd-mb-t b { display: block; font-size: 15.5px; color: #151c26; }
+  .gd-page { padding: 20px 16px 24px; }
+  .gd-head h1 { font-size: 25px; } .gd-lead { font-size: 14.5px; }
+  .gd-tabs { display: -webkit-flex; display: flex; overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 0 -16px 8px; padding: 0 16px 6px; }
+  .gd-tabs button { -webkit-flex: none; flex: none; background: #fff; border: 1px solid #e0dbd0; border-radius: 999px; padding: 7px 13px; margin-right: 8px; font-size: 13px; font-weight: 600; color: #4a5260; white-space: nowrap; }
+  .gd-tabs button i { font-style: normal; font-weight: 800; color: #a0a6b0; margin-right: 6px; }
+  .gd-tabs button.on { background: var(--cc); border-color: var(--cc); color: #fff; } .gd-tabs button.on i { color: rgba(255,255,255,.75); }
+  .gd-tool { padding: 18px; }
+  .gd-steps { display: block; } .gd-steps:before { display: none; }
+  .gd-step { display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; text-align: left; padding: 6px 0; }
+  .gd-step-n { width: 30px; height: 30px; line-height: 26px; font-size: 13px; margin-right: 12px; -webkit-flex: none; flex: none; }
+  .gd-step b { margin: 0 8px 0 0; white-space: nowrap; } .gd-step small { margin: 0; }
+  .gd-modes { display: block; margin: 18px 0 0; } .gd-mode { display: block; width: 100%; margin: 0 0 8px; }
+  .gd-phases li, .gd-tc, .gd-mini { width: 100%; } .gd-tc, .gd-mini { margin-left: 6px; margin-right: 6px; width: calc(100% - 12px); }
+  .gd-word { padding: 22px 20px; } .gd-word h1 { font-size: 30px; }
+  .gd-pager button { max-width: 49%; padding: 10px 12px; } .gd-pager b { font-size: 13px; }
+  #ess.gd .ess-card { width: calc(100% - 10px); }
+}
+.gd-tc, .gd-mini, .gd-mode { display: -webkit-flex; display: flex; -webkit-flex-direction: column; flex-direction: column; -webkit-align-items: flex-start; align-items: flex-start; -webkit-justify-content: flex-start; justify-content: flex-start; }
+.gd-mini .gd-bar { width: 100%; }
+.gd-tc-i .gd-ic { margin-top: -4px; }
+#ess.gd .play3 { background: var(--cc); color: #fff; box-shadow: 0 2px 10px rgba(0,0,0,.12); font-size: 18px; }
+#ess.gd .dash { background: #fff; border: 1px solid #e6e2d9; box-shadow: 0 1px 2px rgba(25,30,40,.04); }
+#ess.gd .dash-k { color: var(--cc); } #ess.gd .dash-v { color: #151c26; } #ess.gd .dash-main small, #ess.gd .dash-nums span { color: #7b8290; }
+#ess.gd .dash-nums b { color: #151c26; } #ess.gd .dash-err { color: #a12a1f; }
+
 </style>
 </head>
 <body>
@@ -1127,7 +1389,7 @@ body.immersion #immExit{display:block}
     </button>
     <div class="mode-chip" id="modeChip" style="display:none"></div>
     <div class="spacer"></div>
-    <button class="tb primary" id="btnHome"><span class="ico">✈︎</span><span class="lbl">Mon vol</span></button>
+    <button class="tb primary" id="btnHome" title="Revenir au guide"><span class="ico">☰</span><span class="lbl">Sommaire</span></button>
     <button class="tb" id="btnEss" title="Procédures complètes (OM-B, check-lists, PDP)"><span class="ico">📚</span><span class="lbl">Procédures complètes</span></button>
     <button class="tb" id="btnProfile"><span class="ico">●</span><span class="lbl" id="profileName">Pilote</span></button>
     <button class="tb icon" id="tbCloud" title="Ma sauvegarde">💾</button>
@@ -1184,7 +1446,7 @@ body.immersion #immExit{display:block}
 (function (root) {
   'use strict';
   var TF = root.TF = root.TF || {};
-  TF.VERSION = '7.4';
+  TF.VERSION = '8.0';
   TF.DATA = TF.DATA || {};
 
   /* ---------- Bus d'événements minimal ---------- */
@@ -11515,7 +11777,7 @@ TF.DATA.imcPng = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAIyCAYAAAAz
     h += '</div><div class="hm-row">';
     var lab = TF.DATA.phases.filter(function (x) { return x.lab; })[0], ls = (p.phases.g1000 || {}).stars || 0;
     h += '<button class="wide-card lab" data-act="phase" data-id="g1000"><span class="wc-ico">🖥</span><span><b>Atelier G1000</b><small>' + esc(lab.sub) + ' — Garmin Pilot\'s Guide</small></span>' + stars(ls) + '</button>';
-    h += '<button class="wide-card ess" data-act="ess"><span class="wc-ico">✈︎</span><span><b>Mon vol — l\'essentiel</b><small>Le flow et les procédures essentielles · l\'avion en chiffres · le tour avion</small></span></button>';
+    h += '<button class="wide-card ess" data-act="ess"><span class="wc-ico">✈︎</span><span><b>Le guide</b><small>Le flow et les procédures essentielles · l\'avion en chiffres · le tour avion</small></span></button>';
     h += '<button class="wide-card full" data-act="full"><span class="wc-ico">✈︎</span><span><b>Vol complet</b><small>Les 6 phases enchaînées, de la mise en route au parking</small></span></button>';
     h += '</div>';
     h += '<div class="hm-badges">' + Object.keys(TF.Profiles.BADGES).map(function (k) { var b = TF.Profiles.BADGES[k], has = p.badges.indexOf(k) >= 0; return '<span class="badge-i' + (has ? ' on' : '') + '" title="' + esc(b[1] + ' — ' + b[2]) + '">' + b[0] + '<small>' + esc(b[1]) + '</small></span>'; }).join('') + '</div>';
@@ -11584,7 +11846,7 @@ TF.DATA.imcPng = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAIyCAYAAAAz
   /* Panneau instructeur au repos */
   H.panelIdle = function () {
     return '<div class="idle-panel"><img src="assets/logo-192.png" alt=""><h3>Cockpit libre</h3><p>Manipule librement les commandes, touche les écrans pour lire les indications, tourne les boutons du G1000.</p>' +
-      '<button class="btn primary big block" data-act="home">✈︎ Mon vol</button><button class="btn block" data-act="reset">Réinitialiser le cockpit</button>' +
+      '<button class="btn primary big block" data-act="home">☰ Sommaire</button><button class="btn block" data-act="reset">Réinitialiser le cockpit</button>' +
       '<div class="sc-note" style="margin-top:12px">Astuce : pince ou molette pour zoomer · ⌂ vue générale · 🔍 contrôle une position sans la modifier.</div></div>';
   };
   H.panelActs = function () {
@@ -11638,51 +11900,21 @@ TF.DATA.imcPng = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAIyCAYAAAAz
     n1: { sp: 'ground', i: '🔥', s: 'Panne N-1', t: 'Panne moteur N-1', d: 'Fiche résumé : pied, puissance, traînées, identifier, confirmer, sécuriser, check-list, suite du vol.' }
   };
   var TABS = ['flow', 'mem', 'n1', 'brief', 'test', 'avion', 'tour'];
-  function spacesHtml() {
-    function tile(k, body) { var p = SP[k]; return '<div class="sp-tile sp-' + k + '" style="border-top-color:' + p.c + '"><div class="sp-h"><span class="sp-i" style="background:' + p.c + '">' + p.i + '</span><div><b>' + esc(p.t) + '</b><small>' + esc(p.d) + '</small></div></div><div class="sp-b">' + body + '</div></div>'; }
-    function big(act, cls, t, d, extra) { return '<button class="sp-big ' + cls + '" data-act="' + act + '"' + (extra || '') + '><b>' + t + '</b><small>' + d + '</small></button>'; }
-    function chip(k) { var t = TAB[k]; return '<button class="sp-chip' + (E.tab === k ? ' on' : '') + '" data-act="tab" data-v="' + k + '" data-sp="1">' + t.i + ' ' + esc(t.t) + '</button>'; }
-    // v7.1 : le FLOW 3D (s'entraîner au sol) devient la partie principale de l'application
-    var fk = 0; try { fk = +(root.localStorage.getItem('tiffanir.f3flight.k') || 0); } catch (e) { }
-    var h0 = '<div class="f3-main"><div class="f3m-h"><span class="f3m-i">✈</span><div><b>FLOW 3D — APPRENDRE EN REGARDANT</b><small>Visualise le vol, mémorise les actions, maîtrise ton DA42. Tout en anglais, étape par étape.</small></div></div>' +
-      '<div class="f3m-b"><div class="f3m-go f3m-fl"><button class="f3m-main" data-act="f3flight"><b>▶ VOL COMPLET</b><small>' + (fk ? 'Reprendre à l\'étape ' + (fk + 1) : 'De la préparation cabine à la coupure moteurs') + '</small></button>' +
-      '<span class="f3m-sub"><button data-act="f3start">⏮ Du début</button><button data-act="f3pick">☰ Choisir une étape</button></span></div>' +
-      '<button class="f3m-go alt" data-act="flow3d"><b>📐 FLOW CHARTS PDP</b><small>Approche 3D · tour de piste · test ECU — regarder, manipuler, de mémoire</small></button></div></div>';
-    E._f3main = h0;
-    var h = '<div class="sp-grid">';
-    h += tile('fly', big('trip', 'mh-trip', '🛫 VOL IFR LFBU ⇄ LFBL', 'Roulage, radio AFIS, décollage, montée, ILS à Limoges, retour et atterrissage') + '<div class="sp-row">' + '<button class="sp-chip mh-free" data-act="free">🎮 COCKPIT LIBRE</button></div>');
-    h += tile('prep', big('mepmap', 'mh-mep', '✈ MES VOLS MEP', 'Prépare chaque vol, réussis les missions, arrive prêt devant ton instructeur') + '<div class="sp-row">' + chip('brief') + chip('test') + '</div>');
-    h += tile('ground', '<div class="sp-row">' + '<button class="sp-chip' + (E.tab === 'flow' ? ' on' : '') + '" data-act="flowfolder">📁 Le flow détaillé</button>' + chip('mem') + chip('n1') + '<button class="sp-chip" data-act="home">📖 Procédures complètes</button></div>');
-    h += tile('learn', big('ifr', 'mh-ifr', '📚 L\'IFR POUR LES NULS', 'Les bases de l\'IFR expliquées simplement') + big('reclear', 'mh-rc', '🎓 RE-CLEAR — RÉVISION ATPL', 'Mission du jour, 13 matières, simulation de sélection compagnie, points faibles') + '<div class="sp-row">' + chip('avion') + chip('tour') + '</div>');
-    return h + '</div>';
-  }
-  // v7.1 : l'ancien « Le flow » est rangé dans un dossier, ouvert seulement pour aller dans le détail
-  function folderHtml() {
-    if (!E.flowOpen) return '<button class="ess-folder" data-act="flowfolder"><span class="ef-i">📁</span><span><b>Le flow détaillé</b><small>Notes de cours + OM-B, bloc par bloc, en 4 niveaux (Découvrir · Apprendre · Mémoriser · Examen). À ouvrir pour aller dans le détail — l\'entraînement principal est le FLOW 3D ci-dessus.</small></span><span class="ef-o">Ouvrir ▸</span></button>';
-    return '<div class="ess-folder open"><span class="ef-i">📂</span><span><b>Le flow détaillé</b></span><button class="btn sm" data-act="flowclose">Refermer le dossier ▴</button></div>' + flowHtml();
-  }
-  // garde la rubrique ouverte à l'écran (au lieu de remonter en haut de la page)
-  function toSection() { var sc = K.$('essSec'), el2 = K.$('ess'); if (sc && el2) el2.scrollTop = Math.max(0, sc.offsetTop - 10); }
+  // v8.0 : l'accueil est le guide chapitré (js/ui/guide.js). E.show(onglet) ouvre le sous-chapitre correspondant ;
+  // le contenu de l'onglet est rendu par E.tabHtml() dans la page du guide, avec les actions E.tabActs().
+  function toSection() { }
   E.show = function (tab) {
     if (tab) E.tab = tab;
-    TF.Home.hide(); if (TF.Reclear) TF.Reclear.close(); if (TF.Flow3D) TF.Flow3D.close(true); if (TF.Ifr) TF.Ifr.close(); if (TF.Mep) TF.Mep.abort(); if (TF.Trip) { TF.Trip.abort(); TF.Trip.hide(); }
-    var el = K.$('ess'), h = '<div class="hm-in">';
-    if (E.tab === 'test') {
-      // Class test : page dédiée, sans les espaces de l'accueil
-      h += '<div class="ct-top"><button class="btn" data-act="ctback">← Retour</button><b>📝 Class test</b><span></span></div>' + testHtml() + '</div>';
-    } else {
-    var tiles = spacesHtml(); h += TF.Mep ? TF.Mep.heroHtml(tiles, E._f3main) : E._f3main + tiles;
-    var T = TAB[E.tab] || TAB.flow;
-    h += '<div class="ess-sec" id="essSec"><div class="ess-sec-h" style="border-color:' + SP[T.sp].c + '"><span class="ess-sec-k" style="color:' + SP[T.sp].c + '">' + SP[T.sp].i + ' ' + esc(SP[T.sp].t) + '</span><b>' + T.i + ' ' + esc(T.t) + '</b><small>' + esc(T.d) + '</small></div>';
-    h += '<div class="ess-tabs">' + TABS.map(function (k) { var t = TAB[k];
-      return '<button data-act="tab" data-v="' + k + '" class="' + (E.tab === k ? 'on' : '') + '" style="' + (E.tab === k ? 'background:' + SP[t.sp].c : '') + '">' + t.i + ' ' + esc(t.s) + '</button>'; }).join('') + '</div>';
-    h += E.tab === 'mem' ? memHtml() : E.tab === 'avion' ? ficheHtml() : E.tab === 'n1' ? n1Html() : E.tab === 'tour' ? walkHtml() : E.tab === 'test' ? testHtml() : E.tab === 'brief' ? briefHtml() : folderHtml();
-    h += '</div><div class="hm-foot"><button data-act="voices">🗣 Voix de l\'instructeur</button><button data-act="cloud">👥 Équipe, classement et sauvegarde</button><span class="hm-ver">version ' + TF.VERSION + '</span></div>';
-    h += '</div>';
-    }
-    var keep = E._shown === E.tab && E.visible() ? el.scrollTop : 0; E._shown = E.tab;
-    el.innerHTML = K.plain(h); el.classList.remove('hidden'); el.scrollTop = keep;
-    K.bindActs(el, {
+    if (TF.Guide) TF.Guide.openTab(tab);
+  };
+  E.tabHtml = function (tab) {
+    E.tab = tab;
+    var h = tab === 'mem' ? memHtml() : tab === 'avion' ? ficheHtml() : tab === 'n1' ? n1Html() : tab === 'tour' ? walkHtml() : tab === 'test' ? testHtml() : tab === 'brief' ? briefHtml() : flowHtml();
+    return K.plain(h);
+  };
+  E.tabActs = function () {
+    var el = K.$('ess');
+    return {
       home: function () { E.close(); TF.Home.show(); },
       ifr: function () { E.close(); TF.Ifr.show('home'); },
       reclear: function () { E.close(); TF.Reclear.show(); },
@@ -11708,7 +11940,7 @@ TF.DATA.imcPng = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAIyCAYAAAAz
         E.ct = { list: only === 'wrong' && E.ct ? E.ct.wrong.slice() : CT.map(function (q) { return q.n; }), i: 0, ok: 0, wrong: [], picked: null }; E.show('test'); },
       ctpick: function (b) { if (!E.ct || E.ct.picked) return; var q = ctQ(E.ct.list[E.ct.i]), v = b.getAttribute('data-v'); E.ct.picked = v;
         if (v === q.ans) { E.ct.ok++; K.sound.ok(); TF.Profiles.addXp(1); } else { E.ct.wrong.push(q.n); K.sound.err(); } E.show('test'); },
-      ctnext: function () { E.ct.i++; E.ct.picked = null; E.show('test'); var el = K.$('ess'); el.scrollTop = 0; },
+      ctnext: function () { E.ct.i++; E.ct.picked = null; E.show('test'); var m = K.$('gdMain'); if (m) m.scrollTop = 0; },
       ctquit: function () { E.ct = null; E.show('test'); },
       ctlist: function () { E.ctList = !E.ctList; E.show('test'); },
       free: function () { E.close(); ses().idle(); },
@@ -11734,9 +11966,9 @@ TF.DATA.imcPng = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAIyCAYAAAAz
       keyonly: function () { E.keyOnly = !E.keyOnly; E.show('tour'); },
       walkplay: function () { walkPlay(); },
       walkstop: function () { E.walkGen = (E.walkGen || 0) + 1; V.stop(); E.show('tour'); }
-    });
+    };
   };
-  E.close = function () { K.$('ess').classList.add('hidden'); E.walkGen = (E.walkGen || 0) + 1; E._shown = null; };
+  E.close = function () { K.$('ess').classList.add('hidden'); if (document.body.classList.contains('gd-on')) { document.body.classList.remove('gd-on'); var a = TF.app; if (a && a.view && a.view.resize) { a.view.resize(); setTimeout(function () { a.view.resize(); }, 30); } } E.walkGen = (E.walkGen || 0) + 1; E._shown = null; };
   E.visible = function () { return !K.$('ess').classList.contains('hidden'); };
 
   function srcBanner() {
@@ -12574,7 +12806,7 @@ TF.DATA.imcPng = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAIyCAYAAAAz
       if (S.finished && S.mode === 'try' && Object.keys(S.log).length) h += '<button class="btn block" data-act="replayerr">🔁 Rejouer mes erreurs (' + Object.keys(S.log).length + ')</button>';
       if (S.mode === 'try') h += '<button class="btn block" data-act="demo">▶ Revoir le balayage</button>';
     }
-    h += '<button class="btn link" data-act="back">↩ Retour à Mon vol</button>';
+    h += '<button class="btn link" data-act="back">↩ Retour au guide</button>';
     bdy.innerHTML = K.plain(h);
     K.centerCurrent(bdy.querySelector('.clc-list'), bdy.querySelector('.clc-row.cur'));
     var acts = ses().demoActs();
@@ -12831,7 +13063,7 @@ TF.DATA.imcPng = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAIyCAYAAAAz
     var errIdx = R.missed.map(function (x) { return x.it.i; }).concat(R.errors.map(function (r) { return r.b; })).filter(function (v, i, a) { return a.indexOf(v) === i; }).sort(function (a, c) { return a - c; });
     h += '<div class="obs-acts">' + (errIdx.length ? '<button class="btn primary" data-act="oerr">🔁 Rejouer mes erreurs (' + errIdx.length + ')</button>' : '') +
       '<button class="btn" data-act="oredo">↺ Nouvelle tentative</button>' + (nxt ? '<button class="btn' + (errIdx.length ? '' : ' primary') + '" data-act="onext">' + nxt.icon + ' Procédure suivante : ' + esc(nxt.title) + '</button>' : '') +
-      '<button class="btn" data-act="ovoice">🔊 Débriefing vocal : ' + (obsVoiceOn() ? 'oui' : 'non') + '</button><button class="btn link" data-act="oback">↩ Retour à Mon vol</button></div>';
+      '<button class="btn" data-act="ovoice">🔊 Débriefing vocal : ' + (obsVoiceOn() ? 'oui' : 'non') + '</button><button class="btn link" data-act="oback">↩ Retour au guide</button></div>';
     if (R.status === 'ended') h += '<div class="sc-note">La procédure n\'est pas validée tant que des items obligatoires restent non réalisés.</div>';
     bdy.innerHTML = K.plain(h);
     var lvl = S.level;
@@ -15242,7 +15474,7 @@ TF.DATA.imcPng = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAIyCAYAAAAz
     h += '<div class="f3-bar" id="f3bar"></div>';
     var e = el(); e.innerHTML = K.plain(h);
     K.bindActs(e.querySelector('.f3-head'), {
-      quit: function () { if (R && R.mode === 'memory' && !R.finished && R.t > 3) { finish(true); return; } F.close(); F.show(); },
+      quit: function () { if (R && R.mode === 'memory' && !R.finished && R.t > 3) { finish(true); return; } F.close(); TF.Ess.show(); },
       pip: function () { setLayout(R.layout === 'pip' ? 'full' : 'pip'); }
     });
   }
@@ -15393,7 +15625,7 @@ TF.DATA.imcPng = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAIyCAYAAAAz
       again: function () { F.open(f0.id, R.mode, { flow: f0, preview: pv }); },
       tolearn: function () { F.open(f0.id, 'learn', { flow: f0, preview: pv }); },
       tomem: function () { F.open(f0.id, 'memory', { flow: f0, preview: pv }); },
-      menu: function () { F.close(); F.show(); },
+      menu: function () { F.close(); TF.Ess.show(); },
       self: function (b) { var i = +b.getAttribute('data-i'); R.res[i].selfOk = b.checked; updScore(d); }
     });
     Array.prototype.forEach.call(d.querySelectorAll('input[data-act="self"]'), function (x) { x.onchange = function () { R.res[+x.getAttribute('data-i')].selfOk = x.checked; updScore(d); }; });
@@ -15740,7 +15972,7 @@ TF.DATA.imcPng = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAIyCAYAAAAz
     K.bindActs(e, {
       menu: function () { phaseMenu(); },
       start0: function () { go(0, true); },
-      quit: function () { FF.stop(); TF.Flow3D.close(); TF.Flow3D.show(); },
+      quit: function () { FF.stop(); TF.Flow3D.close(); TF.Ess.show(); },
       big: function () { R.big = !R.big; K.$('f3w3d').classList.toggle('big', R.big); },
       fview: function (b) { R.view = b.getAttribute('data-v'); views(); },
       back: function () { go(R.k - 1); }, next: function () { next(); }, show: function () { showMe(); },
@@ -16380,6 +16612,353 @@ TF.DATA.imcPng = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAIyCAYAAAAz
       TF.Board.extraRow = function (p) { var o = prev ? prev(p) || {} : {}; var s = R.summary(p); if (s) o.rc = s; return o; };
     }
   };
+})(this);
+
+</script>
+<script>/* js/ui/guide.js */
+/* TIFFAN'IR 8.0 — Le guide : la page d'accueil devient un manuel clair, chapitré, avec un bandeau de chapitres à gauche.
+ * 0 Introduction · 1 L'avion · 2 Le flow · 3 Les circuits de piste · 4 Le Garmin 1000 · 5 Les vols MEP · 6 Pré-test et test IFR.
+ * Le guide s'affiche dans #ess (thème clair). Les outils immersifs (cockpit, Flow 3D, vol IFR, missions MEP, IFR pour les nuls,
+ * RE-CLEAR, procédures complètes) s'ouvrent en plein écran et reviennent au chapitre d'où on les a lancés.
+ * Les contenus de l'ancien « Mon vol » (fiche avion, tour avion, flow pas à pas, briefing, mémoire, class test, panne N-1)
+ * sont rendus par TF.Ess (essentiel.js) dans la page du sous-chapitre.
+ */
+(function (root) {
+  'use strict';
+  var TF = root.TF, K = TF.UI, esc = TF.util.esc;
+  var G = TF.Guide = {};
+  var LS_ROUTE = 'tiffanir.guide.route', LS_MSG = 'tiffanir.intro.msg', LS_SIGN = 'tiffanir.intro.sign', LS_PHOTO = 'tiffanir.intro.photo';
+
+  /* Icônes (traits) */
+  var IC = {
+    intro: '<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>',
+    avion: '<path d="M21 15.5v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V8.5l-8 5v2l8-2.5V18l-2 1.5V21l3.5-1 3.5 1v-1.5L13 18v-5z"/>',
+    flow: '<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/>',
+    circ: '<rect x="3" y="7" width="18" height="10" rx="5"/><path d="M8 12h8"/><path d="M14 10l2 2-2 2"/>',
+    g1000: '<rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/><circle cx="12" cy="10.5" r="3"/>',
+    mep: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/>',
+    ifr: '<path d="M12 3v18"/><path d="M5 21l5-18M19 21l-5-18"/><path d="M9 15h6"/>',
+    menu: '<path d="M4 7h16M4 12h16M4 17h16"/>',
+    team: '<circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.2c3 .2 5.5 2.6 5.5 5.8"/>',
+    voice: '<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>',
+    full: '<path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/>',
+    sound: '<path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/>',
+    src: '<path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/>',
+    play: '<path d="M7 5l12 7-12 7z"/>',
+    photo: '<rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/>',
+    edit: '<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/>'
+  };
+  function ico(k, cls) { return '<svg class="gd-ic ' + (cls || '') + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' + (IC[k] || '') + '</svg>'; }
+
+  /* ---------------------------------------------------------------- Plan ---------------------------------------------------------------- */
+  var CH = [
+    { id: 'intro', n: 0, t: 'Introduction', s: 'Le mot d\'accueil', c: '#5a6474',
+      subs: [{ id: 'home', t: 'Bienvenue' }] },
+    { id: 'avion', n: 1, t: 'L\'avion', s: 'Le DA42 VI et le tour avion', c: '#2c5a87',
+      lead: 'Connaître sa machine : les chiffres à savoir, la visite prévol et le cockpit.',
+      subs: [{ id: 'fiche', t: 'Le DA42 en chiffres', tab: 'avion', d: 'Vitesses, limitations, moteurs, carburant, train.' },
+        { id: 'tour', t: 'Le tour avion', tab: 'tour', d: 'La visite prévol, point par point (OM-B).' },
+        { id: 'cockpit', t: 'Le cockpit', d: 'Manipuler librement toutes les commandes.' }] },
+    { id: 'flow', n: 2, t: 'Le flow', s: 'De la mise en route au décollage', c: '#1d6b74',
+      lead: 'Les actions et les check-lists, de l\'arrivée à l\'avion jusqu\'au décollage.',
+      subs: [{ id: 'f3d', t: 'Flow 3D', d: 'Le vol complet, étape par étape, en 3D.' },
+        { id: 'pas', t: 'Le flow pas à pas', tab: 'flow', d: 'Chaque bloc en 4 niveaux : découvrir, apprendre, mémoriser, examen.' },
+        { id: 'ecu', t: 'Test ECU', d: 'Le test au point d\'arrêt, en 3D.' },
+        { id: 'brief', t: 'Briefing départ', tab: 'brief', d: 'Le briefing à dire à voix haute.' },
+        { id: 'mem', t: 'Mémoire cockpit', tab: 'mem', d: 'Retrouver les commandes de mémoire.' },
+        { id: 'proc', t: 'Procédures complètes', d: 'La référence OM-B exhaustive, phase par phase.' }] },
+    { id: 'circ', n: 3, t: 'Les circuits de piste', s: 'Tour de piste et panne moteur', c: '#3a7449',
+      lead: 'Le tour de piste standard du PDP, puis la panne moteur et le circuit N-1.',
+      subs: [{ id: 'std', t: 'Tour de piste standard', d: 'Flow chart PDP, en 3D.' },
+        { id: 'n1', t: 'Panne moteur N-1', tab: 'n1', d: 'Fiche résumé : actions, check-list, circuit N-1.' }] },
+    { id: 'g1000', n: 4, t: 'Le Garmin 1000', s: 'Atelier et usage en IFR', c: '#5a4a86',
+      lead: 'Les manipulations de base du G1000 NXi, puis son usage en IFR.',
+      subs: [{ id: 'lab', t: 'Atelier G1000', d: 'Six exercices dans le cockpit.' },
+        { id: 'ifr', t: 'Le G1000 en IFR', d: 'CDI, modes AFCS, procédures.' }] },
+    { id: 'mep', n: 5, t: 'Les vols MEP', s: 'Missions et class test', c: '#a1561c',
+      lead: 'Préparer chaque vol MEP : les missions à réussir, puis le class test.',
+      subs: [{ id: 'vols', t: 'Mes vols MEP', d: 'MEP 01 à 05 et le skill test.' },
+        { id: 'test', t: 'Class test MEP', tab: 'test', d: 'Les 40 questions, avec correction sourcée.' }] },
+    { id: 'ifr', n: 6, t: 'Pré-test et test IFR', s: 'Vol IFR, ILS et théorie', c: '#8a2d3b',
+      lead: 'Se préparer au test IFR : un vol complet, l\'approche ILS et la théorie.',
+      subs: [{ id: 'trip', t: 'Vol IFR LFBU ⇄ LFBL', d: 'Roulage, départ, ILS à Limoges, retour.' },
+        { id: 'ils', t: 'Approche ILS', d: 'Flow chart PDP 3D approach, en 3D.' },
+        { id: 'nuls', t: 'L\'IFR pour les nuls', d: 'La réglementation et les réflexes IFR.' },
+        { id: 'atpl', t: 'Révision ATPL', d: 'RE-CLEAR : mission du jour, matières, sélection.' }] }
+  ];
+  var TAB2 = { avion: 'avion/fiche', tour: 'avion/tour', flow: 'flow/pas', brief: 'flow/brief', mem: 'flow/mem', n1: 'circ/n1', test: 'mep/test' };
+  G.chapters = CH;
+  function chap(id) { for (var i = 0; i < CH.length; i++) if (CH[i].id === id) return CH[i]; return CH[0]; }
+  function sub(c, id) { for (var i = 0; i < c.subs.length; i++) if (c.subs[i].id === id) return c.subs[i]; return c.subs[0]; }
+  function seq() { var a = []; CH.forEach(function (c) { c.subs.forEach(function (s) { a.push(c.id + '/' + s.id); }); }); return a; }
+  function ls(k, v) { try { if (v === undefined) return root.localStorage.getItem(k); if (v === null) root.localStorage.removeItem(k); else root.localStorage.setItem(k, v); } catch (e) { return null; } return null; }
+
+  G.route = (function () { var r = ls(LS_ROUTE); return r && /^[a-z0-9]+\/[a-z0-9]+$/.test(r) ? r : 'intro/home'; })();
+  G.drawer = false;
+
+  /* ---------------------------------------------------------------- Ouverture ---------------------------------------------------------------- */
+  function el() { return K.$('ess'); }
+  function closeOthers() {
+    if (TF.Home) TF.Home.hide(); if (TF.Reclear) TF.Reclear.close(); if (TF.Flow3D) TF.Flow3D.close(true); if (TF.Ifr) TF.Ifr.close();
+    if (TF.Mep) TF.Mep.abort(); if (TF.Trip) { TF.Trip.abort(); TF.Trip.hide(); }
+  }
+  G.show = function (route) {
+    if (route) { var p = route.split('/'), c = chap(p[0]); G.route = c.id + '/' + sub(c, p[1]).id; }
+    ls(LS_ROUTE, G.route);
+    closeOthers();
+    var e = el(), same = G._shown === G.route && G.visible(), m = K.$('gdMain'), keep = same && m ? m.scrollTop : 0;
+    e.className = 'gd'; document.body.classList.add('gd-on');
+    e.innerHTML = layout();
+    bind(e);
+    m = K.$('gdMain'); if (m) m.scrollTop = keep;
+    G._shown = G.route;
+    if (TF.app && TF.app.view && TF.app.view.resize) setTimeout(function () { TF.app.view.resize(); }, 30);
+  };
+  G.openTab = function (tab) { G.show(TAB2[tab] || G.route); };
+  G.visible = function () { var e = el(); return !!(e && !e.classList.contains('hidden') && e.classList.contains('gd')); };
+  G.hide = function () { document.body.classList.remove('gd-on'); };
+  /* « Lancer un outil » : quitter le guide (il reviendra au même chapitre) */
+  function leave() { if (TF.Ess) TF.Ess.close(); G.hide(); }
+
+  /* ---------------------------------------------------------------- Mise en page ---------------------------------------------------------------- */
+  function pilot() {
+    var p = TF.Profiles.current(); if (!p) return '<button class="gd-pilot" data-act="pilot"><b>Choisir mon pilote</b></button>';
+    var L = TF.Profiles.level(p);
+    return '<button class="gd-pilot" data-act="pilot" title="Mon profil et ma progression">' + (TF.Avatars ? '<span class="gd-av">' + TF.Avatars.svg(p.id, 36) + '</span>' : '') +
+      '<span><b>' + esc(p.name) + '</b><small>' + esc(L.name) + ' · ' + (p.xp || 0) + ' XP</small></span></button>';
+  }
+  function sideHtml() {
+    var cur = G.route.split('/'), h = '<div class="gd-brand"><img src="assets/logo-192.png" alt=""><span><b>TIFFAN\'IR <i>(ME)</i></b><small>DA42 VI · CPL / IR ME</small></span></div>';
+    h += '<nav class="gd-nav">';
+    CH.forEach(function (c) {
+      var on = c.id === cur[0];
+      h += '<div class="gd-chw' + (on ? ' on' : '') + '" style="--cc:' + c.c + '">';
+      h += '<button class="gd-ch" data-act="ch" data-v="' + c.id + '"><span class="gd-num">' + (c.n ? c.n : ico('intro', 'sm')) + '</span><span class="gd-ct"><b>' + esc(c.t) + '</b><small>' + esc(c.s) + '</small></span>' +
+        (c.subs.length > 1 ? '<span class="gd-chev">' + (on ? '▾' : '▸') + '</span>' : '') + '</button>';
+      if (on && c.subs.length > 1) h += '<div class="gd-subs">' + c.subs.map(function (s) {
+        return '<button class="gd-sub' + (s.id === cur[1] ? ' on' : '') + '" data-act="go" data-v="' + c.id + '/' + s.id + '">' + esc(s.t) + '</button>'; }).join('') + '</div>';
+      h += '</div>';
+    });
+    h += '</nav><div class="gd-foot">' + pilot() + '<div class="gd-tools">' +
+      '<button data-act="team" title="Équipe, classement et sauvegarde">' + ico('team') + '</button>' +
+      '<button data-act="voices" title="Voix de l\'instructeur">' + ico('voice') + '</button>' +
+      '<button data-act="sound" title="Son">' + ico('sound') + '</button>' +
+      '<button data-act="full" title="Plein écran">' + ico('full') + '</button>' +
+      '<button data-act="docs" title="Sources et points à confirmer">' + ico('src') + '</button></div>' +
+      '<div class="gd-ver">Version ' + esc(TF.VERSION) + '</div></div>';
+    return h;
+  }
+  function layout() {
+    var r = G.route.split('/'), c = chap(r[0]), s = sub(c, r[1]), all = seq(), i = all.indexOf(G.route);
+    var h = '<div class="gd-app' + (G.drawer ? ' drawer' : '') + '" style="--cc:' + c.c + '">';
+    h += '<aside class="gd-side" id="gdSide">' + sideHtml() + '</aside><div class="gd-scrim" data-act="drawer"></div>';
+    h += '<main class="gd-main" id="gdMain">';
+    h += '<div class="gd-mbar"><button class="gd-burger" data-act="drawer" title="Chapitres">' + ico('menu') + '</button><span class="gd-mb-t"><small>' + (c.n ? 'Chapitre ' + c.n : 'TIFFAN\'IR') + '</small><b>' + esc(c.t) + '</b></span></div>';
+    h += '<div class="gd-page">';
+    if (c.id !== 'intro') {
+      h += '<header class="gd-head"><div class="gd-kick"><span class="gd-dot"></span>Chapitre ' + c.n + ' · ' + esc(c.t) + '</div><h1>' + esc(s.t) + '</h1>' + (s.d ? '<p class="gd-lead">' + esc(s.d) + '</p>' : '') + '</header>';
+      if (c.subs.length > 1) h += '<div class="gd-tabs">' + c.subs.map(function (x, k) { return '<button class="' + (x.id === s.id ? 'on' : '') + '" data-act="go" data-v="' + c.id + '/' + x.id + '"><i>' + (k + 1) + '</i>' + esc(x.t) + '</button>'; }).join('') + '</div>';
+    }
+    h += '<section class="gd-body gd-' + c.id + '-' + s.id + '">' + page(c, s) + '</section>';
+    // suite logique : précédent / suivant
+    var prv = i > 0 ? all[i - 1] : null, nxt = i < all.length - 1 ? all[i + 1] : null;
+    function lab(rt) { var p = rt.split('/'), cc = chap(p[0]), ss = sub(cc, p[1]); return (cc.id !== c.id ? esc(cc.t) + ' · ' : '') + esc(ss.t); }
+    h += '<nav class="gd-pager">' + (prv ? '<button data-act="go" data-v="' + prv + '"><small>← Précédent</small><b>' + lab(prv) + '</b></button>' : '<span></span>') +
+      (nxt ? '<button class="nx" data-act="go" data-v="' + nxt + '"><small>Suivant →</small><b>' + lab(nxt) + '</b></button>' : '<span></span>') + '</nav>';
+    h += '</div></main></div>';
+    return h;
+  }
+
+  /* ---------------------------------------------------------------- Briques ---------------------------------------------------------------- */
+  // carte « outil » : ouvre un module plein écran
+  function tool(o) {
+    return '<div class="gd-tool"><div class="gd-tool-h"><span class="gd-tool-i">' + ico(o.icon || 'play') + '</span><div><b>' + esc(o.t) + '</b><small>' + esc(o.d) + '</small></div></div>' +
+      (o.list ? '<ul class="gd-ul">' + o.list.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' : '') +
+      '<div class="gd-acts">' + o.acts.map(function (a, k) { return '<button class="gd-btn' + (k === 0 ? ' pri' : '') + '" data-act="' + a[0] + '"' + (a[2] ? ' data-v="' + a[2] + '"' : '') + '>' + esc(a[1]) + '</button>'; }).join('') + '</div>' +
+      (o.note ? '<p class="gd-note">' + esc(o.note) + '</p>' : '') + '</div>';
+  }
+  // les 5 temps d'un flow chart PDP (Flow 3D) + les 3 façons de le travailler
+  function flowChart(id, srcTxt) {
+    var fl = TF.Flow3D && TF.Flow3D.flowById(id); if (!fl) return '';
+    var h = '<div class="gd-steps">' + fl.waypoints.map(function (w, k) {
+      return '<div class="gd-step"><span class="gd-step-n">' + (k + 1) + '</span><b>' + esc(w.t.charAt(0) + w.t.slice(1).toLowerCase()) + '</b><small>' + esc(w.d) + '</small></div>'; }).join('') + '</div>';
+    h += '<div class="gd-modes">' + [['watch', 'Regarder', 'L\'animation montre et dit chaque action.'], ['learn', 'S\'entraîner', 'Tu fais les actions, avec des indices.'], ['memory', 'De mémoire', 'Sans aide, puis débriefing.']].map(function (m, k) {
+      return '<button class="gd-mode' + (k === 0 ? ' pri' : '') + '" data-act="f3open" data-id="' + id + '" data-m="' + m[0] + '"><b>' + m[1] + '</b><small>' + m[2] + '</small></button>'; }).join('') + '</div>';
+    h += '<p class="gd-src">Source : ' + esc(srcTxt || (fl.ref.doc + ' p.' + fl.ref.p)) + ' · animation en anglais, avec la voix.' + (fl.field ? ' ' + esc(fl.field) + '.' : '') + '</p>';
+    return h;
+  }
+  function legacy(tab) { return '<div class="gd-legacy">' + TF.Ess.tabHtml(tab) + '</div>'; }
+
+  /* ---------------------------------------------------------------- Pages ---------------------------------------------------------------- */
+  function page(c, s) {
+    if (s.tab) return legacy(s.tab);
+    var k = c.id + '/' + s.id;
+    switch (k) {
+      case 'intro/home': return introHtml();
+      case 'avion/cockpit': return tool({ icon: 'avion', t: 'Cockpit libre', d: 'Toutes les commandes du DA42 VI, sans scénario.', list: ['Touche une commande pour la manipuler, un écran pour lire ses indications.', 'Tourne les boutons du G1000 (molette ou glisser).', 'Pince ou molette pour zoomer · ⌂ revient à la vue générale.'], acts: [['free', 'Ouvrir le cockpit']] });
+      case 'flow/f3d': return f3dHtml();
+      case 'flow/ecu': return flowChart('runup');
+      case 'flow/proc': return tool({ icon: 'flow', t: 'Procédures complètes', d: 'Chaque item OM-B, les check-lists et les annonces PDP, phase par phase.', list: ['Trois niveaux : Découvrir, S\'entraîner, De mémoire.', 'Étoiles, XP et bilan par phase.', 'Le vol complet enchaîné, de la mise en route au parking.'], acts: [['proc', 'Ouvrir les procédures']] });
+      case 'circ/std': return flowChart('circuit');
+      case 'g1000/lab': return labHtml();
+      case 'g1000/ifr': return tool({ icon: 'g1000', t: 'Le G1000 en IFR', d: 'Chapitre 8 de « L\'IFR pour les nuls » : fiches, mini-jeu, examen, et essais dans le cockpit.', list: ['CDI : GPS → VOR1/LOC1 → VOR2/LOC2.', 'Bandeau AFCS : modes armés et actifs.', 'PROC : activer une approche, Vector-to-Final.'], acts: [['ifrch', 'Ouvrir le chapitre G1000', 'g1000']] });
+      case 'mep/vols': return mepHtml();
+      case 'ifr/trip': return tool({ icon: 'ifr', t: 'Vol IFR LFBU ⇄ LFBL', d: 'Un vol complet au FMS et au pilote automatique, avec la radio.', list: ['Roulage et radio AFIS à Angoulême, piste 28, intersection E.', 'Départ, croisière, ILS à Limoges, remise de gaz.', 'Retour et atterrissage à Angoulême.'], acts: [['trip', 'Préparer le vol']], note: 'Aides du simulateur : les données de navigation ne sont pas utilisables en vol réel.' });
+      case 'ifr/ils': return flowChart('app3d');
+      case 'ifr/nuls': return nulsHtml();
+      case 'ifr/atpl': return atplHtml();
+    }
+    return '';
+  }
+
+  function introHtml() {
+    var msg = ls(LS_MSG), sign = ls(LS_SIGN), photo = ls(LS_PHOTO), p = TF.Profiles.current();
+    if (msg === null) msg = 'Bienvenue dans TIFFAN\'IR. Tout ce qu\'il faut pour préparer la qualification sur DA42 est rangé ici dans l\'ordre : l\'avion, le flow, les circuits de piste, le Garmin 1000, les vols MEP, puis le test IFR.\n\nAvance chapitre par chapitre, ou va directement à ce qui t\'intéresse dans le bandeau de gauche.';
+    var h = '<div class="gd-hero' + (photo ? ' has-photo' : '') + '">';
+    if (photo) h += '<div class="gd-photo"><img src="' + photo + '" alt="Photo d\'accueil"></div>';
+    h += '<div class="gd-word"><div class="gd-kick"><span class="gd-dot"></span>' + (p ? 'Bonjour ' + esc(p.name) : 'Bienvenue') + '</div><h1>TIFFAN\'IR <span>(ME)</span></h1>';
+    if (G.editing) {
+      h += '<textarea id="gdMsg" class="gd-ta" rows="7" maxlength="1500">' + esc(msg) + '</textarea><input id="gdSign" class="gd-in" maxlength="80" placeholder="Signature (facultatif)" value="' + esc(sign || '') + '">' +
+        '<div class="gd-acts"><button class="gd-btn pri" data-act="msgsave">Enregistrer</button><button class="gd-btn" data-act="msgcancel">Annuler</button><button class="gd-btn ghost" data-act="msgreset">Texte d\'origine</button></div>';
+    } else {
+      h += '<div class="gd-msg">' + esc(msg).split('\n').join('<br>') + '</div>' + (sign ? '<div class="gd-sign">— ' + esc(sign) + '</div>' : '');
+      h += '<div class="gd-acts small"><button class="gd-btn ghost" data-act="msgedit">' + ico('edit') + ' Modifier le mot</button><label class="gd-btn ghost">' + ico('photo') + (photo ? ' Changer la photo' : ' Ajouter une photo') + '<input type="file" accept="image/*" id="gdPhoto" hidden></label>' +
+        (photo ? '<button class="gd-btn ghost" data-act="photodel">Retirer la photo</button>' : '') + '</div>';
+    }
+    h += '</div></div>';
+    // la reprise
+    var last = ls('tiffanir.guide.last');
+    if (last && last !== 'intro/home') { var lp = last.split('/'), lc = chap(lp[0]), lsb = sub(lc, lp[1]);
+      h += '<button class="gd-resume" data-act="go" data-v="' + lc.id + '/' + lsb.id + '" style="--cc:' + lc.c + '"><small>Reprendre</small><b>Chapitre ' + lc.n + ' · ' + esc(lc.t) + ' — ' + esc(lsb.t) + '</b><span>→</span></button>'; }
+    // le sommaire
+    h += '<h2 class="gd-h2">Le parcours</h2><div class="gd-toc">' + CH.filter(function (c) { return c.n; }).map(function (c) {
+      return '<button class="gd-tc" data-act="ch" data-v="' + c.id + '" style="--cc:' + c.c + '"><span class="gd-tc-n">' + c.n + '</span><span class="gd-tc-i">' + ico(c.id) + '</span><b>' + esc(c.t) + '</b><small>' + esc(c.lead) + '</small>' +
+        '<em>' + c.subs.map(function (s) { return esc(s.t); }).join(' · ') + '</em></button>'; }).join('') + '</div>';
+    h += '<p class="gd-note">Le mot et la photo sont enregistrés sur cet appareil uniquement.</p>';
+    return h;
+  }
+  function f3dHtml() {
+    var FF = TF.Flow3D && TF.Flow3D.flight; if (!FF) return '';
+    var fk = 0; try { fk = +(root.localStorage.getItem('tiffanir.f3flight.k') || 0); } catch (e) { }
+    var b = FF.build(), cur = 0; b.phases.forEach(function (ph, k) { if (fk >= ph.first) cur = k; });
+    var h = '<div class="gd-tool gd-f3"><div class="gd-tool-h"><span class="gd-tool-i">' + ico('play') + '</span><div><b>Le vol complet en 3D</b><small>De la préparation cabine à la coupure des moteurs : l\'essentiel de chaque étape, les actions en cabine (dont les sélections G1000), les valeurs clés, en anglais avec la voix. On passe à l\'étape suivante quand on veut.</small></div></div>' +
+      '<div class="gd-acts">' + (fk ? '<button class="gd-btn pri" data-act="f3flight">Reprendre à l\'étape ' + (fk + 1) + '</button><button class="gd-btn" data-act="f3start">Recommencer du début</button>' : '<button class="gd-btn pri" data-act="f3start">Commencer</button>') + '</div></div>';
+    h += '<h2 class="gd-h2">Les étapes</h2><p class="gd-note top">Touche une étape pour la voir directement.</p><ol class="gd-phases">' + b.phases.map(function (ph, k) {
+      var bl = ph.block;
+      return '<li><button class="' + (fk && k === cur ? 'cur' : '') + '" data-act="f3at" data-v="' + ph.first + '"><span class="gd-ph-n">' + (k + 1) + '</span><span><b>' + esc(bl.title) + '</b><small>' + esc(ph.title) + ' · ' + ph.n + ' action' + (ph.n > 1 ? 's' : '') + '</small></span></button></li>';
+    }).join('') + '</ol>';
+    return h;
+  }
+  function labHtml() {
+    var ph = TF.DATA.phases.filter(function (x) { return x.id === 'g1000'; })[0], p = TF.Profiles.current(), st = p && p.phases && p.phases.g1000 ? p.phases.g1000.stars || 0 : 0;
+    if (!ph) return '';
+    var h = '<div class="gd-tool"><div class="gd-tool-h"><span class="gd-tool-i">' + ico('g1000') + '</span><div><b>Atelier G1000</b><small>Six manipulations de base dans le cockpit, d\'après le Garmin Pilot\'s Guide. Trois niveaux : Découvrir, S\'entraîner, De mémoire.</small></div>' +
+      '<span class="gd-stars">' + [0, 1, 2].map(function (i) { return '<i class="' + (i < st ? 'on' : '') + '">★</i>'; }).join('') + '</span></div>';
+    h += '<ol class="gd-list">' + ph.items.map(function (it) { var pr = TF.ProcEngine.procById(it.proc); return pr ? '<li><b>' + esc(pr.title) + '</b><small>' + esc(pr.fullTitle) + (pr.ref && pr.ref.page ? ' · Garmin p.' + pr.ref.page : '') + '</small></li>' : ''; }).join('') + '</ol>';
+    return h + '<div class="gd-acts"><button class="gd-btn pri" data-act="lab">Commencer l\'atelier</button></div></div>';
+  }
+  function mepHtml() {
+    var MP = TF.Mep; if (!MP || !TF.DATA.mep) return '';
+    var D = TF.DATA.mep, nx = MP.nextMission(), tot = MP.totalMastery();
+    var h = '<div class="gd-kpis"><div><b>' + tot + ' %</b><small>Progression MEP</small></div><div class="gd-kpi-wide"><small>Prochaine mission</small><b>' + (nx ? esc(D.sessions.filter(function (s) { return s.id === nx.sid; })[0].n + ' — ' + D.missions[nx.mid].title) : 'Toutes faites') + '</b></div>' +
+      '<div class="gd-kpi-act"><button class="gd-btn pri" data-act="mepresume">Reprendre</button></div></div>';
+    h += '<div class="gd-sess">' + D.sessions.map(function (s) {
+      var m = s.id === 'skill' ? null : MP.sessionMastery(s.id), cur = nx && nx.sid === s.id;
+      var obj = s.understands.concat(s.expertise, s.proficient).slice(0, 3);
+      return '<div class="gd-ses' + (cur ? ' cur' : '') + '"><div class="gd-ses-h"><span class="gd-ses-n">' + esc(s.n) + '</span><div><b>' + esc(s.title) + '</b><small>' + esc(s.dur) + ' · ' + s.missions.length + ' mission' + (s.missions.length > 1 ? 's' : '') + '</small></div>' +
+        (m != null ? '<span class="gd-pct">' + m + ' %</span>' : '') + '</div>' + (m != null ? '<div class="gd-bar"><i style="width:' + m + '%"></i></div>' : '') +
+        (obj.length ? '<p class="gd-obj">' + obj.map(esc).join(' · ') + '</p>' : '') +
+        '<div class="gd-acts small"><button class="gd-btn" data-act="mepses" data-v="' + s.id + '">Voir les missions</button>' + (s.id !== 'skill' ? '<button class="gd-btn" data-act="mepprep" data-v="' + s.id + '">Préparer ce vol</button>' : '') + '</div></div>';
+    }).join('') + '</div>';
+    h += '<div class="gd-acts"><button class="gd-btn" data-act="mepready">Prêt pour mon prochain vol</button><button class="gd-btn" data-act="mepcomp">Mes compétences</button><button class="gd-btn" data-act="mepmap">Toutes les missions</button></div>';
+    return h;
+  }
+  function nulsHtml() {
+    var D = TF.DATA.ifr, h = tool({ icon: 'ifr', t: 'L\'IFR pour les nuls', d: 'Toute la réglementation utile et les bons réflexes IFR, sans prise de tête : leçons, mini-jeux, examens.', acts: [['ifr', 'Ouvrir le module'], ['ifrdose', 'Ma dose d\'IFR — 3 min']] });
+    if (D && D.chapters) h += '<h2 class="gd-h2">Les chapitres</h2><div class="gd-grid3">' + D.chapters.map(function (c) {
+      var m = c.on && TF.Ifr ? TF.Ifr.mastery(c.id) : 0;
+      return '<button class="gd-mini" data-act="ifrch" data-v="' + c.id + '"' + (c.on ? '' : ' disabled') + '><span class="gd-mini-n">' + c.n + '</span><b>' + esc(c.title) + '</b><div class="gd-bar"><i style="width:' + m + '%"></i></div><small>Maîtrise ' + m + ' %</small></button>'; }).join('') + '</div>';
+    return h;
+  }
+  function atplHtml() {
+    var s = TF.Reclear && TF.Reclear.summary(TF.Profiles.current());
+    var h = tool({ icon: 'mep', t: 'RE-CLEAR — remise à niveau ATPL', d: 'Mission du jour, 13 matières avec fiches, simulation de sélection compagnie chronométrée, points faibles.', acts: [['reclear', 'Ouvrir RE-CLEAR']],
+      note: 'Outil pédagogique privé, non approuvé par l\'EASA, sans lien avec l\'ECQB.' });
+    if (s) h += '<div class="gd-kpis"><div><b>' + s.xp + '</b><small>XP RE-CLEAR</small></div><div><b>' + s.streak + '</b><small>jours de série</small></div><div><b>' + (s.acc === null ? '—' : Math.round(s.acc) + ' %') + '</b><small>réussite</small></div><div><b>' + s.sessions + '</b><small>sessions</small></div></div>';
+    return h;
+  }
+
+  /* ---------------------------------------------------------------- Photo d'accueil ---------------------------------------------------------------- */
+  function loadPhoto(file) {
+    if (!file || !/^image\//.test(file.type)) { K.toast('Choisis une image.', 'warn'); return; }
+    var fr = new FileReader();
+    fr.onload = function () {
+      var img = new Image();
+      img.onload = function () {
+        var max = 1400, w = img.width, h = img.height, k = Math.min(1, max / Math.max(w, h));
+        var cv = document.createElement('canvas'); cv.width = Math.round(w * k); cv.height = Math.round(h * k);
+        cv.getContext('2d').drawImage(img, 0, 0, cv.width, cv.height);
+        var data = cv.toDataURL('image/jpeg', 0.82);
+        try { root.localStorage.setItem(LS_PHOTO, data); K.toast('Photo enregistrée sur cet appareil', 'ok'); }
+        catch (e) { K.toast('Photo trop lourde pour être enregistrée sur cet appareil.', 'warn'); }
+        G.show();
+      };
+      img.onerror = function () { K.toast('Image illisible.', 'warn'); };
+      img.src = fr.result;
+    };
+    fr.readAsDataURL(file);
+  }
+
+  /* ---------------------------------------------------------------- Actions ---------------------------------------------------------------- */
+  function bind(e) {
+    var acts = {
+      ch: function (b) { var c = chap(b.getAttribute('data-v')); G.drawer = false; go(c.id + '/' + c.subs[0].id); },
+      go: function (b) { G.drawer = false; go(b.getAttribute('data-v')); },
+      drawer: function () { G.drawer = !G.drawer; var a = e.querySelector('.gd-app'); if (a) a.classList.toggle('drawer', G.drawer); },
+      pilot: function () { TF.Screens.profile(); },
+      team: function () { if (TF.Cloud) TF.Cloud.openPanel(); },
+      voices: function () { TF.Screens.voices(); },
+      docs: function () { TF.Screens.docs(); },
+      sound: function () { var s = K.$('btnSound'); if (s) s.click(); },
+      full: function () { var s = K.$('btnFull'); if (s) s.click(); },
+      // introduction
+      msgedit: function () { G.editing = true; G.show(); var t = K.$('gdMsg'); if (t) t.focus(); },
+      msgcancel: function () { G.editing = false; G.show(); },
+      msgsave: function () { var t = K.$('gdMsg'), s = K.$('gdSign'); ls(LS_MSG, t ? t.value.replace(/\s+$/, '') : ''); ls(LS_SIGN, s && s.value.trim() ? s.value.trim() : null); G.editing = false; G.show(); K.toast('Mot d\'accueil enregistré', 'ok'); },
+      msgreset: function () { ls(LS_MSG, null); ls(LS_SIGN, null); G.editing = false; G.show(); },
+      photodel: function () { ls(LS_PHOTO, null); G.show(); },
+      // outils plein écran
+      free: function () { leave(); TF.app.modes.idle(); },
+      proc: function () { leave(); TF.Home.show(); },
+      lab: function () { TF.Home.pickLevel('g1000'); },
+      f3flight: function () { leave(); TF.Flow3D.flight.open(); },
+      f3start: function () { leave(); TF.Flow3D.flight.open(0); },
+      f3at: function (b) { leave(); TF.Flow3D.flight.open(+b.getAttribute('data-v')); },
+      f3open: function (b) { leave(); TF.Flow3D.open(b.getAttribute('data-id'), b.getAttribute('data-m')); },
+      trip: function () { leave(); TF.Trip.show(); },
+      ifr: function () { leave(); TF.Ifr.show('home'); },
+      ifrdose: function () { leave(); TF.Ifr.show('home'); var d = K.$('ifr') && K.$('ifr').querySelector('[data-act="dose"]'); if (d) d.click(); },
+      ifrch: function (b) { leave(); TF.Ifr.show('ch:' + b.getAttribute('data-v')); },
+      reclear: function () { leave(); TF.Reclear.show(); },
+      mepresume: function () { leave(); TF.Mep.resume(); },
+      mepmap: function () { leave(); TF.Mep.show('map'); },
+      mepses: function (b) { leave(); TF.Mep.show('s:' + b.getAttribute('data-v')); },
+      mepprep: function (b) { leave(); TF.Mep.show('prep'); },
+      mepready: function () { leave(); TF.Mep.show('ready'); },
+      mepcomp: function () { leave(); TF.Mep.show('comp'); }
+    };
+    // contenus de l'ancien « Mon vol » (fiche, tour avion, flow, briefing, mémoire, class test, N-1)
+    if (TF.Ess && TF.Ess.tabActs) { var la = TF.Ess.tabActs(); for (var k in la) if (!acts[k]) acts[k] = la[k]; }
+    K.bindActs(e, acts);
+    var ph = K.$('gdPhoto'); if (ph) ph.onchange = function () { if (ph.files && ph.files[0]) loadPhoto(ph.files[0]); };
+    if (TF.Ess && TF.Ess.afterTab) TF.Ess.afterTab(e);
+  }
+  function go(rt) {
+    G.show(rt);
+    if (G.route !== 'intro/home') ls('tiffanir.guide.last', G.route);
+    var m = K.$('gdMain'); if (m) m.scrollTop = 0;
+  }
+  G.go = go;
 })(this);
 
 </script>
