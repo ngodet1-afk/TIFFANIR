@@ -1378,6 +1378,74 @@ body.gd-on { background: #f3f1ec; }
 #ess.gd .dash-k { color: var(--cc); } #ess.gd .dash-v { color: #151c26; } #ess.gd .dash-main small, #ess.gd .dash-nums span { color: #7b8290; }
 #ess.gd .dash-nums b { color: #151c26; } #ess.gd .dash-err { color: #a12a1f; }
 
+/* ======================= v8.1 — Entraîneur TOEIC (chapitre 7) ======================= */
+.to-duo { display: -webkit-flex; display: flex; margin: 0 -6px; }
+.to-duo > .gd-tool { -webkit-flex: 1; flex: 1; margin: 0 6px; }
+.to-duo .gd-tool-i { font-size: 20px; font-weight: 800; }
+.to-parts { display: -webkit-flex; display: flex; -webkit-flex-wrap: wrap; flex-wrap: wrap; margin: 0 -5px; }
+.to-part { display: -webkit-flex; display: flex; -webkit-align-items: flex-start; align-items: flex-start; width: calc(50% - 10px); margin: 0 5px 10px; box-sizing: border-box; text-align: left; background: #fff; border: 1px solid #e6e2d9; border-radius: 14px; padding: 14px 16px; }
+button.to-part:hover { border-color: var(--cc); }
+.to-parts.small .to-part { width: calc(33.333% - 10px); padding: 12px; }
+.to-pn { display: inline-block; width: 30px; height: 30px; line-height: 30px; text-align: center; border-radius: 8px; color: #fff; font-weight: 800; font-size: 14px; margin-right: 12px; -webkit-flex: none; flex: none; }
+.to-pn.L { background: #2c5a87; } .to-pn.R { background: #8a6a1f; }
+.to-pt { -webkit-flex: 1; flex: 1; min-width: 0; } .to-pt small { display: block; font-size: 11.5px; color: #8a909b; font-weight: 700; letter-spacing: .04em; }
+.to-pt b { display: block; font-size: 15px; color: #151c26; margin-top: 1px; } .to-pt em { display: block; font-style: normal; font-size: 12.5px; color: #6b7280; margin-top: 3px; line-height: 1.4; }
+.to-pt i { display: block; font-style: normal; font-size: 11.5px; color: #8a909b; }
+.to-voice { margin: 6px 0 0; font-size: 13px; color: #5b6472; background: #fff; border: 1px solid #e6e2d9; border-radius: 12px; padding: 10px 14px; }
+.to-voice b { color: #1f2733; margin-right: 6px; }
+.to-pill { border: 1px solid #d9d4c9; background: #fff; border-radius: 999px; padding: 4px 11px; margin-left: 6px; font-size: 12.5px; font-weight: 700; color: #4a5260 !important; }
+.to-pill.on { background: var(--cc); border-color: var(--cc); color: #fff !important; }
+.to-fmt { display: -webkit-flex; display: flex; margin: 0 -6px; }
+.to-sec { -webkit-flex: 1; flex: 1; margin: 0 6px; background: #fff; border: 1px solid #e6e2d9; border-radius: 14px; padding: 14px 16px; }
+.to-sec > b { font-size: 16px; color: #151c26; } .to-sec > small { margin-left: 8px; font-size: 12.5px; color: #7b8290; }
+.to-sec table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 13.5px; }
+.to-sec td { padding: 6px 0; border-top: 1px solid #efebe3; color: #3d4653; } .to-sec td:first-child { width: 70px; color: #8a909b; } .to-sec td:last-child { text-align: right; font-weight: 700; }
+/* séance */
+.to-top { display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; -webkit-flex-wrap: wrap; flex-wrap: wrap; margin-bottom: 8px; }
+.to-lab { font-weight: 800; color: var(--cc); margin-right: 12px; } .to-prog { font-size: 13px; color: #6b7280; -webkit-flex: 1; flex: 1; }
+.to-clock { font-weight: 800; font-size: 16px; color: #1f2733; margin-right: 6px; font-variant-numeric: tabular-nums; }
+.to-top .gd-btn { margin: 0; }
+.to-bar { display: -webkit-flex; display: flex; margin: 0 -2px 14px; } .to-bar i { -webkit-flex: 1; flex: 1; height: 5px; border-radius: 3px; background: #e6e2d9; margin: 0 2px; }
+.to-bar i.done { background: var(--cc); } .to-bar i.cur { background: #c9a43c; }
+.to-card { background: #fff; border: 1px solid #e6e2d9; border-radius: 16px; padding: 20px 22px; box-shadow: 0 1px 2px rgba(25,30,40,.04), 0 8px 24px rgba(25,30,40,.05); }
+.to-kind { display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; font-size: 13px; font-weight: 700; color: #5b6472; margin-bottom: 14px; }
+.to-listen { margin-bottom: 10px; } .to-listen .gd-btn { margin-bottom: 4px; }
+#toPlay.on { -webkit-animation: toPulse 1.2s infinite; animation: toPulse 1.2s infinite; }
+@-webkit-keyframes toPulse { 50% { opacity: .65; } } @keyframes toPulse { 50% { opacity: .65; } }
+.to-script { background: #f8f6f1; border: 1px solid #ebe6db; border-radius: 12px; padding: 10px 14px; margin: 4px 0 14px; font-size: 14.5px; line-height: 1.55; color: #2f3845; }
+.to-script p { margin: 4px 0; }
+.to-mark { font-size: 15px; color: #3d4653; margin: 10px 0 8px; font-style: italic; }
+.to-abc { margin-bottom: 6px; }
+.to-l { width: 64px; height: 56px; margin: 0 10px 8px 0; border-radius: 14px; border: 2px solid #d9d4c9; background: #fff; font-size: 22px; font-weight: 800; color: #1f2733 !important; }
+.to-l.sel { border-color: var(--cc); background: #faf6ea; } .to-l.good { border-color: #3a9a62; background: #e9f6ee; color: #1d5e37 !important; } .to-l.bad { border-color: #c4505a; background: #fbecec; color: #8a2630 !important; }
+.to-stem { font-size: 18px; line-height: 1.55; color: #151c26; margin: 0 0 14px; }
+.to-gap { display: inline-block; min-width: 70px; border-bottom: 2px solid var(--cc); padding: 0 4px; margin: 0 2px; color: var(--cc); }
+.to-gap i { font-style: normal; font-size: 11px; font-weight: 800; color: #fff; background: var(--cc); border-radius: 4px; padding: 0 4px; margin-right: 4px; vertical-align: 2px; }
+.to-gap b { color: #1d5e37; } .to-gap.ins { display: inline; }
+.to-doc { background: #fbfaf7; border: 1px solid #e6e2d9; border-radius: 12px; padding: 14px 16px; margin-bottom: 14px; }
+.to-doc-h { font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: #8a909b; margin-bottom: 8px; }
+.to-doc-t { font-size: 14.5px; line-height: 1.6; color: #1f2733; font-family: Georgia, 'Times New Roman', serif; }
+.to-q { margin-top: 14px; } .to-qq { font-size: 15px; color: #151c26; margin: 0 0 8px; }
+.to-opts { }
+.to-o { display: -webkit-flex; display: flex; -webkit-align-items: flex-start; align-items: flex-start; width: 100%; text-align: left; border: 1px solid #e0dbd0; background: #fff; border-radius: 12px; padding: 10px 12px; margin-bottom: 7px; font-size: 15px; color: #1f2733 !important; }
+.to-o .L { display: inline-block; width: 26px; height: 26px; line-height: 26px; text-align: center; border-radius: 7px; background: #f1eee7; font-weight: 800; font-size: 13px; margin-right: 12px; -webkit-flex: none; flex: none; }
+.to-o:hover { border-color: #bdb6a8; }
+.to-o.sel { border-color: var(--cc); background: #faf6ea; } .to-o.sel .L { background: var(--cc); color: #fff; }
+.to-o.good { border-color: #3a9a62; background: #e9f6ee; } .to-o.good .L { background: #3a9a62; color: #fff; }
+.to-o.bad { border-color: #c4505a; background: #fbecec; } .to-o.bad .L { background: #c4505a; color: #fff; }
+.to-o.fade { opacity: .6; } .to-o:disabled { cursor: default; }
+.to-fb { font-size: 13.5px; line-height: 1.5; border-radius: 10px; padding: 9px 12px; margin: 4px 0 6px; }
+.to-fb.ok { background: #e9f6ee; color: #1d5e37; } .to-fb.ko { background: #fbecec; color: #8a2630; }
+.to-go { text-align: right; margin-top: 16px; } .to-go .gd-btn { margin: 0; padding: 12px 24px; }
+.to-deb { display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; margin-bottom: 14px; }
+.to-score { font-size: 44px; font-weight: 800; color: var(--cc); margin-right: 20px; }
+.to-deb b { display: block; font-size: 17px; color: #151c26; } .to-deb small { display: block; color: #6b7280; font-size: 13px; margin-top: 2px; }
+.to-err { background: #fff; border: 1px solid #e6e2d9; border-left: 3px solid #c4505a; border-radius: 10px; padding: 10px 14px; margin-bottom: 8px; }
+.to-err small { font-size: 11px; font-weight: 800; color: #8a909b; letter-spacing: .06em; text-transform: uppercase; }
+.to-err p { margin: 3px 0; font-size: 14px; color: #1f2733; } .to-err .to-ans { color: #1d5e37; font-weight: 700; } .to-err .gd-note { margin: 2px 0 0; }
+@media (max-width: 860px) { .to-part, .to-parts.small .to-part { width: calc(100% - 10px); } .to-duo, .to-fmt { display: block; margin: 0; } .to-duo > .gd-tool, .to-sec { margin: 0 0 10px; } }
+@media (max-width: 760px) { .to-card { padding: 16px; } .to-stem { font-size: 16.5px; } .to-score { font-size: 34px; } }
+
 </style>
 </head>
 <body>
@@ -1446,7 +1514,7 @@ body.gd-on { background: #f3f1ec; }
 (function (root) {
   'use strict';
   var TF = root.TF = root.TF || {};
-  TF.VERSION = '8.0';
+  TF.VERSION = '8.1';
   TF.DATA = TF.DATA || {};
 
   /* ---------- Bus d'événements minimal ---------- */
@@ -7513,6 +7581,253 @@ TF.DATA.imcPng = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAIyCAYAAAAz
       'Méthode de « bilan » / prise de décision : absente des documents fournis.'
     ],
     sources: ['OM-B DA42 VI Issue C — p.95 (vitesses), p.98-108 (A.2 Engine failure, A.3 Engine securing)', 'Check-list DA42-VI Issue C — p.1', 'PDP DA42 VI V1.2 — flow charts OEI p.237-239', 'Notes de cours « Vol asymétrique » et « Retex BM 3+4 » (manuscrit)']
+  };
+})(this);
+
+</script>
+<script>/* js/data/toeic.js */
+/* TIFFAN'IR 8.1 — Entraîneur TOEIC Listening & Reading : banque de questions ORIGINALES (rédigées pour TIFFAN'IR, contexte travail / aérien).
+ * Ce ne sont pas des questions officielles ETS. Format de l'épreuve d'après ETS / IIBC (vérifié le 09/12/2026).
+ * Parties 2, 3, 4 : lues par la synthèse vocale de l'appareil. La partie 1 (photographies) n'est pas proposée (pas d'images).
+ * Clés : q énoncé · o propositions · c index de la bonne réponse · cat catégorie (partie 5) · ex explication en français.
+ */
+(function (root) {
+  'use strict';
+  var TF = root.TF; TF.DATA = TF.DATA || {};
+  TF.DATA.toeic = {
+    format: {
+      total: '200 questions à choix multiple, environ 2 h (plus environ 30 min de questions administratives)',
+      score: 'Score de 10 à 990 (5 à 495 par section)',
+      src: 'ETS (ets.org/toeic) et IIBC, consultés le 09/12/2026',
+      sections: [
+        { t: 'Listening', d: 'environ 45 min · 100 questions', parts: [[1, 'Photographies', 6], [2, 'Questions-réponses', 25], [3, 'Conversations', 39], [4, 'Exposés', 30]] },
+        { t: 'Reading', d: '75 min · 100 questions', parts: [[5, 'Phrases à compléter', 30], [6, 'Textes à compléter', 16], [7, 'Compréhension écrite', 54]] }
+      ],
+      note: 'Partie 7 : 29 questions sur un document seul et 25 sur plusieurs documents. Rythme indicatif en Reading : 75 min pour 100 questions, soit 45 s par question.'
+    },
+
+    /* ---------------- Partie 5 : phrases à compléter ---------------- */
+    p5: [
+      { id: 'p5-01', q: 'All passengers are requested to ____ their seat belts fastened while the sign is on.', o: ['keep', 'keeping', 'to keep', 'kept'], c: 0, cat: 'Formes verbales', ex: '« be requested to + base verbale » : le « to » est déjà là, il faut la base verbale « keep ».' },
+      { id: 'p5-02', q: 'The new training schedule will be ____ to all first officers by Friday.', o: ['distributed', 'distributing', 'distribution', 'distribute'], c: 0, cat: 'Formes verbales', ex: 'Passif : « will be + participe passé » → distributed.' },
+      { id: 'p5-03', q: 'Ms. Laurent has worked for the airline ____ 2015.', o: ['since', 'for', 'during', 'from'], c: 0, cat: 'Prépositions', ex: 'Present perfect + point de départ dans le temps → since. « for » s\'emploie avec une durée (for ten years).' },
+      { id: 'p5-04', q: 'The report must be submitted ____ the end of the month.', o: ['by', 'until', 'within', 'since'], c: 0, cat: 'Prépositions', ex: 'Date limite → by (« au plus tard »). « until » exprime une durée qui continue jusqu\'à un moment.' },
+      { id: 'p5-05', q: 'Neither the captain ____ the first officer noticed the warning light.', o: ['nor', 'or', 'and', 'but'], c: 0, cat: 'Connecteurs', ex: 'Structure fixe « neither … nor ».' },
+      { id: 'p5-06', q: 'The maintenance team worked ____ to repair the aircraft before departure.', o: ['quickly', 'quick', 'quickness', 'quicker'], c: 0, cat: 'Nature des mots', ex: 'On qualifie le verbe « worked » → adverbe en -ly.' },
+      { id: 'p5-07', q: 'If the weather ____ better, we would have departed on time.', o: ['had been', 'was', 'has been', 'would be'], c: 0, cat: 'Temps et conditionnel', ex: 'Conditionnel passé (« would have departed ») → if + past perfect : had been.' },
+      { id: 'p5-08', q: 'The crew members ____ uniforms were damaged will receive a replacement allowance.', o: ['whose', 'who', 'whom', 'which'], c: 0, cat: 'Relatifs', ex: 'Possession (les uniformes DES membres d\'équipage) → whose.' },
+      { id: 'p5-09', q: 'Our customer satisfaction survey shows a significant ____ in punctuality.', o: ['improvement', 'improve', 'improved', 'improving'], c: 0, cat: 'Nature des mots', ex: 'Après « a significant » (article + adjectif) il faut un nom → improvement.' },
+      { id: 'p5-10', q: 'Please contact the operations center ____ you need further assistance.', o: ['should', 'unless', 'whether', 'despite'], c: 0, cat: 'Connecteurs', ex: '« Should you need… » = « If you need… » (inversion de style formel). « unless » donnerait le sens contraire.' },
+      { id: 'p5-11', q: 'The conference room is available ____ Monday morning.', o: ['on', 'in', 'at', 'by'], c: 0, cat: 'Prépositions', ex: 'Jour (même suivi de morning) → on Monday morning.' },
+      { id: 'p5-12', q: 'Applicants must have at least 1,500 flight hours, ____ 500 as pilot in command.', o: ['including', 'include', 'included', 'includes'], c: 0, cat: 'Formes verbales', ex: '« including » introduit un élément d\'un ensemble (= dont).' },
+      { id: 'p5-13', q: 'The fuel figures were checked ____ by two members of the crew.', o: ['independently', 'independent', 'independence', 'depend'], c: 0, cat: 'Nature des mots', ex: 'On qualifie le verbe « were checked » → adverbe.' },
+      { id: 'p5-14', q: '____ the heavy traffic, the flight landed only five minutes late.', o: ['Despite', 'Although', 'Because', 'However'], c: 0, cat: 'Connecteurs', ex: 'Suivi d\'un groupe nominal (the heavy traffic) et sens d\'opposition → Despite. « Although » demande une proposition (sujet + verbe).' },
+      { id: 'p5-15', q: 'The simulator session has been ____ until next Tuesday.', o: ['postponed', 'postpone', 'postponing', 'postponement'], c: 0, cat: 'Formes verbales', ex: 'Passif au present perfect : has been + participe passé.' },
+      { id: 'p5-16', q: 'Each candidate ____ an interview with a senior captain.', o: ['will have', 'have', 'are having', 'having'], c: 0, cat: 'Accords', ex: '« Each » est singulier : « have » et « are having » sont impossibles ; « having » n\'est pas un verbe conjugué.' },
+      { id: 'p5-17', q: 'The airline is looking for a candidate who is both reliable and ____.', o: ['flexible', 'flexibility', 'flexibly', 'flex'], c: 0, cat: 'Nature des mots', ex: 'Parallélisme « both reliable and flexible » : deux adjectifs.' },
+      { id: 'p5-18', q: 'By the time the passengers arrived at the gate, boarding ____.', o: ['had already started', 'has already started', 'already starts', 'will already start'], c: 0, cat: 'Temps et conditionnel', ex: 'Action antérieure à une autre action passée (arrived) → past perfect.' },
+      { id: 'p5-19', q: 'The manager asked us ____ the documents before the audit.', o: ['to review', 'reviewing', 'review', 'reviewed'], c: 0, cat: 'Formes verbales', ex: '« ask someone to do something ».' },
+      { id: 'p5-20', q: 'This is the ____ route the company has ever operated.', o: ['longest', 'longer', 'long', 'most long'], c: 0, cat: 'Comparatifs', ex: 'Superlatif d\'un adjectif court : the + -est. « ever » confirme le superlatif.' },
+      { id: 'p5-21', q: 'The training center is located ____ the airport, about ten minutes on foot.', o: ['near', 'nearly', 'nearby of', 'nearest'], c: 0, cat: 'Prépositions', ex: '« near » + lieu. « nearly » = presque ; « nearby of » n\'existe pas.' },
+      { id: 'p5-22', q: 'We look forward to ____ from you soon.', o: ['hearing', 'hear', 'heard', 'be heard'], c: 0, cat: 'Formes verbales', ex: 'Dans « look forward to », « to » est une préposition : verbe en -ing.' },
+      { id: 'p5-23', q: 'The marketing department will ____ the results of the survey at the next meeting.', o: ['present', 'attend', 'assist', 'participate'], c: 0, cat: 'Vocabulaire', ex: '« present the results » = présenter. Faux ami : « assist » = aider ; « attend » = assister à.' },
+      { id: 'p5-24', q: 'Mr. Dubois is responsible ____ coordinating the crew schedules.', o: ['for', 'of', 'to', 'with'], c: 0, cat: 'Prépositions', ex: '« responsible for + -ing ».' },
+      { id: 'p5-25', q: 'The flight was cancelled ____ a technical problem.', o: ['due to', 'because', 'owing', 'since'], c: 0, cat: 'Connecteurs', ex: 'Suivi d\'un nom → due to. « because » seul demande une proposition (because of + nom).' },
+      { id: 'p5-26', q: 'All invoices ____ within 30 days of receipt.', o: ['must be paid', 'must pay', 'must paying', 'must to pay'], c: 0, cat: 'Formes verbales', ex: 'Les factures SONT payées : passif « must be paid ». Après un modal : base verbale, jamais « to » ni -ing.' },
+      { id: 'p5-27', q: 'The new procedure is ____ more efficient than the old one.', o: ['considerably', 'considerable', 'consideration', 'considered'], c: 0, cat: 'Comparatifs', ex: 'On renforce un comparatif avec un adverbe : considerably / much / far more efficient.' },
+      { id: 'p5-28', q: 'The pilots ____ in the briefing room when the captain arrived.', o: ['were waiting', 'are waiting', 'have waited', 'will wait'], c: 0, cat: 'Temps et conditionnel', ex: 'Action en cours dans le passé, interrompue par « arrived » → past continuous.' },
+      { id: 'p5-29', q: 'Ms. Chen, ____ joined the company last year, has already been promoted.', o: ['who', 'which', 'whose', 'whom'], c: 0, cat: 'Relatifs', ex: 'Relatif sujet pour une personne → who.' },
+      { id: 'p5-30', q: 'Passengers are reminded that smoking is strictly ____ on board.', o: ['prohibited', 'prohibit', 'prohibiting', 'prohibition'], c: 0, cat: 'Formes verbales', ex: 'Passif « is prohibited » (est interdit).' },
+      { id: 'p5-31', q: 'The airline has recorded a 12% ____ in passenger numbers this year.', o: ['increase', 'increasing', 'increased', 'increasingly'], c: 0, cat: 'Nature des mots', ex: 'Après « a 12% » il faut un nom : an increase in…' },
+      { id: 'p5-32', q: 'Please make sure that your luggage does not ____ the size limits.', o: ['exceed', 'excess', 'excessive', 'exceeding'], c: 0, cat: 'Nature des mots', ex: 'Après « does not » : base verbale → exceed. « excess » est un nom.' },
+      { id: 'p5-33', q: '____ you have completed the form, return it to the front desk.', o: ['Once', 'Unless', 'Although', 'Even'], c: 0, cat: 'Connecteurs', ex: '« Once » = une fois que. Le sens exclut unless (à moins que) et although (bien que).' },
+      { id: 'p5-34', q: 'The meeting has been moved ____ 9 a.m. to 11 a.m.', o: ['from', 'since', 'at', 'between'], c: 0, cat: 'Prépositions', ex: '« from … to … ». « between » demanderait « and ».' },
+      { id: 'p5-35', q: 'The chief pilot wants every crew member to be familiar ____ the new checklist.', o: ['with', 'at', 'on', 'of'], c: 0, cat: 'Prépositions', ex: '« be familiar with something ».' },
+      { id: 'p5-36', q: 'Hardly ____ the aircraft taken off when the warning light came on.', o: ['had', 'has', 'did', 'was'], c: 0, cat: 'Temps et conditionnel', ex: '« Hardly had + sujet + participe passé … when … » : inversion avec le past perfect.' },
+      { id: 'p5-37', q: 'The company will reimburse travel expenses ____ receipts are provided.', o: ['provided that', 'in spite of', 'so as', 'as soon'], c: 0, cat: 'Connecteurs', ex: '« provided that » = à condition que, suivi d\'une proposition.' },
+      { id: 'p5-38', q: 'The applicants were informed that the results would be announced ____.', o: ['shortly', 'short', 'shortage', 'shorten'], c: 0, cat: 'Nature des mots', ex: 'Adverbe de temps : shortly = bientôt.' },
+      { id: 'p5-39', q: 'The new uniforms are more comfortable than the ____ ones.', o: ['previous', 'previously', 'prevent', 'prevention'], c: 0, cat: 'Nature des mots', ex: 'Devant « ones » (nom) → adjectif : previous.' },
+      { id: 'p5-40', q: 'Ground staff must wear high-visibility vests at all times ____ on the apron.', o: ['while', 'during', 'meanwhile', 'whereas'], c: 0, cat: 'Connecteurs', ex: '« while + (being) on the apron » : pendant que. « during » demande un nom (during the turnaround).' }
+    ],
+
+    /* ---------------- Partie 6 : textes à compléter (une question d'insertion de phrase par texte) ---------------- */
+    p6: [
+      { id: 'p6-a', kind: 'E-mail', title: 'Roster changes for January',
+        text: 'To: All cabin and flight crew\nSubject: Roster changes for January\n\nDear colleagues,\n\nDue to the arrival of two new aircraft, the January roster has been [1] revised. The updated schedules will be available on the crew portal from 15 December. [2]\n\nPlease check your assignments carefully and report any conflicts to the crew planning office [3] 20 December. Requests received after that date may not be [4].\n\nThank you for your cooperation.\nLaura Mendes, Crew Planning Manager',
+        qs: [
+          { o: ['significantly', 'significant', 'significance', 'signify'], c: 0, ex: 'On qualifie le participe « revised » → adverbe.' },
+          { o: ['In the meantime, the current roster remains valid.', 'The aircraft were painted in our new colours last year.', 'Please book your holidays through the travel agency.', 'Unfortunately, the cafeteria will be closed.'], c: 0, ins: true, ex: 'Seule cette phrase prolonge l\'idée : les nouveaux plannings arrivent le 15, en attendant l\'actuel reste valable.' },
+          { o: ['no later than', 'no sooner than', 'as long as', 'in case of'], c: 0, ex: 'Date limite : « no later than 20 December » (au plus tard le 20).' },
+          { o: ['accommodated', 'accommodating', 'accommodation', 'accommodate'], c: 0, ex: 'Passif « may not be accommodated » (ne pourront peut-être pas être satisfaites).' }
+        ] },
+      { id: 'p6-b', kind: 'Avis', title: 'Notice to passengers',
+        text: 'NOTICE TO PASSENGERS\n\nStarting 1 March, all passengers departing from Terminal 2 will be able to use our new automated bag-drop machines. The machines [1] you to print your own baggage tags and drop off your bags in less than two minutes. Staff will be available to assist passengers who are [2] with the system. [3]\n\nPassengers travelling with oversized items should still go to the regular check-in counters. We apologise for any inconvenience during the installation period and thank you for your [4].',
+        qs: [
+          { o: ['allow', 'allows', 'allowing', 'allowed'], c: 0, ex: 'Sujet pluriel (The machines), présent → allow.' },
+          { o: ['unfamiliar', 'unknown', 'uncommon', 'unaware'], c: 0, ex: '« be unfamiliar with » = ne pas bien connaître. « unaware » se construit avec « of ».' },
+          { o: ['Instructions are also displayed on each screen in six languages.', 'The terminal first opened in 1998.', 'Pets are not allowed in the cabin.', 'Our lounge offers free newspapers.'], c: 0, ins: true, ex: 'On parle de l\'aide à l\'utilisation des machines : les instructions à l\'écran prolongent cette idée.' },
+          { o: ['patience', 'patient', 'patiently', 'patients'], c: 0, ex: 'Après « your » : un nom. « patience » (la patience), pas « patients » (les patients).' }
+        ] },
+      { id: 'p6-c', kind: 'Note de service', title: 'Recurrent simulator training',
+        text: 'MEMO\nTo: All first officers\nFrom: Training Department\nRe: Recurrent simulator training\n\nAs announced at last month\'s meeting, recurrent simulator sessions will now take place twice a year [1] once. Each session will last four hours and will [2] engine failure scenarios as well as non-precision approaches. [3]\n\nSessions must be booked through the training portal at least two weeks [4]. If you have any questions, please contact Captain Morel.',
+        qs: [
+          { o: ['instead of', 'rather', 'as well', 'in place'], c: 0, ex: '« twice a year instead of once » = au lieu d\'une fois.' },
+          { o: ['include', 'including', 'inclusion', 'inclusive'], c: 0, ex: 'Après « will » : base verbale.' },
+          { o: ['A briefing will be held 30 minutes before each session.', 'The cafeteria menu has also changed.', 'Captain Morel retired last year.', 'Simulators are very expensive to buy.'], c: 0, ins: true, ex: 'La phrase reste sur le déroulement des séances. « Captain Morel retired » contredit la fin du texte.' },
+          { o: ['in advance', 'in front', 'ahead of', 'before time'], c: 0, ex: '« two weeks in advance » = deux semaines à l\'avance.' }
+        ] },
+      { id: 'p6-d', kind: 'Annonce', title: 'Join SkyLink Airways',
+        text: 'Join SkyLink Airways!\n\nWe are currently [1] experienced pilots to join our growing team in Lyon. Successful candidates will benefit from a competitive salary, a flexible roster and [2] training opportunities. [3]\n\nTo apply, send your CV and a cover letter to careers@skylink.example before 31 January. Only shortlisted candidates will be [4].',
+        qs: [
+          { o: ['recruiting', 'recruited', 'recruit', 'recruitment'], c: 0, ex: 'Présent continu « are recruiting ».' },
+          { o: ['excellent', 'excellence', 'excel', 'excellently'], c: 0, ex: 'Devant le nom « opportunities » → adjectif.' },
+          { o: ['Applicants must hold a valid ATPL and a current type rating.', 'Our headquarters were built in 1970.', 'Flights to Lyon are often delayed.', 'We also sell tickets online.'], c: 0, ins: true, ex: 'Après les avantages du poste, on attend les conditions pour postuler.' },
+          { o: ['contacted', 'contact', 'contacting', 'contacts'], c: 0, ex: 'Passif « will be contacted ».' }
+        ] }
+    ],
+
+    /* ---------------- Partie 7 : compréhension écrite ---------------- */
+    p7: [
+      { id: 'p7-1', kind: 'E-mail', title: 'Crew accommodation',
+        text: 'From: Sophie Garnier, Crew Logistics, Atlantic Regional\nTo: Reservations, Harbour View Hotel\nSubject: Crew accommodation – 14 to 16 March\n\nDear Sir or Madam,\n\nI would like to reserve five single rooms for our crew from 14 to 16 March. The crew will arrive at about 11 p.m. on the 14th, so please make sure the rooms are held for late check-in.\n\nAs in previous stays, breakfast should be served from 5:30 a.m., as the return flight departs at 7:15 a.m. on the 16th. Could you also confirm that the airport shuttle will be available at 5:45 a.m.?\n\nPlease send the confirmation and the invoice to this address.\n\nBest regards,\nSophie Garnier',
+        qs: [
+          { q: 'What is the purpose of the e-mail?', o: ['To book rooms for a crew', 'To cancel a reservation', 'To complain about a stay', 'To request a refund'], c: 0, ex: '« I would like to reserve five single rooms for our crew ».' },
+          { q: 'How many nights will the crew stay at the hotel?', o: ['One', 'Two', 'Three', 'Five'], c: 1, ex: 'Du 14 au 16 : nuits du 14 et du 15.' },
+          { q: 'What is suggested about the crew?', o: ['They have stayed at the hotel before.', 'They will arrive in the morning.', 'They need a rental car.', 'They prefer double rooms.'], c: 0, ex: '« As in previous stays » : ils sont déjà venus.' },
+          { q: 'What does Ms. Garnier ask the hotel to confirm?', o: ['The availability of the shuttle', 'The price of breakfast', 'The room numbers', 'The flight time'], c: 0, ex: '« Could you also confirm that the airport shuttle will be available… »' }
+        ] },
+      { id: 'p7-2', kind: 'Avis', title: 'Parking P3 closure',
+        text: 'AIRPORT PARKING – IMPORTANT INFORMATION\n\nParking P3 will be closed from 2 to 20 May for resurfacing work. During this period, long-stay passengers are invited to use Parking P5, which is linked to the terminal by a free shuttle bus running every ten minutes.\n\nSeason-ticket holders will receive a 20% discount for the month of May.\n\nFor further information, visit the airport website or call the information desk.',
+        qs: [
+          { q: 'Why will Parking P3 be closed?', o: ['For repair work', 'For a special event', 'Because it is full', 'For security reasons'], c: 0, ex: '« resurfacing work » = réfection du revêtement.' },
+          { q: 'What is indicated about Parking P5?', o: ['It is connected to the terminal by a free shuttle.', 'It is more expensive than P3.', 'It is reserved for staff.', 'It will also close in May.'], c: 0, ex: '« linked to the terminal by a free shuttle bus ».' },
+          { q: 'Who will receive a discount?', o: ['Season-ticket holders', 'All passengers', 'Airport staff', 'First-time visitors'], c: 0, ex: '« Season-ticket holders will receive a 20% discount ».' }
+        ] },
+      { id: 'p7-3', kind: 'Messagerie', title: 'Online chat discussion',
+        text: 'Marc Petit [09:12]\nHi Julie, the 10:40 to Nantes is showing a 30-minute delay. Do we know why?\n\nJulie Roche [09:14]\nThe inbound aircraft left Lyon late because of fog.\n\nMarc Petit [09:15]\nOK. Several passengers have connections in Nantes. Can we inform them?\n\nJulie Roche [09:16]\nI\'ll make an announcement at the gate. Can you check whether the 13:05 connection is protected?\n\nMarc Petit [09:20]\nDone. Everyone can still make it.\n\nJulie Roche [09:21]\nGreat, thanks!',
+        qs: [
+          { q: 'Why is the flight to Nantes delayed?', o: ['The aircraft arrived late.', 'There is a technical problem.', 'A crew member is missing.', 'The airport is closed.'], c: 0, ex: '« The inbound aircraft left Lyon late because of fog. »' },
+          { q: 'At 09:20, what does Mr. Petit mean when he writes, "Done"?', o: ['He has checked the connections.', 'He has finished boarding.', 'He has made the announcement.', 'He has booked a hotel.'], c: 0, ex: 'Il répond à « Can you check whether the 13:05 connection is protected? ».' },
+          { q: 'What will Ms. Roche most likely do next?', o: ['Make an announcement at the gate', 'Call the airport in Lyon', 'Cancel the flight', 'Rebook the passengers'], c: 0, ex: '« I\'ll make an announcement at the gate. »' }
+        ] },
+      { id: 'p7-4', kind: 'Article', title: 'Blue Coast Air renews its fleet',
+        text: 'Regional carrier Blue Coast Air announced on Tuesday that it will replace its ten oldest turboprops with a new generation of aircraft by 2029. According to the company, the new aircraft burn up to 20% less fuel and are significantly quieter, which should help the airline meet stricter noise rules at several city airports.\n\nThe order, worth an estimated €250 million, will be financed partly through a sale-and-leaseback agreement. "This investment is essential for our future," said CEO Anna Ricci, adding that the airline also plans to open three new routes next summer.\n\nAnalysts welcomed the news, although some warned that delivery delays at the manufacturer could affect the timetable.',
+        qs: [
+          { q: 'What is the article mainly about?', o: ['A fleet renewal plan', 'A merger between two airlines', 'The appointment of a new CEO', 'A strike at a regional airport'], c: 0, ex: 'Remplacement de dix turbopropulseurs par des avions neufs.' },
+          { q: 'What is NOT mentioned as an advantage of the new aircraft?', o: ['Lower fuel consumption', 'Reduced noise', 'A larger cabin', 'Compliance with noise rules'], c: 2, ex: 'Le texte cite le carburant, le bruit et les règles de bruit ; jamais la taille de la cabine.' },
+          { q: 'What concern do some analysts express?', o: ['Possible delivery delays', 'Higher ticket prices', 'A lack of pilots', 'New competition'], c: 0, ex: '« delivery delays at the manufacturer could affect the timetable ».' },
+          { q: 'In paragraph 1, the word "meet" is closest in meaning to', o: ['satisfy', 'gather', 'encounter', 'introduce'], c: 0, ex: '« meet rules / requirements » = respecter, satisfaire.' }
+        ] },
+      { id: 'p7-5', kind: 'Documents multiples', title: 'Job advertisement and application',
+        text: 'DOCUMENT 1 — JOB ADVERTISEMENT\nPosition: Ground Operations Coordinator – Bordeaux Airport\nFull-time, starting 1 April.\nRequirements: two years\' experience in airport operations; fluent English and French; shift work including weekends.\nSend applications to hr@aerofret.example by 15 March, quoting reference GOC-24.\n\nDOCUMENT 2 — E-MAIL\nDear Hiring Manager,\nI am writing to apply for the position of Ground Operations Coordinator (ref. GOC-24). I have worked for three years as a ramp agent at Toulouse Airport, where I currently coordinate a team of six. I am bilingual in French and English and I am used to working shifts.\nHowever, I will only be available from 15 April, as I must give one month\'s notice to my current employer. I hope this will not be a problem.\nYours faithfully,\nKarim Benali',
+        qs: [
+          { q: 'What is a requirement for the position?', o: ['Willingness to work at weekends', 'A university degree', 'A driving licence', 'Experience in Toulouse'], c: 0, ex: '« shift work including weekends ».' },
+          { q: 'How long has Mr. Benali worked as a ramp agent?', o: ['Two years', 'Three years', 'Four years', 'Six years'], c: 1, ex: '« I have worked for three years as a ramp agent ». Six, c\'est la taille de son équipe.' },
+          { q: 'What problem might Mr. Benali\'s application present?', o: ['He cannot start on the planned date.', 'He does not have enough experience.', 'He does not speak English.', 'He sent his application too late.'], c: 0, ex: 'Poste au 1er avril (document 1) ; il n\'est disponible que le 15 avril (document 2). Il faut croiser les deux documents.' }
+        ] }
+    ],
+
+    /* ---------------- Partie 2 : questions-réponses (écoute, 3 réponses) ---------------- */
+    p2: [
+      { id: 'p2-01', q: 'When does the briefing start?', o: ['In the crew room.', 'At a quarter past eight.', 'Yes, it was very long.'], c: 1, ex: '« When » → une heure. Pièges : une réponse de lieu et une réponse en oui/non.' },
+      { id: 'p2-02', q: 'Who\'s flying the aircraft today?', o: ['Captain Martin is.', 'It\'s an Airbus.', 'Twice a week.'], c: 0, ex: '« Who » → une personne.' },
+      { id: 'p2-03', q: 'Where should I leave my flight bag?', o: ['Next to the door is fine.', 'It\'s quite heavy.', 'Since this morning.'], c: 0, ex: '« Where » → un lieu.' },
+      { id: 'p2-04', q: 'Why was the flight cancelled?', o: ['Because of the snowstorm.', 'At gate twelve.', 'No, it\'s not mine.'], c: 0, ex: '« Why » → une cause.' },
+      { id: 'p2-05', q: 'Would you like me to print the weather report?', o: ['Yes, it was sunny.', 'That would be great, thanks.', 'On the second floor.'], c: 1, ex: 'Offre de service → accepter ou refuser. Piège : « weather » appelle « sunny ».' },
+      { id: 'p2-06', q: 'How long is the flight to Montreal?', o: ['About seven hours.', 'Very long runways.', 'It leaves at noon.'], c: 0, ex: '« How long » → une durée. Piège : la répétition de « long ».' },
+      { id: 'p2-07', q: 'Haven\'t you finished the report yet?', o: ['I\'m working on the last page.', 'Yes, I report to him.', 'It\'s a good finish.'], c: 0, ex: 'Réponse indirecte typique du TOEIC. Pièges : « report » et « finish » repris dans un autre sens.' },
+      { id: 'p2-08', q: 'Is the meeting on Tuesday or Wednesday?', o: ['Yes, it is.', 'It\'s on Wednesday.', 'In the meeting room.'], c: 1, ex: 'Question à choix → on choisit, pas de « yes ».' },
+      { id: 'p2-09', q: 'Could you tell me where the crew lounge is?', o: ['It\'s just past security, on the left.', 'Yes, I could tell.', 'They\'re very comfortable.'], c: 0, ex: 'Demande d\'indication de lieu.' },
+      { id: 'p2-10', q: 'The printer in the office is out of paper again.', o: ['I\'ll get some from the storeroom.', 'No, I didn\'t print it.', 'It\'s a new office.'], c: 0, ex: 'Affirmation → réaction logique (solution).' },
+      { id: 'p2-11', q: 'Who should I send the invoice to?', o: ['To the accounting department.', 'Last Monday.', 'It\'s two hundred euros.'], c: 0, ex: '« Who … to » → un destinataire.' },
+      { id: 'p2-12', q: 'Why don\'t we take a taxi to the hotel?', o: ['Good idea, it\'s raining.', 'Because I took it.', 'The hotel is very nice.'], c: 0, ex: '« Why don\'t we… » est une suggestion, pas une question sur la cause.' },
+      { id: 'p2-13', q: 'Has the fuel truck arrived?', o: ['It\'s on its way.', 'Yes, fuel is expensive.', 'He arrived yesterday.'], c: 0, ex: 'Réponse indirecte : « pas encore, il arrive ».' },
+      { id: 'p2-14', q: 'Which gate does the Rome flight leave from?', o: ['Gate B fourteen.', 'Around six o\'clock.', 'I\'ve never been to Rome.'], c: 0, ex: '« Which gate » → une porte.' },
+      { id: 'p2-15', q: 'You\'ve met the new chief pilot, haven\'t you?', o: ['Yes, at last week\'s meeting.', 'No, I\'m not a pilot.', 'The meeting was new.'], c: 0, ex: 'Question-tag → confirmation.' },
+      { id: 'p2-16', q: 'How often do you have simulator checks?', o: ['Every six months.', 'For four hours.', 'In Toulouse.'], c: 0, ex: '« How often » → une fréquence ; « for four hours » répond à « how long ».' },
+      { id: 'p2-17', q: 'Should we order more uniforms now or wait until January?', o: ['Let\'s wait until January.', 'Yes, they\'re blue.', 'I ordered a coffee.'], c: 0, ex: 'Question à choix.' },
+      { id: 'p2-18', q: 'What did you think of the new training course?', o: ['It was very useful.', 'I think so too.', 'Of course, at nine.'], c: 0, ex: 'On demande un avis.' },
+      { id: 'p2-19', q: 'Can I change my seat to an aisle seat?', o: ['Let me check what\'s available.', 'The aisle is clean.', 'No, I can\'t see.'], c: 0, ex: 'Demande → réponse de service.' },
+      { id: 'p2-20', q: 'The passengers have all boarded.', o: ['Then let\'s close the doors.', 'The board meeting is at ten.', 'They\'re in seat twelve.'], c: 0, ex: 'Affirmation → suite logique. Piège : « board » / « boarded ».' }
+    ],
+
+    /* ---------------- Partie 3 : conversations ---------------- */
+    p3: [
+      { id: 'p3-1', title: 'At the check-in counter',
+        lines: [['W', 'Good morning. I\'d like to check in for the flight to Dublin, please.'], ['M', 'Certainly. Can I see your passport? … Thank you. I\'m afraid your suitcase is three kilos over the limit.'], ['W', 'Oh no. Can I move some things into my hand luggage?'], ['M', 'Yes, of course. Otherwise there\'s a fee of forty euros. You can use the table over there.']],
+        qs: [
+          { q: 'Where does the conversation most likely take place?', o: ['At an airport check-in counter', 'At a hotel reception', 'In a travel agency', 'At a train station'], c: 0, ex: '« check in for the flight to Dublin ».' },
+          { q: 'What is the problem?', o: ['The suitcase is too heavy.', 'The passport has expired.', 'The flight is full.', 'The ticket is lost.'], c: 0, ex: '« three kilos over the limit ».' },
+          { q: 'What will the woman probably do next?', o: ['Move some items into her hand luggage', 'Pay a fee of forty euros', 'Cancel her trip', 'Speak to a manager'], c: 0, ex: 'Elle le propose et l\'agent lui indique la table.' }
+        ] },
+      { id: 'p3-2', title: 'A safety meeting',
+        lines: [['M', 'Hi Sarah, are you coming to the safety meeting this afternoon?'], ['W', 'I was planning to, but I\'ve just been asked to cover a flight to Madrid. It leaves at two.'], ['M', 'That\'s a shame. We\'re going to discuss the new reporting system.'], ['W', 'Could you send me the presentation afterwards? I\'ll read it this evening.'], ['M', 'Sure, I\'ll email it to you as soon as the meeting is over.']],
+        qs: [
+          { q: 'Why can\'t the woman attend the meeting?', o: ['She has to work on a flight.', 'She is on holiday.', 'She is feeling ill.', 'She has another meeting.'], c: 0, ex: '« I\'ve just been asked to cover a flight to Madrid. »' },
+          { q: 'What will be discussed at the meeting?', o: ['A new reporting system', 'A new uniform', 'Holiday schedules', 'Fuel prices'], c: 0, ex: '« We\'re going to discuss the new reporting system. »' },
+          { q: 'What does the man agree to do?', o: ['Send her the presentation', 'Postpone the meeting', 'Replace her on the flight', 'Call her this evening'], c: 0, ex: '« I\'ll email it to you as soon as the meeting is over. »' }
+        ] },
+      { id: 'p3-3', title: 'A technical problem',
+        lines: [['W', 'Hi, I wrote up the problem with the weather radar on the last flight. Has anyone looked at it?'], ['M', 'Yes, we replaced a connector this morning and tested it on the ground. Everything looks normal now.'], ['W', 'Good. It was showing nothing at all above ten thousand feet.'], ['M', 'If it happens again, please note the altitude and the time. It\'ll help us find the cause.']],
+        qs: [
+          { q: 'Who most likely is the man?', o: ['A maintenance technician', 'A passenger', 'An air traffic controller', 'A flight attendant'], c: 0, ex: '« we replaced a connector … tested it on the ground ».' },
+          { q: 'What equipment had a problem?', o: ['The weather radar', 'The radio', 'An engine', 'A cabin door'], c: 0, ex: '« the problem with the weather radar ».' },
+          { q: 'What does the man ask the woman to do?', o: ['Write down details if it happens again', 'Fly below ten thousand feet', 'Replace the connector', 'Call him after the flight'], c: 0, ex: '« please note the altitude and the time ».' }
+        ] },
+      { id: 'p3-4', title: 'Changing a hotel booking',
+        lines: [['M', 'Harbour View Hotel, how can I help you?'], ['W', 'Hello, I\'m calling from Atlantic Regional. We booked five rooms for the fourteenth, but our crew will now arrive one day earlier.'], ['M', 'Let me check… Yes, I can extend the booking, but only four single rooms are available on the thirteenth. The fifth would have to be a double room.'], ['W', 'That\'s fine. Is the price the same?'], ['M', 'The double is fifteen euros more per night.']],
+        qs: [
+          { q: 'Why is the woman calling?', o: ['To change a booking', 'To cancel a booking', 'To complain about a room', 'To ask for directions'], c: 0, ex: 'L\'équipage arrive un jour plus tôt.' },
+          { q: 'What problem does the man mention?', o: ['There are not enough single rooms.', 'The hotel is closed.', 'The shuttle is not available.', 'The price has increased.'], c: 0, ex: '« only four single rooms are available ».' },
+          { q: 'How much more does the double room cost per night?', o: ['Five euros', 'Fifteen euros', 'Forty euros', 'Fifty euros'], c: 1, ex: '« fifteen euros more per night ».' }
+        ] },
+      { id: 'p3-5', title: 'Lost property',
+        lines: [['W', 'Excuse me, I think I left my tablet on the plane. I was in seat 22A on the flight from Oslo.'], ['M', 'The cleaning team has just finished. Let me call them… Yes, they found a black tablet in row 22.'], ['W', 'That\'s mine! Where can I collect it?'], ['M', 'It\'ll be taken to the lost property office in Terminal 1. You\'ll need to show your boarding pass.']],
+        qs: [
+          { q: 'What did the woman lose?', o: ['A tablet', 'A passport', 'A phone', 'A jacket'], c: 0, ex: '« I left my tablet on the plane ».' },
+          { q: 'Where was the woman sitting?', o: ['In seat 22A', 'In seat 12A', 'In seat 22C', 'In seat 2A'], c: 0, ex: '« I was in seat 22A ».' },
+          { q: 'What will the woman need to show?', o: ['Her boarding pass', 'Her passport', 'A receipt', 'Her ticket number'], c: 0, ex: '« You\'ll need to show your boarding pass. »' }
+        ] },
+      { id: 'p3-6', title: 'A type rating course',
+        lines: [['M', 'So, your type rating course starts on the third of February. The first two weeks are ground school.'], ['W', 'Will that be here in Paris?'], ['M', 'Ground school, yes. But the simulator sessions take place in Toulouse, so we\'ll book your hotel there.'], ['W', 'Great. Should I bring anything on the first day?'], ['M', 'Just your licence and your medical certificate. Everything else will be provided.']],
+        qs: [
+          { q: 'What is the woman going to start?', o: ['A type rating course', 'A new job in Toulouse', 'A holiday', 'A medical check'], c: 0, ex: '« your type rating course starts on the third of February ».' },
+          { q: 'Where will the simulator sessions take place?', o: ['In Toulouse', 'In Paris', 'In Lyon', 'In Nice'], c: 0, ex: '« the simulator sessions take place in Toulouse ».' },
+          { q: 'What should the woman bring on the first day?', o: ['Her licence and medical certificate', 'Her logbook', 'A laptop', 'Her uniform'], c: 0, ex: '« Just your licence and your medical certificate. »' }
+        ] }
+    ],
+
+    /* ---------------- Partie 4 : exposés ---------------- */
+    p4: [
+      { id: 'p4-1', title: 'Airport announcement',
+        text: 'Attention please. This is an announcement for passengers on flight AR four five two to Copenhagen. Due to a late-arriving aircraft, this flight will now depart from gate D twenty-four instead of gate B eight. The new departure time is four forty-five p.m. Boarding will start at four ten. Passengers needing assistance are asked to go to the gate at least thirty minutes before boarding. We apologise for the inconvenience.',
+        qs: [
+          { q: 'What is the announcement mainly about?', o: ['A gate and time change', 'A flight cancellation', 'A security check', 'Lost luggage'], c: 0, ex: 'Changement de porte (B8 → D24) et nouvel horaire.' },
+          { q: 'What is the new departure time?', o: ['4:10 p.m.', '4:30 p.m.', '4:45 p.m.', '5:15 p.m.'], c: 2, ex: '« The new departure time is four forty-five ». 4:10 est l\'heure d\'embarquement.' },
+          { q: 'What are passengers needing assistance asked to do?', o: ['Go to the gate early', 'Call the airline', 'Stay at the check-in desk', 'Wait for a staff member'], c: 0, ex: '« go to the gate at least thirty minutes before boarding ».' }
+        ] },
+      { id: 'p4-2', title: 'Telephone message',
+        text: 'Hello Mr. Moreau, this is Clara from the Avia Training Centre. I\'m calling about your simulator session next Thursday. Unfortunately, the simulator will be under maintenance that day, so we need to move your session to Friday at the same time, eight a.m. If Friday doesn\'t suit you, please call me back before Monday on extension two one four, so that we can find another date. Thank you.',
+        qs: [
+          { q: 'Why is the speaker calling?', o: ['To reschedule a session', 'To confirm a payment', 'To offer a job', 'To cancel a course'], c: 0, ex: '« we need to move your session to Friday ».' },
+          { q: 'Why is the change necessary?', o: ['The simulator is under maintenance.', 'The instructor is ill.', 'Mr. Moreau asked for it.', 'The centre is closed on Thursdays.'], c: 0, ex: '« the simulator will be under maintenance that day ».' },
+          { q: 'What should Mr. Moreau do if Friday is not convenient?', o: ['Call back before Monday', 'Send an e-mail', 'Come on Thursday anyway', 'Book online'], c: 0, ex: '« please call me back before Monday ».' }
+        ] },
+      { id: 'p4-3', title: 'Excerpt from a meeting',
+        text: 'Good morning, everyone. Before we start, I\'d like to share some good news. Our on-time performance last quarter reached ninety-one percent, the best result in the company\'s history. This is largely thanks to the new turnaround procedures introduced in September. However, customer complaints about baggage delivery have increased, so today we\'ll look at how to improve coordination with the ground handling teams. I\'ll now hand over to Daniel, who has prepared some figures.',
+        qs: [
+          { q: 'What good news does the speaker share?', o: ['Record punctuality', 'Higher profits', 'A new route', 'Fewer complaints'], c: 0, ex: '« on-time performance … the best result in the company\'s history ».' },
+          { q: 'According to the speaker, what caused the improvement?', o: ['New turnaround procedures', 'New aircraft', 'More staff', 'Better weather'], c: 0, ex: '« largely thanks to the new turnaround procedures ».' },
+          { q: 'What will Daniel most likely do next?', o: ['Present some figures', 'Close the meeting', 'Call the ground handlers', 'Answer complaints'], c: 0, ex: '« Daniel, who has prepared some figures ».' }
+        ] },
+      { id: 'p4-4', title: 'Travel update',
+        text: 'And now the travel update. Heavy snow is expected across the Alps from this evening, and Geneva Airport has warned that de-icing may cause delays of up to one hour tomorrow morning. Travellers are advised to check their flight status online before leaving home. On the roads, the motorway between Lyon and Chambéry will remain open, but drivers must carry snow chains. Our next update is at seven.',
+        qs: [
+          { q: 'Who most likely is the speaker?', o: ['A radio presenter', 'A pilot', 'A hotel manager', 'A police officer'], c: 0, ex: '« And now the travel update … Our next update is at seven ».' },
+          { q: 'What may cause delays at Geneva Airport?', o: ['De-icing', 'A strike', 'Runway works', 'A computer failure'], c: 0, ex: '« de-icing may cause delays of up to one hour ».' },
+          { q: 'What are travellers advised to do?', o: ['Check their flight status online', 'Arrive three hours early', 'Take the train', 'Avoid the motorway'], c: 0, ex: '« check their flight status online before leaving home ».' }
+        ] }
+    ]
   };
 })(this);
 
@@ -16615,6 +16930,289 @@ TF.DATA.imcPng = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAIyCAYAAAAz
 })(this);
 
 </script>
+<script>/* js/ui/toeic.js */
+/* TIFFAN'IR 8.1 — Entraîneur TOEIC Listening & Reading (dans le guide, chapitre 7).
+ * Parties 2 à 7 avec des questions originales (js/data/toeic.js), parties d'écoute lues par la synthèse vocale de l'appareil
+ * (deux voix anglaises si l'appareil en a deux, sinon une seule voix avec deux hauteurs).
+ * Modes : par partie · mini-test (≈ 26 questions dans l'ordre de l'épreuve) · mes erreurs. Propositions mélangées à chaque fois.
+ * Progression dans le profil du pilote (p.toeic). Aucun score TOEIC estimé : la conversion officielle n'est pas publique.
+ */
+(function (root) {
+  'use strict';
+  var TF = root.TF, K = TF.UI, esc = TF.util.esc;
+  var T = TF.Toeic = {};
+  var LET = ['A', 'B', 'C', 'D'];
+  var PARTS = {
+    p2: { n: 2, t: 'Questions-réponses', sec: 'L', d: 'Une question ou une phrase, puis trois réponses entendues : choisis la plus logique.', size: 10 },
+    p3: { n: 3, t: 'Conversations', sec: 'L', d: 'Un dialogue entre deux personnes, trois questions écrites.', size: 2 },
+    p4: { n: 4, t: 'Exposés', sec: 'L', d: 'Une annonce, un message ou un extrait de réunion, trois questions écrites.', size: 2 },
+    p5: { n: 5, t: 'Phrases à compléter', sec: 'R', d: 'Grammaire et vocabulaire : le mot qui complète la phrase.', size: 10 },
+    p6: { n: 6, t: 'Textes à compléter', sec: 'R', d: 'Un e-mail ou un avis avec quatre trous, dont une phrase à insérer.', size: 2 },
+    p7: { n: 7, t: 'Compréhension écrite', sec: 'R', d: 'E-mails, avis, articles, messageries, documents multiples.', size: 2 }
+  };
+  var ORDER = ['p2', 'p3', 'p4', 'p5', 'p6', 'p7'];
+  var S = null, LAST = null, timer = null;
+
+  function D() { return TF.DATA.toeic; }
+  function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function pct(c, n) { return n ? Math.round(100 * c / n) : null; }
+  function mmss(ms) { var s = Math.floor(ms / 1000), m = Math.floor(s / 60); s = s % 60; return m + ':' + (s < 10 ? '0' : '') + s; }
+
+  /* ---------------- progression ---------------- */
+  var mem = null;
+  function st() {
+    var p = TF.Profiles.current(), o;
+    if (p) { o = p.toeic = p.toeic || {}; } else { o = mem = mem || {}; }
+    o.stats = o.stats || {}; o.wrong = o.wrong || {}; o.seen = o.seen || {}; o.hist = o.hist || []; o.rate = o.rate || 'normal';
+    return o;
+  }
+  function save() { if (TF.Profiles.current()) TF.Profiles.save(true); }
+  T.state = function () { return st(); };
+  T.session = function () { return S; };
+  function wrongCount() { var w = st().wrong, n = 0; for (var k in w) if (w[k] === 1) n++; return n; }
+
+  /* ---------------- blocs de questions ---------------- */
+  // un bloc = un écran : une question (p2, p5) ou un document / un enregistrement avec plusieurs questions
+  function blocksOf(part) {
+    var d = D()[part];
+    if (part === 'p2' || part === 'p5') return d.map(function (x) { return { part: part, id: x.id, src: x, qs: [{ id: x.id, q: x.q, o: x.o, c: x.c, ex: x.ex, cat: x.cat }] }; });
+    return d.map(function (x) { return { part: part, id: x.id, src: x, qs: x.qs.map(function (q, i) { return { id: x.id + '-' + (i + 1), q: q.q, o: q.o, c: q.c, ex: q.ex, ins: q.ins, n: i + 1 }; }) }; });
+  }
+  function seenScore(b) { var o = st(), s = 0; b.qs.forEach(function (q) { s += (o.seen[q.id] || 0) - (o.wrong[q.id] === 1 ? 5 : 0); }); return s / b.qs.length; }
+  function pick(part, n) {
+    // les erreurs et les questions jamais vues d'abord, puis au hasard
+    return shuffle(blocksOf(part)).sort(function (a, b) { return seenScore(a) - seenScore(b); }).slice(0, n);
+  }
+  function prep(b) {
+    // mélange des propositions : perm[i] = index d'origine affiché en position i
+    b.qs.forEach(function (q) { q.perm = shuffle(q.o.map(function (x, i) { return i; })); q.good = q.perm.indexOf(q.c); q.sel = null; });
+    return b;
+  }
+  T.start = function (mode) {
+    var blocks = [];
+    if (PARTS[mode]) blocks = pick(mode, PARTS[mode].size);
+    else if (mode === 'mini') blocks = pick('p2', 4).concat(pick('p3', 1), pick('p4', 1), pick('p5', 8), pick('p6', 1), pick('p7', 1));
+    else if (mode === 'errors') {
+      var w = st().wrong;
+      ORDER.forEach(function (p) { blocksOf(p).forEach(function (b) { if (b.qs.some(function (q) { return w[q.id] === 1; })) blocks.push(b); }); });
+      blocks = blocks.slice(0, 10);
+      if (!blocks.length) { K.toast('Aucune erreur à revoir.', 'ok'); return false; }
+    }
+    if (!blocks.length) return false;
+    S = { mode: mode, blocks: blocks.map(prep), i: 0, checked: false, t0: Date.now(), showText: false, played: false };
+    LAST = null; render(true); autoplay();
+    return true;
+  };
+  T.select = function (qi, k) { if (!S || S.checked) return; var b = S.blocks[S.i]; b.qs[qi].sel = k; render(); };
+  T.check = function () {
+    if (!S || S.checked) return null;
+    var b = S.blocks[S.i], o = st(), ok = 0;
+    if (b.qs.some(function (q) { return q.sel === null; })) { K.toast('Réponds à toutes les questions.', 'warn'); return null; }
+    b.qs.forEach(function (q) {
+      q.ok = q.sel === q.good; if (q.ok) ok++;
+      var x = o.stats[b.part] = o.stats[b.part] || { n: 0, c: 0 }; x.n++; if (q.ok) x.c++;
+      o.seen[q.id] = (o.seen[q.id] || 0) + 1;
+      if (!q.ok) o.wrong[q.id] = 1; else if (o.wrong[q.id] === 1) o.wrong[q.id] = 0;
+    });
+    S.checked = true; S.showText = true; save(); stopSpeech();
+    if (K.sound) { if (ok === b.qs.length) K.sound.ok(); else K.sound.err(); }
+    render();
+    return ok;
+  };
+  T.next = function () {
+    if (!S) return;
+    if (!S.checked) { T.check(); return; }
+    if (S.i + 1 < S.blocks.length) { S.i++; S.checked = false; S.showText = false; S.played = false; render(true); autoplay(); }
+    else T.finish();
+  };
+  T.finish = function () {
+    if (!S) return null;
+    stopSpeech(); stopTimer();
+    var o = st(), n = 0, c = 0, by = {}, errs = [];
+    S.blocks.forEach(function (b, bi) {
+      if (bi > S.i || (bi === S.i && !S.checked)) return;
+      b.qs.forEach(function (q) { n++; if (q.ok) c++; by[b.part] = by[b.part] || { n: 0, c: 0 }; by[b.part].n++; if (q.ok) by[b.part].c++; if (!q.ok) errs.push({ b: b, q: q }); });
+    });
+    var dur = Date.now() - S.t0;
+    if (n) { o.hist.push({ t: Date.now(), m: S.mode, n: n, c: c, s: Math.round(dur / 1000) }); if (o.hist.length > 30) o.hist = o.hist.slice(-30); save(); }
+    LAST = { mode: S.mode, n: n, c: c, by: by, errs: errs, dur: dur };
+    S = null; render(true);
+    return LAST;
+  };
+  T.quit = function () { stopSpeech(); stopTimer(); S = null; LAST = null; render(true); };
+
+  /* ---------------- synthèse vocale (deux voix si possible) ---------------- */
+  var synth = root.speechSynthesis, gen = 0, unlocked = false;
+  T.voiceOk = function () { return !!(synth && root.SpeechSynthesisUtterance); };
+  function voices() {
+    var all = []; try { all = synth.getVoices() || []; } catch (e) { }
+    var en = all.filter(function (v) { return /^en[-_]/i.test(v.lang); });
+    var fem = /samantha|karen|serena|moira|tessa|fiona|victoria|kate|susan|zira|female|hazel|libby|sonia|jenny|aria|martha|catherine|allison|ava/i;
+    var mal = /daniel|alex|fred|oliver|arthur|thomas|david|george|male|ryan|guy|mark|james|rishi|aaron|gordon|lee/i;
+    var W = null, M = null;
+    en.forEach(function (v) { if (!W && fem.test(v.name) && !/male/i.test(v.name.replace(/female/i, ''))) W = v; if (!M && mal.test(v.name) && !/female/i.test(v.name)) M = v; });
+    var def = en[0] || null;
+    return { W: W || def, M: M || (W && en.filter(function (v) { return v !== W; })[0]) || def, two: !!(W && M && W !== M) };
+  }
+  function rate() { return st().rate === 'slow' ? 0.78 : 0.95; }
+  function stopSpeech() { gen++; try { if (synth) synth.cancel(); } catch (e) { } }
+  // seq : [[voix 'M'|'W', texte, pause après (ms)]]
+  function speak(seq, done) {
+    if (!T.voiceOk()) { if (done) done(); return; }
+    stopSpeech(); var g = gen, V = voices(), i = 0; unlocked = true;
+    function one() {
+      if (g !== gen) return;
+      if (i >= seq.length) { if (done) done(); return; }
+      var it = seq[i++], u = new root.SpeechSynthesisUtterance(it[1]), v = V[it[0]] || V.W, fin = false;
+      if (v) u.voice = v; u.lang = v ? v.lang : 'en-US'; u.rate = rate();
+      u.pitch = V.two ? 1 : (it[0] === 'M' ? 0.8 : 1.15);
+      function end() { if (fin) return; fin = true; setTimeout(one, it[2] || 350); }
+      u.onend = end; u.onerror = end;
+      setTimeout(end, (1500 + it[1].length * 85) / u.rate); // garde-fou iOS 12
+      try { synth.speak(u); } catch (e) { end(); }
+    }
+    one();
+  }
+  function script(b) {
+    var x = b.src, sq = [];
+    if (b.part === 'p2') {
+      var q = b.qs[0], other = Math.random() < 0.5 ? 'M' : 'W', first = other === 'M' ? 'W' : 'M';
+      sq.push([first, x.q, 900]);
+      q.perm.forEach(function (k, i) { sq.push([other, LET[i] + '. ' + x.o[k], 700]); });
+    } else if (b.part === 'p3') x.lines.forEach(function (l) { sq.push([l[0], l[1], 450]); });
+    else if (b.part === 'p4') sq.push(['W', x.text, 400]);
+    return sq;
+  }
+  function autoplay() { if (S && unlocked && isListening(S.blocks[S.i])) setTimeout(function () { T.play(); }, 350); }
+  function isListening(b) { return b && PARTS[b.part].sec === 'L'; }
+  T.play = function () {
+    if (!S) return; var b = S.blocks[S.i]; S.played = true;
+    var e = K.$('toPlay'); if (e) e.classList.add('on');
+    speak(script(b), function () { var e2 = K.$('toPlay'); if (e2) e2.classList.remove('on'); });
+  };
+
+  /* ---------------- affichage ---------------- */
+  function startTimer() { stopTimer(); timer = setInterval(function () { var e = K.$('toClock'); if (!e || !S) return stopTimer(); e.textContent = mmss(Date.now() - S.t0); }, 1000); }
+  function stopTimer() { if (timer) clearInterval(timer); timer = null; }
+  function bar(v) { return '<div class="gd-bar"><i style="width:' + (v || 0) + '%"></i></div>'; }
+  T.html = function () { return S ? playHtml() : LAST ? debriefHtml() : homeHtml(); };
+  function render(top) {
+    var e = K.$('toeicApp'); if (!e) return;
+    e.innerHTML = T.html();
+    if (top) { var m = K.$('gdMain'); if (m) { var r = e.getBoundingClientRect(), mr = m.getBoundingClientRect(); if (r.top < mr.top || S) m.scrollTop = Math.max(0, m.scrollTop + r.top - mr.top - 16); } }
+    if (S) startTimer(); else stopTimer();
+  }
+  T.render = render;
+
+  function homeHtml() {
+    var o = st(), F = D().format, L = { n: 0, c: 0 }, R = { n: 0, c: 0 }, wn = wrongCount();
+    ORDER.forEach(function (p) { var x = o.stats[p]; if (!x) return; var A = PARTS[p].sec === 'L' ? L : R; A.n += x.n; A.c += x.c; });
+    var h = '<div class="gd-kpis"><div><b>' + (L.n + R.n) + '</b><small>questions faites</small></div><div><b>' + (pct(L.c, L.n) === null ? '—' : pct(L.c, L.n) + ' %') + '</b><small>réussite Listening</small></div>' +
+      '<div><b>' + (pct(R.c, R.n) === null ? '—' : pct(R.c, R.n) + ' %') + '</b><small>réussite Reading</small></div><div><b>' + wn + '</b><small>erreurs à revoir</small></div></div>';
+    h += '<div class="to-duo"><div class="gd-tool"><div class="gd-tool-h"><span class="gd-tool-i">▶</span><div><b>Mini-test</b><small>Environ 26 questions dans l\'ordre de l\'épreuve : écoute (parties 2, 3, 4) puis lecture (5, 6, 7). Chronomètre affiché, correction à chaque écran.</small></div></div><div class="gd-acts"><button class="gd-btn pri" data-act="tostart" data-v="mini">Commencer le mini-test</button></div></div>' +
+      '<div class="gd-tool"><div class="gd-tool-h"><span class="gd-tool-i">↺</span><div><b>Mes erreurs</b><small>' + (wn ? wn + ' question' + (wn > 1 ? 's' : '') + ' ratée' + (wn > 1 ? 's' : '') + ', à refaire jusqu\'à les réussir.' : 'Les questions ratées reviendront ici.') + '</small></div></div><div class="gd-acts"><button class="gd-btn' + (wn ? ' pri' : '') + '" data-act="tostart" data-v="errors"' + (wn ? '' : ' disabled') + '>Revoir mes erreurs</button></div></div></div>';
+    h += '<h2 class="gd-h2">S\'entraîner partie par partie</h2><div class="to-parts">' + ORDER.map(function (p) {
+      var P = PARTS[p], x = o.stats[p], v = x ? pct(x.c, x.n) : null, nq = 0; blocksOf(p).forEach(function (b) { nq += b.qs.length; });
+      return '<button class="to-part" data-act="tostart" data-v="' + p + '"><span class="to-pn ' + P.sec + '">' + P.n + '</span><span class="to-pt"><small>' + (P.sec === 'L' ? '🎧 Listening' : '📖 Reading') + ' · partie ' + P.n + '</small><b>' + esc(P.t) + '</b><em>' + esc(P.d) + '</em>' +
+        bar(v) + '<i>' + (x ? x.n + ' réponse' + (x.n > 1 ? 's' : '') + ' · ' + v + ' %' : nq + ' questions disponibles') + '</i></span></button>';
+    }).join('') + '</div>';
+    h += '<div class="to-voice"><b>Écoute</b> ' + (T.voiceOk() ? 'Les parties 2, 3 et 4 sont lues par la voix anglaise de l\'appareil.' : '⚠︎ Pas de synthèse vocale sur cet appareil : le texte des parties d\'écoute sera affiché.') +
+      ' Débit : <button class="to-pill' + (o.rate !== 'slow' ? ' on' : '') + '" data-act="torate" data-v="normal">Normal</button><button class="to-pill' + (o.rate === 'slow' ? ' on' : '') + '" data-act="torate" data-v="slow">Lent</button></div>';
+    h += '<h2 class="gd-h2">Le format de l\'épreuve</h2><div class="to-fmt">' + F.sections.map(function (s) {
+      return '<div class="to-sec"><b>' + s.t + '</b><small>' + esc(s.d) + '</small><table>' + s.parts.map(function (p) { return '<tr><td>Partie ' + p[0] + '</td><td>' + esc(p[1]) + '</td><td>' + p[2] + ' q.</td></tr>'; }).join('') + '</table></div>';
+    }).join('') + '</div><p class="gd-note">' + esc(F.total) + '. ' + esc(F.score) + '. ' + esc(F.note) + ' Source : ' + esc(F.src) + '.</p>';
+    h += '<p class="gd-note">Questions originales rédigées pour TIFFAN\'IR, ce ne sont pas des questions officielles ETS. La partie 1 (photographies) n\'est pas proposée. Aucun score TOEIC n\'est estimé : seuls tes pourcentages de réussite par partie sont suivis.</p>';
+    return h;
+  }
+
+  function optsHtml(q, qi) {
+    return '<div class="to-opts">' + q.perm.map(function (k, i) {
+      var cls = 'to-o';
+      if (S.checked) cls += i === q.good ? ' good' : i === q.sel ? ' bad' : ' fade'; else if (q.sel === i) cls += ' sel';
+      return '<button class="' + cls + '" data-act="tosel" data-q="' + qi + '" data-v="' + i + '"' + (S.checked ? ' disabled' : '') + '><span class="L">' + LET[i] + '</span><span>' + esc(q.o[k]) + '</span></button>';
+    }).join('') + '</div>';
+  }
+  function fbHtml(q) {
+    if (!S.checked) return '';
+    return '<div class="to-fb ' + (q.ok ? 'ok' : 'ko') + '"><b>' + (q.ok ? '✓ Bonne réponse' : '✗ La bonne réponse est ' + LET[q.good]) + '</b>' + (q.ex ? ' — ' + esc(q.ex) : '') + '</div>';
+  }
+  function fill(text, b) {
+    // partie 6 : [1]…[4] → trous numérotés (remplis après correction)
+    return esc(text).replace(/\[(\d)\]/g, function (m, n) {
+      var q = b.qs[+n - 1]; if (!q) return m;
+      var shown = S.checked ? '<b>' + esc(q.o[q.c]) + '</b>' : (q.sel !== null ? esc(q.o[q.perm[q.sel]]) : '');
+      return '<span class="to-gap' + (q.ins ? ' ins' : '') + '"><i>' + n + '</i>' + (shown || '&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;') + '</span>';
+    }).split('\n').join('<br>');
+  }
+  function playHtml() {
+    var b = S.blocks[S.i], P = PARTS[b.part], total = 0, before = 0;
+    S.blocks.forEach(function (x, i) { total += x.qs.length; if (i < S.i) before += x.qs.length; });
+    var lab = S.mode === 'mini' ? 'Mini-test' : S.mode === 'errors' ? 'Mes erreurs' : 'Partie ' + P.n + ' · ' + P.t;
+    var h = '<div class="to-top"><span class="to-lab">' + esc(lab) + '</span><span class="to-prog">Écran ' + (S.i + 1) + '/' + S.blocks.length + ' · question ' + (before + 1) + (b.qs.length > 1 ? '–' + (before + b.qs.length) : '') + '/' + total + '</span><span class="to-clock" id="toClock">' + mmss(Date.now() - S.t0) + '</span>' +
+      '<button class="gd-btn ghost" data-act="tofinish">Terminer</button></div><div class="to-bar">' + S.blocks.map(function (x, i) { return '<i class="' + (i < S.i || (i === S.i && S.checked) ? 'done' : i === S.i ? 'cur' : '') + '"></i>'; }).join('') + '</div>';
+    h += '<div class="to-card"><div class="to-kind"><span class="to-pn ' + P.sec + '">' + P.n + '</span>' + (P.sec === 'L' ? '🎧 Listening' : '📖 Reading') + ' · ' + esc(P.t) + (b.src.kind ? ' · ' + esc(b.src.kind) : '') + '</div>';
+    if (P.sec === 'L') {
+      var canVoice = T.voiceOk();
+      h += '<div class="to-listen"><button class="gd-btn pri" id="toPlay" data-act="toplay">' + (S.played ? '↻ Réécouter' : '▶ Écouter') + '</button>' +
+        (canVoice ? '<button class="gd-btn ghost" data-act="totext">' + (S.showText ? 'Masquer le texte' : 'Afficher le texte') + '</button>' : '') + '</div>';
+      if (S.showText || !canVoice) {
+        var x = b.src;
+        h += '<div class="to-script">' + (b.part === 'p2' ? '<p><b>Q.</b> ' + esc(x.q) + '</p>' + b.qs[0].perm.map(function (k, i) { return '<p><b>' + LET[i] + '.</b> ' + esc(x.o[k]) + '</p>'; }).join('') :
+          b.part === 'p3' ? x.lines.map(function (l) { return '<p><b>' + (l[0] === 'M' ? 'Man' : 'Woman') + ':</b> ' + esc(l[1]) + '</p>'; }).join('') : '<p>' + esc(x.text) + '</p>') + '</div>';
+      }
+      if (b.part === 'p2') {
+        var q = b.qs[0];
+        h += '<p class="to-mark">Mark your answer.</p><div class="to-abc">' + q.perm.map(function (k, i) {
+          var cls = 'to-l'; if (S.checked) cls += i === q.good ? ' good' : i === q.sel ? ' bad' : ''; else if (q.sel === i) cls += ' sel';
+          return '<button class="' + cls + '" data-act="tosel" data-q="0" data-v="' + i + '"' + (S.checked ? ' disabled' : '') + '>' + LET[i] + '</button>'; }).join('') + '</div>' + fbHtml(q);
+      } else {
+        h += b.qs.map(function (q, qi) { return '<div class="to-q"><p class="to-qq"><b>' + (qi + 1) + '.</b> ' + esc(q.q) + '</p>' + optsHtml(q, qi) + fbHtml(q) + '</div>'; }).join('');
+      }
+    } else if (b.part === 'p5') {
+      var q5 = b.qs[0];
+      h += '<p class="to-stem">' + esc(q5.q).replace('____', '<span class="to-gap">' + (S.checked ? '<b>' + esc(q5.o[q5.c]) + '</b>' : q5.sel !== null ? esc(q5.o[q5.perm[q5.sel]]) : '&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;') + '</span>') + '</p>' + optsHtml(q5, 0) + fbHtml(q5) +
+        (S.checked && q5.cat ? '<p class="gd-note">Point travaillé : ' + esc(q5.cat) + '</p>' : '');
+    } else {
+      h += '<div class="to-doc"><div class="to-doc-h">' + esc(b.src.title) + '</div><div class="to-doc-t">' + (b.part === 'p6' ? fill(b.src.text, b) : esc(b.src.text).split('\n').join('<br>')) + '</div></div>';
+      h += b.qs.map(function (q, qi) {
+        return '<div class="to-q"><p class="to-qq"><b>' + (b.part === 'p6' ? 'Blank ' + (qi + 1) + (q.ins ? ' — insert the sentence' : '') : (qi + 1) + '. ' + esc(q.q)) + '</b></p>' + optsHtml(q, qi) + fbHtml(q) + '</div>';
+      }).join('');
+    }
+    var all = b.qs.every(function (q) { return q.sel !== null; });
+    h += '<div class="to-go">' + (S.checked ? '<button class="gd-btn pri" data-act="tonext">' + (S.i + 1 < S.blocks.length ? 'Suivant →' : 'Voir le bilan') + '</button>' : '<button class="gd-btn pri" data-act="tocheck"' + (all ? '' : ' disabled') + '>Valider</button>') + '</div></div>';
+    return h;
+  }
+  function debriefHtml() {
+    var L = LAST, v = pct(L.c, L.n);
+    var h = '<div class="to-card to-deb"><div class="to-score">' + (v === null ? '—' : v + ' %') + '</div><div><b>' + L.c + ' / ' + L.n + ' bonnes réponses</b><small>' + (L.mode === 'mini' ? 'Mini-test' : L.mode === 'errors' ? 'Mes erreurs' : 'Partie ' + PARTS[L.mode].n + ' · ' + PARTS[L.mode].t) + ' · ' + mmss(L.dur) + (L.mode === 'mini' && L.n ? ' · ' + Math.round(L.dur / 1000 / L.n) + ' s par question en moyenne' : '') + '</small></div></div>';
+    h += '<div class="to-parts small">' + ORDER.filter(function (p) { return L.by[p]; }).map(function (p) { var x = L.by[p], pv = pct(x.c, x.n);
+      return '<div class="to-part"><span class="to-pn ' + PARTS[p].sec + '">' + PARTS[p].n + '</span><span class="to-pt"><b>' + esc(PARTS[p].t) + '</b>' + bar(pv) + '<i>' + x.c + '/' + x.n + ' · ' + pv + ' %</i></span></div>'; }).join('') + '</div>';
+    if (L.errs.length) h += '<h2 class="gd-h2">À retenir</h2>' + L.errs.map(function (e) {
+      var src = e.b.part === 'p2' || e.b.part === 'p5' ? e.q.q : e.b.src.title + (e.q.q ? ' — ' + e.q.q : ' — blank ' + e.q.n);
+      return '<div class="to-err"><small>Partie ' + PARTS[e.b.part].n + '</small><p>' + esc(src) + '</p><p class="to-ans">✓ ' + esc(e.q.o[e.q.c]) + '</p><p class="gd-note">' + esc(e.q.ex || '') + '</p></div>'; }).join('');
+    h += '<div class="gd-acts"><button class="gd-btn pri" data-act="toagain">Recommencer</button>' + (wrongCount() ? '<button class="gd-btn" data-act="tostart" data-v="errors">Revoir mes erreurs</button>' : '') + '<button class="gd-btn" data-act="tohome">Retour à l\'entraîneur</button></div>';
+    return h;
+  }
+
+  /* ---------------- actions (branchées par le guide) ---------------- */
+  T.acts = function () {
+    return {
+      tostart: function (b) { T.start(b.getAttribute('data-v')); },
+      tosel: function (b) { T.select(+b.getAttribute('data-q'), +b.getAttribute('data-v')); },
+      tocheck: function () { T.check(); },
+      tonext: function () { T.next(); },
+      tofinish: function () { if (S && (S.i > 0 || S.checked)) T.finish(); else T.quit(); },
+      toplay: function () { T.play(); },
+      totext: function () { if (S) { S.showText = !S.showText; render(); } },
+      torate: function (b) { st().rate = b.getAttribute('data-v'); save(); render(); },
+      toagain: function () { var m = LAST && LAST.mode; LAST = null; if (m) T.start(m); },
+      tohome: function () { LAST = null; render(true); }
+    };
+  };
+  T.leave = function () { stopSpeech(); stopTimer(); };
+})(this);
+
+</script>
 <script>/* js/ui/guide.js */
 /* TIFFAN'IR 8.0 — Le guide : la page d'accueil devient un manuel clair, chapitré, avec un bandeau de chapitres à gauche.
  * 0 Introduction · 1 L'avion · 2 Le flow · 3 Les circuits de piste · 4 Le Garmin 1000 · 5 Les vols MEP · 6 Pré-test et test IFR.
@@ -16637,6 +17235,7 @@ TF.DATA.imcPng = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAIyCAYAAAAz
     circ: '<rect x="3" y="7" width="18" height="10" rx="5"/><path d="M8 12h8"/><path d="M14 10l2 2-2 2"/>',
     g1000: '<rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/><circle cx="12" cy="10.5" r="3"/>',
     mep: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/>',
+    theo: '<path d="M3 7l9-4 9 4-9 4z"/><path d="M7 9v5c0 1.7 2.2 3 5 3s5-1.3 5-3V9"/><path d="M21 7v6"/>',
     ifr: '<path d="M12 3v18"/><path d="M5 21l5-18M19 21l-5-18"/><path d="M9 15h6"/>',
     menu: '<path d="M4 7h16M4 12h16M4 17h16"/>',
     team: '<circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.2c3 .2 5.5 2.6 5.5 5.8"/>',
@@ -16683,10 +17282,13 @@ TF.DATA.imcPng = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAIyCAYAAAAz
       lead: 'Se préparer au test IFR : un vol complet, l\'approche ILS et la théorie.',
       subs: [{ id: 'trip', t: 'Vol IFR LFBU ⇄ LFBL', d: 'Roulage, départ, ILS à Limoges, retour.' },
         { id: 'ils', t: 'Approche ILS', d: 'Flow chart PDP 3D approach, en 3D.' },
-        { id: 'nuls', t: 'L\'IFR pour les nuls', d: 'La réglementation et les réflexes IFR.' },
-        { id: 'atpl', t: 'Révision ATPL', d: 'RE-CLEAR : mission du jour, matières, sélection.' }] }
+        { id: 'nuls', t: 'L\'IFR pour les nuls', d: 'La réglementation et les réflexes IFR.' }] },
+    { id: 'theo', n: 7, t: 'ATPL et TOEIC', s: 'Théorie et anglais', c: '#8a6a1f',
+      lead: 'La remise à niveau ATPL (RE-CLEAR) et l\'entraînement au TOEIC Listening & Reading.',
+      subs: [{ id: 'atpl', t: 'Test ATPL (RE-CLEAR)', d: 'Mission du jour, 13 matières avec fiches, simulation de sélection, points faibles.' },
+        { id: 'toeic', t: 'Entraîneur TOEIC', d: 'Parties 2 à 7 : écoute avec la voix de l\'appareil, lecture, mini-test et erreurs à revoir.' }] }
   ];
-  var TAB2 = { avion: 'avion/fiche', tour: 'avion/tour', flow: 'flow/pas', brief: 'flow/brief', mem: 'flow/mem', n1: 'circ/n1', test: 'mep/test' };
+  var TAB2 = { atpl: 'theo/atpl', toeic: 'theo/toeic', avion: 'avion/fiche', tour: 'avion/tour', flow: 'flow/pas', brief: 'flow/brief', mem: 'flow/mem', n1: 'circ/n1', test: 'mep/test' };
   G.chapters = CH;
   function chap(id) { for (var i = 0; i < CH.length; i++) if (CH[i].id === id) return CH[i]; return CH[0]; }
   function sub(c, id) { for (var i = 0; i < c.subs.length; i++) if (c.subs[i].id === id) return c.subs[i]; return c.subs[0]; }
@@ -16706,6 +17308,7 @@ TF.DATA.imcPng = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAIyCAYAAAAz
     if (route) { var p = route.split('/'), c = chap(p[0]); G.route = c.id + '/' + sub(c, p[1]).id; }
     ls(LS_ROUTE, G.route);
     closeOthers();
+    if (TF.Toeic && G.route !== 'theo/toeic') TF.Toeic.leave();
     var e = el(), same = G._shown === G.route && G.visible(), m = K.$('gdMain'), keep = same && m ? m.scrollTop : 0;
     e.className = 'gd'; document.body.classList.add('gd-on');
     e.innerHTML = layout();
@@ -16718,7 +17321,7 @@ TF.DATA.imcPng = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAIyCAYAAAAz
   G.visible = function () { var e = el(); return !!(e && !e.classList.contains('hidden') && e.classList.contains('gd')); };
   G.hide = function () { document.body.classList.remove('gd-on'); };
   /* « Lancer un outil » : quitter le guide (il reviendra au même chapitre) */
-  function leave() { if (TF.Ess) TF.Ess.close(); G.hide(); }
+  function leave() { if (TF.Toeic) TF.Toeic.leave(); if (TF.Ess) TF.Ess.close(); G.hide(); }
 
   /* ---------------------------------------------------------------- Mise en page ---------------------------------------------------------------- */
   function pilot() {
@@ -16806,7 +17409,8 @@ TF.DATA.imcPng = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAIyCAYAAAAz
       case 'ifr/trip': return tool({ icon: 'ifr', t: 'Vol IFR LFBU ⇄ LFBL', d: 'Un vol complet au FMS et au pilote automatique, avec la radio.', list: ['Roulage et radio AFIS à Angoulême, piste 28, intersection E.', 'Départ, croisière, ILS à Limoges, remise de gaz.', 'Retour et atterrissage à Angoulême.'], acts: [['trip', 'Préparer le vol']], note: 'Aides du simulateur : les données de navigation ne sont pas utilisables en vol réel.' });
       case 'ifr/ils': return flowChart('app3d');
       case 'ifr/nuls': return nulsHtml();
-      case 'ifr/atpl': return atplHtml();
+      case 'theo/atpl': return atplHtml();
+      case 'theo/toeic': return '<div id="toeicApp">' + (TF.Toeic ? TF.Toeic.html() : '') + '</div>';
     }
     return '';
   }
@@ -16832,7 +17436,7 @@ TF.DATA.imcPng = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAIyCAYAAAAz
       h += '<button class="gd-resume" data-act="go" data-v="' + lc.id + '/' + lsb.id + '" style="--cc:' + lc.c + '"><small>Reprendre</small><b>Chapitre ' + lc.n + ' · ' + esc(lc.t) + ' — ' + esc(lsb.t) + '</b><span>→</span></button>'; }
     // le sommaire
     h += '<h2 class="gd-h2">Le parcours</h2><div class="gd-toc">' + CH.filter(function (c) { return c.n; }).map(function (c) {
-      return '<button class="gd-tc" data-act="ch" data-v="' + c.id + '" style="--cc:' + c.c + '"><span class="gd-tc-n">' + c.n + '</span><span class="gd-tc-i">' + ico(c.id) + '</span><b>' + esc(c.t) + '</b><small>' + esc(c.lead) + '</small>' +
+      return '<button class="gd-tc" data-act="ch" data-v="' + c.id + '" style="--cc:' + c.c + '"><span class="gd-tc-n">' + c.n + '</span><span class="gd-tc-i">' + ico(IC[c.id] ? c.id : 'mep') + '</span><b>' + esc(c.t) + '</b><small>' + esc(c.lead) + '</small>' +
         '<em>' + c.subs.map(function (s) { return esc(s.t); }).join(' · ') + '</em></button>'; }).join('') + '</div>';
     h += '<p class="gd-note">Le mot et la photo sont enregistrés sur cet appareil uniquement.</p>';
     return h;
@@ -16949,6 +17553,7 @@ TF.DATA.imcPng = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAIyCAYAAAAz
     };
     // contenus de l'ancien « Mon vol » (fiche, tour avion, flow, briefing, mémoire, class test, N-1)
     if (TF.Ess && TF.Ess.tabActs) { var la = TF.Ess.tabActs(); for (var k in la) if (!acts[k]) acts[k] = la[k]; }
+    if (TF.Toeic) { var ta = TF.Toeic.acts(); for (var k2 in ta) acts[k2] = ta[k2]; if (K.$('toeicApp') && TF.Toeic.session()) TF.Toeic.render(); }
     K.bindActs(e, acts);
     var ph = K.$('gdPhoto'); if (ph) ph.onchange = function () { if (ph.files && ph.files[0]) loadPhoto(ph.files[0]); };
     if (TF.Ess && TF.Ess.afterTab) TF.Ess.afterTab(e);
