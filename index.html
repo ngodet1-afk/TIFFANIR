@@ -1446,6 +1446,45 @@ button.to-part:hover { border-color: var(--cc); }
 @media (max-width: 860px) { .to-part, .to-parts.small .to-part { width: calc(100% - 10px); } .to-duo, .to-fmt { display: block; margin: 0; } .to-duo > .gd-tool, .to-sec { margin: 0 0 10px; } }
 @media (max-width: 760px) { .to-card { padding: 16px; } .to-stem { font-size: 16.5px; } .to-score { font-size: 34px; } }
 
+/* ---------- 8.2 Entretien compagnie (test de personnalité, questions d'entretien) ---------- */
+.en-dims { display: -webkit-flex; display: flex; -webkit-flex-wrap: wrap; flex-wrap: wrap; margin: 0 -5px; }
+.en-dims > div { width: calc(33.333% - 10px); margin: 0 5px 10px; box-sizing: border-box; background: #fff; border: 1px solid #e6e2d9; border-radius: 12px; padding: 10px 14px; }
+.en-dims b { display: block; font-size: 14.5px; color: #151c26; } .en-dims small { display: block; font-size: 12.5px; color: #6b7280; margin-top: 2px; line-height: 1.4; }
+.en-ask { font-size: 15px; color: #3d4653; margin: 0 0 12px; }
+.en-it { display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; border: 1px solid #e0dbd0; border-radius: 12px; padding: 8px 8px 8px 14px; margin-bottom: 8px; background: #fff; }
+.en-it.m { border-color: #3a9a62; background: #f1f9f4; } .en-it.l { border-color: #c4505a; background: #fdf3f3; }
+.en-tx { -webkit-flex: 1; flex: 1; font-size: 15.5px; line-height: 1.45; color: #1f2733; padding-right: 10px; }
+.en-pm { width: 48px; height: 44px; margin-left: 6px; border-radius: 10px; border: 2px solid #d9d4c9; background: #fff; font-size: 22px; font-weight: 800; color: #3a9a62 !important; -webkit-flex: none; flex: none; }
+.en-pm.mi { color: #c4505a !important; }
+.en-pm.on { background: #3a9a62; border-color: #3a9a62; color: #fff !important; } .en-pm.mi.on { background: #c4505a; border-color: #c4505a; }
+.en-portrait { font-size: 15.5px; line-height: 1.6; color: #1f2733; margin: 0 0 16px; }
+.en-prof { display: -webkit-flex; display: flex; margin: 0 -10px; } .en-col { -webkit-flex: 1; flex: 1; margin: 0 10px; }
+.en-colh { font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: #8a909b; margin-bottom: 6px; }
+.en-row { display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; padding: 5px 0; border-top: 1px solid #efebe3; font-size: 14px; }
+.en-rn { width: 46%; color: #3d4653; } .en-rb { -webkit-flex: 1; flex: 1; height: 8px; background: #efebe3; border-radius: 4px; overflow: hidden; margin: 0 10px; }
+.en-rb i { display: block; height: 100%; background: var(--cc); border-radius: 4px; } .en-rb i.hi { background: #2c5a87; } .en-rb i.lo { background: #c9a43c; }
+.en-row b { width: 22px; text-align: right; color: #151c26; }
+.en-3 { display: -webkit-flex; display: flex; margin: 14px -6px 0; } .en-3 > .en-box { -webkit-flex: 1; flex: 1; margin: 0 6px; }
+.en-box { background: #fff; border: 1px solid #e6e2d9; border-radius: 14px; padding: 14px 18px; margin-top: 12px; }
+.en-box h3 { margin: 0 0 8px; font-size: 16px; color: #151c26; } .en-box h4 { margin: 12px 0 6px; font-size: 14px; color: #5b6472; }
+.en-box ul { margin: 0; padding-left: 18px; } .en-box li { font-size: 14px; line-height: 1.5; color: #2f3845; margin-bottom: 6px; } .en-box p { font-size: 14px; color: #2f3845; margin: 0; }
+.en-box.ok { border-top: 3px solid #3a9a62; } .en-box.am { border-top: 3px solid #c9a43c; } .en-box.ko { border-top: 3px solid #c4505a; background: #fffafa; }
+.en-sec, .en-cats { margin: 0 0 12px; font-size: 13.5px; color: #5b6472; } .en-sec .to-pill, .en-cats .to-pill { margin: 0 6px 6px 0; }
+.en-sec .to-pill:first-child { margin-left: 8px; }
+.en-q { background: #fff; border: 1px solid #e6e2d9; border-radius: 12px; margin-bottom: 8px; }
+.en-q summary { padding: 12px 14px; cursor: pointer; font-size: 15px; color: #151c26; list-style: none; }
+.en-q summary::-webkit-details-marker { display: none; }
+.en-q summary b { display: block; margin-top: 4px; font-weight: 700; }
+.en-q[open] summary { border-bottom: 1px solid #efebe3; }
+.en-tag { display: inline-block; font-size: 11px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: #6b7280; background: #f1eee7; border-radius: 6px; padding: 2px 7px; margin-right: 6px; }
+.en-tag.l { color: #2c5a87; background: #e8f0f8; } .en-tag.a { color: #7a4a12; background: #f8efe3; } .en-tag.en { color: #fff; background: #2c5a87; }
+.en-r { display: inline-block; font-size: 11px; font-weight: 700; border-radius: 6px; padding: 2px 7px; margin-right: 6px; } .en-r.r0 { background: #fbecec; color: #8a2630; } .en-r.r1 { background: #fbf4e2; color: #7a5b12; } .en-r.r2 { background: #e9f6ee; color: #1d5e37; }
+.en-tips { padding: 4px 14px 12px; } .en-tips p { font-size: 14px; line-height: 1.5; color: #2f3845; margin: 8px 0 0; }
+.en-tips p span { display: block; font-size: 11.5px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--cc); }
+.to-card .en-tips { padding: 0; margin-bottom: 12px; }
+@media (max-width: 860px) { .en-dims > div { width: calc(50% - 10px); } .en-3, .en-prof { display: block; margin: 0; } .en-3 > .en-box, .en-col { margin: 12px 0 0; } }
+@media (max-width: 560px) { .en-dims > div { width: calc(100% - 10px); } .en-pm { width: 42px; height: 42px; } .en-tx { font-size: 14.5px; } }
+
 </style>
 </head>
 <body>
@@ -1514,7 +1553,7 @@ button.to-part:hover { border-color: var(--cc); }
 (function (root) {
   'use strict';
   var TF = root.TF = root.TF || {};
-  TF.VERSION = '8.1';
+  TF.VERSION = '8.2';
   TF.DATA = TF.DATA || {};
 
   /* ---------- Bus d'événements minimal ---------- */
@@ -7519,6 +7558,264 @@ TF.DATA.imcPng = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAIyCAYAAAAz
 })(this);
 
 </script>
+<script>/* js/data/reclear-bank2.js */
+/* RE-CLEAR — banque ATPL n° 2 (v8.2) : questions ORIGINALES rédigées pour TIFFAN'IR, ajoutées aux 66 questions de RE-CLEAR.
+ * Chaque réponse s'appuie sur la référence citée (OACI, EASA, CS-25, SERA, PANS-OPS / PANS-ATM, physique du vol standard).
+ * Valeurs réglementaires vérifiées le 09/12/2026 : masses standard (AMC1 CAT.POL.MAB.100(e)), alcool 0,2 ‰ (AMC1 CAT.GEN.MPA.100(c)(1)),
+ * validité médicale classe 1 (MED.A.045), vitesses d'attente (PANS-OPS Doc 8168), séparations de turbulence de sillage (PANS-ATM Doc 4444),
+ * pentes de montée (CS/FAR 25.119 et 25.121), carburant (AMC CAT.OP.MPA.181).
+ * Énoncés en français (pas de version anglaise pour cette banque). Statut « Relue — à valider » : à faire valider par un instructeur.
+ * Format compact : [id, matière, sous-thème, type, énoncé, propositions, index bonne réponse, explication, référence]
+ */
+(function (root) {
+  'use strict';
+  var TF = root.TF, R = TF.DATA.reclear;
+  var CHK = '2026-12-09';
+  var B = [
+    /* ===================== 010 AIR LAW ===================== */
+    ['B2-010-01', '010', 'OACI et annexes', 'mcq', 'Quelle convention a créé l\'OACI ?', ['La convention de Chicago (1944)', 'La convention de Varsovie (1929)', 'La convention de Tokyo (1963)', 'La convention de Montréal (1999)'], 0, 'La convention relative à l\'aviation civile internationale, signée à Chicago en 1944, crée l\'OACI. Varsovie et Montréal traitent de la responsabilité du transporteur, Tokyo des infractions à bord.', 'Convention de Chicago (Doc 7300)'],
+    ['B2-010-02', '010', 'OACI et annexes', 'mcq', 'Quelle annexe OACI traite des enquêtes sur les accidents et incidents d\'aviation ?', ['Annexe 13', 'Annexe 2', 'Annexe 6', 'Annexe 17'], 0, 'Annexe 13 : enquêtes. Annexe 2 : règles de l\'air. Annexe 6 : exploitation technique des aéronefs. Annexe 17 : sûreté.', 'OACI, Annexe 13'],
+    ['B2-010-03', '010', 'OACI et annexes', 'mcq', 'Quelle annexe OACI contient les règles de l\'air ?', ['Annexe 2', 'Annexe 11', 'Annexe 1', 'Annexe 14'], 0, 'Annexe 2 : règles de l\'air. Annexe 11 : services de la circulation aérienne. Annexe 1 : licences. Annexe 14 : aérodromes.', 'OACI, Annexe 2'],
+    ['B2-010-04', '010', 'OACI et annexes', 'mcq', 'Selon l\'annexe 13, quel est l\'objectif unique d\'une enquête sur un accident ?', ['Prévenir de futurs accidents et incidents', 'Déterminer les responsabilités', 'Établir les sanctions', 'Indemniser les victimes'], 0, 'L\'enquête n\'a pas pour but de déterminer des fautes ou des responsabilités, mais de prévenir les accidents.', 'OACI, Annexe 13, chap. 3'],
+    ['B2-010-05', '010', 'Libertés de l\'air', 'mcq', 'La 2e liberté de l\'air est le droit :', ['d\'atterrir dans un autre État pour des raisons non commerciales (escale technique)', 'de survoler un autre État sans atterrir', 'de transporter du trafic entre deux États étrangers', 'd\'effectuer du cabotage'], 0, '1re liberté : survol. 2e : escale technique (ravitaillement, maintenance) sans embarquer ni débarquer de trafic.', 'Accord de transit (Chicago 1944)'],
+    ['B2-010-06', '010', 'Règles de l\'air', 'mcq', 'Deux avions convergent à peu près à la même altitude. Lequel doit céder le passage ?', ['Celui qui voit l\'autre à sa droite', 'Celui qui voit l\'autre à sa gauche', 'Le plus rapide', 'Le plus haut'], 0, 'L\'aéronef qui a l\'autre à sa droite s\'écarte de sa route.', 'OACI Annexe 2, 3.2.2.3 · SERA.3210'],
+    ['B2-010-07', '010', 'Règles de l\'air', 'mcq', 'Deux avions se rapprochent de face. Que doit faire chacun ?', ['Virer à droite', 'Virer à gauche', 'Le plus haut monte, le plus bas descend', 'Maintenir son cap'], 0, 'Rapprochement de face : chacun oblique vers la droite.', 'OACI Annexe 2, 3.2.2.2 · SERA.3210'],
+    ['B2-010-08', '010', 'Règles de l\'air', 'mcq', 'Un avion en dépasse un autre. Comment doit-il manœuvrer ?', ['Il s\'écarte en obliquant vers la droite', 'Il s\'écarte en obliquant vers la gauche', 'Il passe au-dessus', 'Il passe au-dessous'], 0, 'L\'aéronef qui dépasse cède le passage en modifiant son cap vers la droite.', 'OACI Annexe 2, 3.2.2.4 · SERA.3210'],
+    ['B2-010-09', '010', 'Règles de l\'air', 'mcq', 'En approche finale, deux avions se dirigent vers le même aérodrome pour atterrir. Lequel a la priorité ?', ['Le plus bas', 'Le plus haut', 'Le plus rapide', 'Le plus lourd'], 0, 'L\'aéronef le plus haut cède le passage à celui qui se trouve plus bas (sans couper la route de celui qui est en finale).', 'OACI Annexe 2, 3.2.2.5 · SERA.3210'],
+    ['B2-010-10', '010', 'Codes transpondeur', 'mcq', 'Quel code transpondeur signale une intervention illicite (détournement) ?', ['7500', '7600', '7700', '2000'], 0, '7500 : intervention illicite. 7600 : panne radio. 7700 : détresse.', 'OACI Doc 8168 (PANS-OPS) Vol. III · SERA.13005'],
+    ['B2-010-11', '010', 'Niveaux de croisière', 'mcq', 'En IFR, route magnétique 135°, au-dessus de FL290 en espace RVSM, quel niveau est approprié ?', ['FL350', 'FL340', 'FL360', 'FL300'], 0, 'Routes 000° à 179° : niveaux « impairs » (FL290, 310, 330, 350, 370, 390, 410). FL340 et FL360 sont pour 180° à 359°.', 'OACI Annexe 2, appendice 3 · SERA, appendice 3'],
+    ['B2-010-12', '010', 'Classes d\'espace', 'mcq', 'En espace de classe E, quelle affirmation est exacte ?', ['IFR et VFR admis ; les IFR sont séparés des IFR ; les VFR n\'ont pas besoin de clairance', 'Seuls les IFR sont admis', 'Les VFR sont séparés des IFR', 'Aucun service de contrôle n\'est rendu'], 0, 'Classe E : contrôle pour les IFR, séparation IFR/IFR uniquement, VFR sans clairance (informations de trafic dans la mesure du possible).', 'OACI Annexe 11, appendice 4 · SERA.6001'],
+    ['B2-010-13', '010', 'Classes d\'espace', 'mcq', 'En classe D, sous FL100, quelle vitesse maximale s\'applique à un vol IFR ?', ['250 kt IAS', '200 kt IAS', '230 kt IAS', 'Aucune limitation'], 0, 'En classes D, E, F et G, limitation à 250 kt IAS sous FL100 pour les IFR (sauf approbation).', 'OACI Annexe 11, appendice 4 · SERA, appendice 4'],
+    ['B2-010-14', '010', 'Minima VMC', 'mcq', 'Au-dessus de FL100, en classe C à G, quels sont les minima VMC ?', ['8 km de visibilité, 1 500 m horizontalement et 1 000 ft verticalement des nuages', '5 km, 1 500 m et 1 000 ft', '8 km, hors des nuages et en vue de la surface', '5 km, 1 000 m et 500 ft'], 0, 'À et au-dessus de FL100 : 8 km. Entre 3 000 ft AMSL (ou 1 000 ft AGL) et FL100 : 5 km. Distance aux nuages 1 500 m / 1 000 ft dans les deux cas.', 'SERA.5001, tableau S5-1'],
+    ['B2-010-15', '010', 'Attente', 'mcq', 'Selon PANS-OPS, quelle est la vitesse maximale en attente jusqu\'à 14 000 ft inclus (conditions normales, avion de catégorie C/D) ?', ['230 kt IAS', '240 kt IAS', '265 kt IAS', '210 kt IAS'], 0, 'Jusqu\'à 14 000 ft : 230 kt ; au-dessus de 14 000 ft jusqu\'à 20 000 ft : 240 kt ; de 20 000 à 34 000 ft : 265 kt ; au-dessus : Mach 0,83.', 'OACI Doc 8168 (PANS-OPS)'],
+    ['B2-010-16', '010', 'Attente', 'mcq', 'Quelle est la durée standard de la branche d\'éloignement d\'une attente au-dessus de 14 000 ft ?', ['1 min 30', '1 min', '2 min', '30 s'], 0, '1 min jusqu\'à 14 000 ft inclus, 1 min 30 au-dessus.', 'OACI Doc 8168 (PANS-OPS)'],
+    ['B2-010-17', '010', 'Attente', 'truefalse', 'Sauf indication contraire publiée, les virages d\'une attente standard se font à droite.', ['Vrai', 'Faux'], 0, 'L\'attente standard est à droite ; une attente à gauche doit être publiée ou indiquée par le contrôle.', 'OACI Doc 8168 (PANS-OPS)'],
+    ['B2-010-18', '010', 'Licences et qualifications', 'mcq', 'Quel âge minimum faut-il avoir pour obtenir un ATPL(A) ?', ['21 ans', '18 ans', '23 ans', '25 ans'], 0, 'ATPL(A) : 21 ans. CPL : 18 ans. PPL : 17 ans.', 'Règlement (UE) 1178/2011, Part-FCL, FCL.500'],
+    ['B2-010-19', '010', 'Licences et qualifications', 'mcq', 'Combien d\'heures de vol au total faut-il au minimum pour délivrer un ATPL(A) ?', ['1 500 h', '1 000 h', '500 h', '3 000 h'], 0, 'FCL.510.A : au moins 1 500 h de vol sur avion, dont 500 h en exploitation multipilote.', 'Part-FCL, FCL.510.A'],
+    ['B2-010-20', '010', 'Licences et qualifications', 'mcq', 'Un pilote de 45 ans vole en CAT multipilote. Quelle est la validité de son certificat médical de classe 1 ?', ['12 mois', '6 mois', '24 mois', '60 mois'], 0, 'Classe 1 : 12 mois. Réduite à 6 mois pour le CAT monopilote avec passagers à partir de 40 ans, et pour tous à partir de 60 ans.', 'Part-MED, MED.A.045'],
+    ['B2-010-21', '010', 'Licences et qualifications', 'mcq', 'Pour transporter des passagers comme commandant de bord, il faut avoir effectué dans les 90 jours précédents au moins :', ['3 décollages et 3 atterrissages', '1 décollage et 1 atterrissage', '5 décollages et 5 atterrissages', '3 heures de vol'], 0, 'Expérience récente : 3 décollages, approches et atterrissages dans les 90 jours précédents sur le même type ou la même classe (ou en simulateur).', 'Part-FCL, FCL.060(b)'],
+    ['B2-010-22', '010', 'Aérodromes', 'mcq', 'Quelles sont les couleurs du balisage lumineux de seuil et de fin de piste ?', ['Seuil vert, fin de piste rouge', 'Seuil blanc, fin de piste rouge', 'Seuil rouge, fin de piste vert', 'Seuil jaune, fin de piste rouge'], 0, 'Feux de seuil verts (vus de l\'approche), feux d\'extrémité de piste rouges.', 'OACI Annexe 14, chap. 5'],
+    ['B2-010-23', '010', 'Aérodromes', 'mcq', 'Sur un PAPI, l\'avion est exactement sur le plan d\'approche. Que voit le pilote ?', ['2 feux blancs et 2 feux rouges', '4 feux blancs', '4 feux rouges', '3 feux blancs et 1 rouge'], 0, '2 blancs / 2 rouges = sur le plan. 3 blancs = un peu haut, 4 blancs = trop haut. 3 rouges = un peu bas, 4 rouges = trop bas.', 'OACI Annexe 14, 5.3.5'],
+    ['B2-010-24', '010', 'Signaux', 'mcq', 'Un avion en vol reçoit de la tour une série d\'éclats verts. Signification ?', ['Revenez pour atterrir', 'Autorisé à atterrir', 'Aérodrome dangereux, n\'atterrissez pas', 'Cédez le passage et continuez à tourner'], 0, 'En vol : vert fixe = autorisé à atterrir ; éclats verts = revenez pour atterrir ; rouge fixe = cédez le passage, continuez à tourner ; éclats rouges = aérodrome dangereux.', 'SERA, appendice 1 · OACI Annexe 2, appendice 1'],
+    ['B2-010-25', '010', 'Signaux', 'mcq', 'Un avion au sol reçoit de la tour une série d\'éclats rouges. Signification ?', ['Dégagez l\'aire d\'atterrissage en service', 'Arrêtez-vous', 'Retournez à votre point de départ', 'Autorisé à rouler'], 0, 'Au sol : rouge fixe = arrêtez ; éclats rouges = dégagez l\'aire d\'atterrissage ; éclats blancs = retournez au point de départ ; éclats verts = autorisé à rouler.', 'SERA, appendice 1'],
+    ['B2-010-26', '010', 'Interception', 'mcq', 'Sur quelle fréquence un aéronef intercepté doit-il essayer d\'établir le contact s\'il n\'a pas d\'autre instruction ?', ['121,5 MHz', '123,45 MHz', '118,0 MHz', '243,0 MHz uniquement'], 0, 'L\'aéronef intercepté appelle sur 121,5 MHz (fréquence d\'urgence), et 243,0 MHz si possible, et affiche 7700 sauf autre instruction.', 'SERA.11015 · OACI Annexe 2, appendice 2'],
+
+    /* ===================== 021 SYSTÈMES ===================== */
+    ['B2-021-01', '021', 'Turbomachines', 'mcq', 'Sur un turbofan double corps, que désigne N1 ?', ['La vitesse de rotation du corps basse pression (fan et compresseur BP)', 'La vitesse du corps haute pression', 'La température des gaz d\'échappement', 'Le débit carburant'], 0, 'N1 : corps basse pression (fan, compresseur BP, entraînés par la turbine BP). N2 : corps haute pression. Sur la plupart des turbofans, N1 sert de paramètre de poussée.', 'Principe des turboréacteurs (manuels ATPL 021)'],
+    ['B2-021-02', '021', 'Turbomachines', 'mcq', 'Au démarrage, le moteur s\'allume mais n\'accélère pas jusqu\'au ralenti et N2 stagne. Il s\'agit :', ['d\'un démarrage « bloqué » (hung start)', 'd\'un démarrage chaud (hot start)', 'd\'un pompage compresseur', 'd\'un démarrage humide (wet start)'], 0, 'Hung start : allumage normal mais accélération insuffisante. Hot start : dépassement de l\'EGT limite. Wet start : pas d\'allumage malgré l\'injection de carburant.', 'Principe des turboréacteurs (manuels ATPL 021)'],
+    ['B2-021-03', '021', 'Turbomachines', 'mcq', 'Quel est le rôle des vannes de décharge (bleed valves) du compresseur au démarrage et à bas régime ?', ['Éviter le décrochage / pompage du compresseur', 'Augmenter la poussée', 'Refroidir les aubes de turbine', 'Alimenter le dégivrage voilure'], 0, 'À bas régime, l\'écoulement dans les derniers étages est mal adapté : on décharge de l\'air pour éviter le décrochage compresseur.', 'Principe des turboréacteurs (manuels ATPL 021)'],
+    ['B2-021-04', '021', 'Hélices', 'mcq', 'Pourquoi met-on en drapeau l\'hélice d\'un moteur en panne sur un bimoteur ?', ['Pour réduire fortement sa traînée', 'Pour relancer le moteur', 'Pour augmenter la portance', 'Pour refroidir le moteur'], 0, 'Pales à environ 90°, l\'hélice s\'arrête et sa traînée devient minimale (une hélice en moulinet crée une forte traînée).', 'Principe des hélices (manuels ATPL 021)'],
+    ['B2-021-05', '021', 'Hydraulique', 'mcq', 'Quel est un rôle de l\'accumulateur dans un circuit hydraulique ?', ['Amortir les pics de pression et fournir une réserve de pression', 'Refroidir le fluide', 'Filtrer le fluide', 'Indiquer la quantité de fluide'], 0, 'L\'accumulateur (gaz sous pression + fluide) amortit les à-coups, compense les petites fuites et garde une réserve (ex. frein de parc).', 'Systèmes hydrauliques (manuels ATPL 021)'],
+    ['B2-021-06', '021', 'Hydraulique', 'mcq', 'À quoi sert un fusible hydraulique ?', ['À isoler une conduite en cas de fuite importante pour éviter la perte totale du fluide', 'À protéger contre une surintensité électrique', 'À limiter la pression maximale', 'À indiquer une surchauffe'], 0, 'Le fusible hydraulique se ferme quand le débit dépasse une valeur anormale (rupture de conduite). La surpression est gérée par le clapet de décharge.', 'Systèmes hydrauliques (manuels ATPL 021)'],
+    ['B2-021-07', '021', 'Électricité', 'mcq', 'Sur la plupart des avions de ligne, le réseau alternatif principal est en :', ['115 V, 400 Hz, triphasé', '230 V, 50 Hz, monophasé', '28 V continu', '115 V, 60 Hz, monophasé'], 0, 'Réseau AC 115/200 V 400 Hz triphasé ; réseau DC 28 V. Le 400 Hz permet des équipements plus légers.', 'Systèmes électriques (manuels ATPL 021)'],
+    ['B2-021-08', '021', 'Électricité', 'mcq', 'Quel équipement convertit le courant alternatif en courant continu ?', ['Le TRU (transformateur-redresseur)', 'L\'onduleur statique (static inverter)', 'L\'IDG', 'Le bus tie'], 0, 'TRU : AC → DC. Onduleur statique : DC → AC. IDG : génératrice à vitesse constante intégrée.', 'Systèmes électriques (manuels ATPL 021)'],
+    ['B2-021-09', '021', 'Électricité', 'mcq', 'Un IDG a été déconnecté en vol (disconnect). Quand peut-il être reconnecté ?', ['Seulement au sol, par la maintenance', 'Immédiatement, en réarmant le bouton', 'Après 5 minutes de refroidissement', 'Dès que la température d\'huile est normale'], 0, 'La déconnexion mécanique (surchauffe ou basse pression d\'huile) n\'est pas réversible en vol : réarmement au sol, moteur arrêté.', 'Systèmes électriques (manuels ATPL 021)'],
+    ['B2-021-10', '021', 'Pressurisation', 'mcq', 'La pression différentielle de cabine est :', ['la différence entre la pression cabine et la pression extérieure', 'la différence entre l\'altitude cabine et l\'altitude avion', 'la variation de pression cabine par minute', 'la pression d\'air fournie par les packs'], 0, 'ΔP = pression cabine − pression ambiante ; elle est limitée par la structure (soupape de sécurité).', 'Pressurisation (manuels ATPL 021)'],
+    ['B2-021-11', '021', 'Pressurisation', 'mcq', 'Selon CS-25, quelle altitude cabine maximale ne doit pas être dépassée en exploitation normale à l\'altitude maximale d\'exploitation ?', ['8 000 ft', '10 000 ft', '6 000 ft', '14 000 ft'], 0, 'CS 25.841 : altitude-pression cabine n\'excédant pas 8 000 ft dans les conditions normales d\'exploitation.', 'CS 25.841(a)'],
+    ['B2-021-12', '021', 'Pressurisation', 'mcq', 'Quelle soupape empêche la pression extérieure de devenir supérieure à la pression cabine ?', ['La soupape de pression différentielle négative', 'La soupape de sécurité (surpression)', 'La vanne de régulation', 'La vanne de mélange'], 0, 'La soupape de dépression (negative pressure relief) s\'ouvre vers l\'intérieur, par exemple en descente rapide, pour protéger la structure.', 'Pressurisation (manuels ATPL 021)'],
+    ['B2-021-13', '021', 'Oxygène', 'truefalse', 'Un générateur chimique d\'oxygène passager, une fois déclenché, ne peut pas être arrêté.', ['Vrai', 'Faux'], 0, 'La réaction chimique (chlorate de sodium) produit de l\'oxygène et de la chaleur pendant environ 12 à 20 minutes, sans possibilité d\'arrêt.', 'Systèmes oxygène (manuels ATPL 021)'],
+    ['B2-021-14', '021', 'Freins et roues', 'mcq', 'À quoi servent les bouchons fusibles des jantes ?', ['À dégonfler le pneu en cas de surchauffe des freins pour éviter l\'éclatement', 'À indiquer l\'usure des freins', 'À gonfler le pneu automatiquement', 'À protéger contre l\'aquaplaning'], 0, 'Après un freinage très énergique (ex. décollage interrompu), les bouchons fondent et laissent échapper la pression.', 'Trains et freins (manuels ATPL 021)'],
+    ['B2-021-15', '021', 'Freins et roues', 'calc', 'Pression de gonflage du pneu : 144 psi. Vitesse approximative d\'aquaplaning dynamique (pneu en rotation) ?', ['108 kt', '144 kt', '92 kt', '130 kt'], 0, 'V ≈ 9 × √P = 9 × 12 = 108 kt (pneu en rotation). Pneu ne tournant pas : ≈ 7,7 × √P ≈ 92 kt.', 'Formule de Horne (manuels ATPL 021/032)'],
+    ['B2-021-16', '021', 'Carburant', 'mcq', 'Quel est le point de congélation maximal spécifié pour le Jet A-1 ?', ['−47 °C', '−40 °C', '−60 °C', '−30 °C'], 0, 'Jet A-1 : −47 °C maximum. Jet A (surtout aux États-Unis) : −40 °C.', 'Spécification DEF STAN 91-091 / ASTM D1655'],
+    ['B2-021-17', '021', 'Carburant', 'mcq', 'Sur un turboréacteur, quel est le rôle de l\'échangeur carburant / huile ?', ['Réchauffer le carburant (éviter les cristaux de glace) et refroidir l\'huile', 'Augmenter la pression carburant', 'Mesurer le débit', 'Filtrer l\'huile'], 0, 'Le carburant froid refroidit l\'huile ; en retour il est réchauffé, ce qui évite le colmatage des filtres par la glace.', 'Circuits carburant (manuels ATPL 021)'],
+    ['B2-021-18', '021', 'APU', 'mcq', 'Que fournit typiquement l\'APU au sol ?', ['De l\'électricité et de l\'air (prélèvement) pour le conditionnement et le démarrage', 'De la poussée pour le roulage', 'De la pression hydraulique uniquement', 'Du carburant aux moteurs'], 0, 'L\'APU entraîne une génératrice et fournit de l\'air comprimé (démarrage moteurs, packs).', 'APU (manuels ATPL 021)'],
+
+    /* ===================== 022 INSTRUMENTS ===================== */
+    ['B2-022-01', '022', 'Système pitot-statique', 'mcq', 'Le tube de Pitot est bouché par la glace, mais son drain reste ouvert ; la prise statique est libre. Que fait l\'anémomètre ?', ['Il tombe vers zéro', 'Il se comporte comme un altimètre', 'Il reste figé', 'Il indique la vitesse normale'], 0, 'La pression piégée s\'évacue par le drain jusqu\'à égaler la pression statique : l\'écart s\'annule, l\'indication tend vers zéro.', 'Instruments (manuels ATPL 022)'],
+    ['B2-022-02', '022', 'Système pitot-statique', 'mcq', 'La prise statique est bouchée en montée. Quelles indications ?', ['Altimètre figé, variomètre à zéro, anémomètre qui sous-indique', 'Altimètre figé, variomètre à zéro, anémomètre qui sur-indique', 'Tous les instruments normaux', 'Altimètre qui sur-indique'], 0, 'La pression statique piégée est supérieure à la pression réelle en montée : l\'écart avec la pression totale diminue, l\'anémomètre sous-indique.', 'Instruments (manuels ATPL 022)'],
+    ['B2-022-03', '022', 'Anémométrie / Mach', 'mcq', 'Quelle correction fait passer de la CAS à l\'EAS ?', ['La correction de compressibilité', 'La correction d\'erreur de position', 'La correction de densité', 'La correction d\'erreur instrumentale'], 0, 'IAS → CAS : erreurs d\'instrument et de position. CAS → EAS : compressibilité (sensible à haute vitesse et haute altitude). EAS → TAS : densité.', 'Instruments (manuels ATPL 022)'],
+    ['B2-022-04', '022', 'Altimètre', 'mcq', 'Par temps beaucoup plus froid que l\'atmosphère standard, l\'altitude vraie est :', ['inférieure à l\'altitude indiquée', 'supérieure à l\'altitude indiquée', 'égale à l\'altitude indiquée', 'égale au niveau de vol'], 0, 'L\'air froid est plus dense, les surfaces isobares sont plus basses : on est plus bas qu\'indiqué. D\'où les corrections de température sur les altitudes minimales.', 'OACI Doc 8168, Vol. I, corrections de température'],
+    ['B2-022-05', '022', 'Altimètre', 'calc', 'Règle approchée : 4 % par tranche de 10 °C d\'écart à l\'ISA. Hauteur au-dessus de la station 3 000 ft, température ISA −20 °C. Correction à ajouter aux altitudes minimales ?', ['Environ 240 ft', 'Environ 120 ft', 'Environ 600 ft', 'Environ 60 ft'], 0, '−20 °C → 8 % ; 8 % de 3 000 ft = 240 ft à ajouter (on est plus bas qu\'indiqué).', 'OACI Doc 8168, Vol. I (méthode approchée)'],
+    ['B2-022-06', '022', 'Anémométrie / Mach', 'mcq', 'En montée à CAS constante (sous la tropopause), le nombre de Mach :', ['augmente', 'diminue', 'reste constant', 'augmente puis diminue'], 0, 'La TAS augmente avec l\'altitude et la vitesse du son diminue avec la température : le Mach augmente.', 'Instruments (manuels ATPL 022)'],
+    ['B2-022-07', '022', 'Anémométrie / Mach', 'mcq', 'Qu\'est-ce que l\'altitude de changement (crossover altitude) en montée ?', ['L\'altitude où la CAS choisie et le Mach choisi correspondent à la même TAS', 'L\'altitude de transition', 'La tropopause', 'L\'altitude où la TAS est maximale'], 0, 'En dessous on tient la CAS, au-dessus le Mach (sinon on dépasserait le Mach choisi).', 'Instruments (manuels ATPL 022)'],
+    ['B2-022-08', '022', 'Anémométrie / Mach', 'calc', 'Vitesse du son ≈ 38,94 × √T (T en kelvins). À −56,5 °C (216,65 K), quelle est la TAS à Mach 0,80 ?', ['Environ 459 kt', 'Environ 530 kt', 'Environ 400 kt', 'Environ 573 kt'], 0, '√216,65 ≈ 14,72 → a ≈ 573 kt ; 0,80 × 573 ≈ 459 kt. (573 kt est la vitesse du son, pas la TAS.)', 'Formule de la vitesse du son (manuels ATPL 022)'],
+    ['B2-022-09', '022', 'Anémométrie / Mach', 'mcq', 'De quoi dépend la vitesse du son dans l\'air ?', ['Uniquement de la température', 'De la pression uniquement', 'De la densité uniquement', 'De l\'altitude pression uniquement'], 0, 'a = √(γRT) : seulement la température absolue.', 'Physique (manuels ATPL 022)'],
+    ['B2-022-10', '022', 'Température', 'mcq', 'Pourquoi la TAT (température totale) est-elle supérieure à la SAT (température statique) ?', ['À cause de l\'échauffement par compression (effet dynamique)', 'À cause du rayonnement solaire', 'À cause de la chaleur des moteurs', 'Elle ne l\'est pas'], 0, 'L\'air ralenti par la sonde s\'échauffe : TAT = SAT + élévation dynamique, d\'autant plus grande que la vitesse est élevée.', 'Instruments (manuels ATPL 022)'],
+    ['B2-022-11', '022', 'Gyroscopes', 'calc', 'Dérive apparente d\'un gyroscope due à la rotation de la Terre : 15° × sin(latitude) par heure. À 30° N ?', ['7,5° par heure', '15° par heure', '13° par heure', '0°'], 0, '15 × sin 30° = 15 × 0,5 = 7,5°/h. Maximale aux pôles (15°/h), nulle à l\'équateur.', 'Instruments (manuels ATPL 022)'],
+    ['B2-022-12', '022', 'Compas', 'mcq', 'Hémisphère nord, cap est, on accélère. Que fait le compas magnétique ?', ['Il indique un virage vers le nord', 'Il indique un virage vers le sud', 'Il reste stable', 'Il tourne de 180°'], 0, 'Erreur d\'accélération (hémisphère nord) : accélération → indication vers le nord ; décélération → vers le sud.', 'Instruments (manuels ATPL 022)'],
+    ['B2-022-13', '022', 'Radioaltimètre', 'mcq', 'Que mesure le radioaltimètre ?', ['La hauteur au-dessus du sol survolé', 'L\'altitude au-dessus du niveau de la mer', 'L\'altitude pression', 'La distance oblique à la station'], 0, 'Il mesure le temps aller-retour d\'une onde (bande 4,2–4,4 GHz) vers le sol, en général jusqu\'à 2 500 ft.', 'Instruments (manuels ATPL 022)'],
+    ['B2-022-14', '022', 'GPWS / TAWS', 'mcq', 'Quel mode du GPWS alerte en cas de taux de descente excessif ?', ['Mode 1', 'Mode 3', 'Mode 5', 'Mode 4'], 0, 'Mode 1 : taux de descente excessif. Mode 2 : rapprochement excessif du relief. Mode 3 : perte d\'altitude après décollage. Mode 4 : marge insuffisante hors configuration d\'atterrissage. Mode 5 : sous le glide.', 'Instruments (manuels ATPL 022)'],
+    ['B2-022-15', '022', 'TCAS / ACAS', 'mcq', 'Un avis de résolution (RA) TCAS est contraire à l\'instruction que vient de donner le contrôle. Que faire ?', ['Suivre le RA et informer le contrôle dès que possible', 'Suivre l\'instruction du contrôle', 'Attendre une confirmation du contrôle', 'Choisir la manœuvre qui semble la plus sûre'], 0, 'Le pilote suit le RA même s\'il contredit une instruction ATC, puis annonce « TCAS RA » au contrôle.', 'OACI Doc 8168, Vol. III · Doc 4444, 15.7.3'],
+    ['B2-022-16', '022', 'Centrale inertielle', 'mcq', 'Comment évolue l\'erreur de position d\'une centrale inertielle non recalée ?', ['Elle augmente avec le temps', 'Elle diminue avec le temps', 'Elle reste constante', 'Elle s\'annule toutes les 84 minutes'], 0, 'L\'erreur croît avec le temps (avec une oscillation de Schuler de 84 min). D\'où le recalage par GNSS ou DME/DME.', 'Systèmes inertiels (manuels ATPL 022/061)'],
+    ['B2-022-17', '022', 'Centrale inertielle', 'mcq', 'Pendant l\'alignement d\'une centrale inertielle, l\'avion doit :', ['rester immobile', 'rouler en ligne droite', 'être en vol', 'pointer vers le nord'], 0, 'L\'alignement détermine la verticale et le nord vrai à partir de la gravité et de la rotation terrestre : tout mouvement le perturbe.', 'Systèmes inertiels (manuels ATPL 022)'],
+
+    /* ===================== 031 MASSE ET CENTRAGE ===================== */
+    ['B2-031-01', '031', 'Définitions des masses', 'mcq', 'Que comprend la masse de base opérationnelle (DOM) en plus de la masse de base ?', ['L\'équipage et ses bagages, le catering et l\'équipement passagers amovible, l\'eau potable et les produits des toilettes', 'Le carburant de délestage', 'Les passagers et leurs bagages', 'Le fret'], 0, 'AMC1 CAT.POL.MAB.100(d) : la DOM inclut l\'équipage et ses bagages, le catering et l\'équipement de service amovible, l\'eau et les produits chimiques des toilettes.', 'AMC1 CAT.POL.MAB.100(d)'],
+    ['B2-031-02', '031', 'Définitions des masses', 'mcq', 'La masse prévue à l\'atterrissage est égale à :', ['la masse au décollage moins le carburant d\'étape', 'la ZFM plus le carburant d\'étape', 'la DOM plus le carburant de réserve', 'la masse au décollage moins le carburant total'], 0, 'LM = TOM − trip fuel ; le carburant restant (réserves, dégagement, extra) est encore à bord.', 'Définitions masse et centrage (manuels ATPL 031)'],
+    ['B2-031-03', '031', 'Définitions des masses', 'mcq', 'Pourquoi existe-t-il une masse maximale sans carburant (MZFM) ?', ['Pour limiter le moment de flexion à l\'emplanture des ailes', 'Pour limiter la charge sur le train', 'Pour limiter la consommation', 'Pour limiter la longueur de décollage'], 0, 'Le carburant dans les ailes soulage la flexion due à la portance ; au-delà de la MZFM, toute charge supplémentaire doit être du carburant.', 'Masse et centrage (manuels ATPL 031)'],
+    ['B2-031-04', '031', 'Définitions des masses', 'mcq', 'La charge marchande (traffic load) comprend :', ['les passagers, les bagages, le fret et la charge non commerciale', 'l\'équipage et le catering', 'le carburant de délestage', 'le carburant et les passagers'], 0, 'Traffic load = passagers, bagages, fret, y compris la charge non payante. L\'équipage fait partie de la DOM.', 'Définitions masse et centrage (manuels ATPL 031)'],
+    ['B2-031-05', '031', 'Masses standard', 'mcq', 'Avion de 30 sièges passagers ou plus, vol régulier (hors vacances). Masse standard « tous adultes » (bagage à main inclus) ?', ['84 kg', '88 kg', '76 kg', '70 kg'], 0, 'Tableau 1 : homme 88 kg, femme 70 kg, tous adultes 84 kg (vols hors charters vacances), enfant 35 kg.', 'AMC1 CAT.POL.MAB.100(e), tableau 1'],
+    ['B2-031-06', '031', 'Masses standard', 'mcq', 'Avion de 20 sièges ou plus. Masse standard d\'un enfant ?', ['35 kg', '30 kg', '40 kg', '25 kg'], 0, 'Les enfants comptent 35 kg. Un nourrisson sur les genoux d\'un adulte est inclus dans la masse de l\'adulte.', 'AMC1 CAT.POL.MAB.100(e), tableau 1'],
+    ['B2-031-07', '031', 'Calcul de centrage', 'calc', 'Masse A : 1 000 kg à 2 m de la référence ; masse B : 500 kg à 5 m. Position du centre de gravité ?', ['3 m', '3,5 m', '2,5 m', '4 m'], 0, 'Moments : 1 000 × 2 + 500 × 5 = 4 500 kg·m ; 4 500 / 1 500 = 3 m.', 'Calcul de centrage (manuels ATPL 031)'],
+    ['B2-031-08', '031', 'Calcul de centrage', 'calc', 'CG à 20 m de la référence, LEMAC à 18 m, corde aérodynamique moyenne 8 m. CG en % de MAC ?', ['25 %', '20 %', '22,5 %', '10 %'], 0, '(20 − 18) / 8 = 0,25 → 25 % MAC.', 'Calcul de centrage (manuels ATPL 031)'],
+    ['B2-031-09', '031', 'Déplacement de charge', 'calc', 'Avion de 60 000 kg. On déplace 500 kg de 12 m vers l\'arrière. Déplacement du CG ?', ['0,1 m vers l\'arrière', '0,1 m vers l\'avant', '1 m vers l\'arrière', '0,5 m vers l\'arrière'], 0, 'ΔCG = m × d / M = 500 × 12 / 60 000 = 0,1 m, dans le sens du déplacement.', 'Calcul de centrage (manuels ATPL 031)'],
+    ['B2-031-10', '031', 'Limites de centrage', 'mcq', 'Qu\'est-ce qui détermine principalement la limite avant de centrage ?', ['La capacité de la gouverne de profondeur à cabrer (rotation, arrondi)', 'La stabilité longitudinale minimale', 'La résistance du train principal', 'La consommation de carburant'], 0, 'Trop en avant, la profondeur n\'a plus assez d\'autorité pour cabrer à basse vitesse. La limite arrière, elle, est fixée par la stabilité.', 'Masse et centrage (manuels ATPL 031/081)'],
+    ['B2-031-11', '031', 'Centrage et performances', 'mcq', 'Un centrage trop arrière entraîne principalement :', ['une stabilité longitudinale réduite et une commandabilité dégradée', 'une vitesse de décrochage plus élevée', 'une augmentation de la consommation', 'des efforts au manche plus importants'], 0, 'CG arrière : moins stable ; au-delà de la limite arrière (point neutre), instable.', 'Masse et centrage (manuels ATPL 031/081)'],
+    ['B2-031-12', '031', 'Conversions', 'calc', 'Masse volumique du carburant 0,8 kg/L. Masse de 10 000 L ?', ['8 000 kg', '12 500 kg', '10 000 kg', '800 kg'], 0, '10 000 × 0,8 = 8 000 kg.', 'Conversions (manuels ATPL 031)'],
+    ['B2-031-13', '031', 'Conversions', 'calc', '1 000 US gallons de carburant à 0,8 kg/L : masse approximative ? (1 USG = 3,785 L)', ['Environ 3 030 kg', 'Environ 3 785 kg', 'Environ 4 730 kg', 'Environ 800 kg'], 0, '1 000 × 3,785 = 3 785 L ; × 0,8 ≈ 3 028 kg.', 'Conversions (manuels ATPL 031)'],
+    ['B2-031-14', '031', 'Masses maximales', 'mcq', 'La masse réglementaire au décollage est :', ['la plus faible des masses limitées (structure, performances de décollage et de montée, obstacles, atterrissage + carburant d\'étape)', 'toujours la MTOM structurale', 'la ZFM + le carburant maximum', 'la masse à l\'atterrissage + 10 %'], 0, 'On retient la limitation la plus contraignante du jour.', 'Masse et performances (manuels ATPL 031/032)'],
+
+    /* ===================== 032 PERFORMANCES ===================== */
+    ['B2-032-01', '032', 'Vitesses de décollage', 'mcq', 'Quelle relation est toujours vraie ?', ['VMCG ≤ V1 ≤ VR', 'V1 ≤ VMCG ≤ VR', 'VR ≤ V1 ≤ V2', 'V2 ≤ V1'], 0, 'V1 doit permettre le contrôle au sol après panne (≥ VMCG) et ne pas dépasser VR.', 'CS 25.107'],
+    ['B2-032-02', '032', 'Vitesses de décollage', 'mcq', 'Selon CS-25, V2 minimale doit être au moins égale à :', ['1,13 VSR et 1,10 VMCA', '1,2 VS et VMCG', '1,3 VSR', 'VR + 10 kt'], 0, 'V2MIN ≥ 1,13 VSR (pour la plupart des jets) et ≥ 1,10 VMCA.', 'CS 25.107(b)'],
+    ['B2-032-03', '032', 'Vitesses de décollage', 'mcq', 'Pour la démonstration de VMCA, l\'inclinaison maximale vers le moteur en fonctionnement est de :', ['5°', '10°', '15°', '0°'], 0, 'VMCA est déterminée avec au plus 5° d\'inclinaison du côté du moteur en fonctionnement.', 'CS 25.149'],
+    ['B2-032-04', '032', 'Distances de décollage', 'mcq', 'Comment varie la distance de décollage requise quand l\'altitude-pression et la température augmentent ?', ['Elle augmente', 'Elle diminue', 'Elle ne varie pas', 'Elle augmente avec l\'altitude mais diminue avec la température'], 0, 'Densité plus faible : moins de poussée et de portance, TAS plus élevée à IAS donnée → distance plus longue.', 'Performances (manuels ATPL 032)'],
+    ['B2-032-05', '032', 'Distances de décollage', 'mcq', 'Dans les calculs de performances, quelle part du vent est prise en compte ?', ['50 % du vent de face, 150 % du vent arrière', '100 % du vent de face, 100 % du vent arrière', '150 % du vent de face, 50 % du vent arrière', '50 % du vent de face, 100 % du vent arrière'], 0, 'Facteurs réglementaires de prudence : pas plus de 50 % du vent de face et au moins 150 % du vent arrière.', 'CS 25.105(d) · CAT.POL.A.205'],
+    ['B2-032-06', '032', 'Distances de décollage', 'mcq', 'Un prolongement d\'arrêt (stopway) augmente :', ['l\'ASDA', 'la TORA', 'la LDA', 'la TODA uniquement'], 0, 'Stopway : surface où l\'on peut s\'arrêter en cas d\'interruption → ASDA. Clearway : prolongement dégagé → TODA.', 'OACI Annexe 14 · performances (manuels ATPL 032)'],
+    ['B2-032-07', '032', 'Distances de décollage', 'mcq', 'Sur piste sèche, quelle est la hauteur de passage (screen height) pour la distance de décollage d\'un avion de classe A ?', ['35 ft', '50 ft', '15 ft', '100 ft'], 0, '35 ft sur piste sèche. Sur piste mouillée avec panne moteur, 15 ft.', 'CS 25.113'],
+    ['B2-032-08', '032', 'Pente et vario', 'mcq', 'Bimoteur, moteur en panne : pente de montée brute minimale en 2e segment ?', ['2,4 %', '1,2 %', '3,2 %', '0 % (positive)'], 0, 'Bimoteur : 1er segment positive, 2e segment 2,4 %, segment final 1,2 %.', 'CS/FAR 25.121(b)'],
+    ['B2-032-09', '032', 'Pente et vario', 'mcq', 'Bimoteur : pente de montée minimale en segment final de décollage (moteur en panne) ?', ['1,2 %', '2,4 %', '2,1 %', '3,2 %'], 0, 'Segment final (VFTO, puissance maximale continue) : 1,2 % pour un bimoteur.', 'CS/FAR 25.121(c)'],
+    ['B2-032-10', '032', 'Pente et vario', 'mcq', 'Pente minimale en montée d\'atterrissage (landing climb, tous moteurs, configuration atterrissage) ?', ['3,2 %', '2,1 %', '2,4 %', '1,2 %'], 0, 'Landing climb : 3,2 % tous moteurs. Approach climb (un moteur en panne, bimoteur) : 2,1 %.', 'CS/FAR 25.119 et 25.121(d)'],
+    ['B2-032-11', '032', 'Pente et vario', 'mcq', 'Pour un bimoteur, quelle est la différence entre pente brute et pente nette au décollage ?', ['0,8 %', '0,5 %', '1,0 %', '0,9 %'], 0, 'Trajectoire nette = brute − 0,8 % (bimoteur), 0,9 % (trimoteur), 1,0 % (quadrimoteur).', 'CS 25.115'],
+    ['B2-032-12', '032', 'Pente et vario', 'calc', 'Pente de 5 % à une vitesse sol de 120 kt. Vitesse verticale approximative ?', ['Environ 600 ft/min', 'Environ 300 ft/min', 'Environ 1 200 ft/min', 'Environ 60 ft/min'], 0, 'Vz (ft/min) ≈ pente (%) × GS (kt) ≈ 5 × 120 = 600 ft/min (plus exactement × 1,013).', 'Performances (manuels ATPL 032)'],
+    ['B2-032-13', '032', 'Croisière', 'mcq', 'Pour un avion à réaction, la vitesse de distance franchissable maximale est d\'environ :', ['1,32 × la vitesse de traînée minimale (Vmd)', 'Vmd', '0,76 × Vmd', 'la vitesse de décrochage + 30 %'], 0, 'Jet : autonomie maximale à Vmd ; distance maximale à environ 1,32 Vmd.', 'Performances (manuels ATPL 032)'],
+    ['B2-032-14', '032', 'Croisière', 'mcq', 'Quand la masse diminue en croisière, l\'altitude optimale :', ['augmente', 'diminue', 'ne change pas', 'devient égale au plafond de propulsion'], 0, 'Plus léger, l\'avion peut voler à finesse optimale plus haut : d\'où les montées par paliers.', 'Performances (manuels ATPL 032)'],
+    ['B2-032-15', '032', 'Plané', 'mcq', 'À finesse maximale, l\'augmentation de la masse :', ['ne change pas la distance de plané mais augmente la vitesse de plané optimale', 'augmente la distance de plané', 'diminue la distance de plané', 'diminue la vitesse de plané optimale'], 0, 'La finesse maximale ne dépend pas de la masse ; seule la vitesse associée augmente (∝ √masse).', 'Performances (manuels ATPL 032/081)'],
+    ['B2-032-16', '032', 'Vitesses de décollage', 'mcq', 'Qu\'est-ce que la VMCG ?', ['La vitesse minimale de contrôle au sol après panne moteur, avec les seules commandes aérodynamiques', 'La vitesse minimale de contrôle en vol', 'La vitesse de décision', 'La vitesse de décrochage au sol'], 0, 'VMCG : garder la trajectoire au sol sans la roulette de nez (palonnier seul) après panne du moteur critique.', 'CS 25.149(e)'],
+    ['B2-032-17', '032', 'Décollage poussée réduite', 'mcq', 'Avec la méthode de la température supposée (flex), on décolle avec une poussée :', ['réduite, calculée pour une température plus élevée que la température réelle', 'maximale', 'réduite, calculée pour une température plus basse que la réelle', 'de montée'], 0, 'La poussée correspond à une température fictive plus chaude, compatible avec les performances requises, ce qui ménage les moteurs.', 'AMC 25-13 (poussée réduite)'],
+
+    /* ===================== 033 PRÉPARATION DU VOL ===================== */
+    ['B2-033-01', '033', 'Plan de vol OACI', 'mcq', 'Case 8 du plan de vol : que signifie la lettre « Y » ?', ['Vol d\'abord IFR, puis VFR', 'Vol d\'abord VFR, puis IFR', 'Vol entièrement IFR', 'Vol militaire'], 0, 'I = IFR ; V = VFR ; Y = IFR puis VFR ; Z = VFR puis IFR.', 'OACI Doc 4444, appendice 2'],
+    ['B2-033-02', '033', 'Plan de vol OACI', 'mcq', 'Catégorie de turbulence de sillage « M » : quelle masse maximale certifiée au décollage ?', ['Plus de 7 000 kg et moins de 136 000 kg', 'Moins de 7 000 kg', '136 000 kg ou plus', 'Plus de 5 700 kg'], 0, 'L : 7 000 kg ou moins. M : entre 7 000 et 136 000 kg. H : 136 000 kg ou plus. J : types désignés (A380).', 'OACI Doc 4444, 4.9.1'],
+    ['B2-033-03', '033', 'Plan de vol OACI', 'mcq', 'Case 15 du plan de vol : « N0450F350 » signifie :', ['vitesse vraie 450 kt, niveau FL350', 'vitesse sol 450 kt, altitude 3 500 ft', 'Mach 0,45 au FL350', 'vitesse indiquée 450 kt, FL350'], 0, 'N = nœuds de vitesse vraie (TAS) sur 4 chiffres ; F = niveau de vol sur 3 chiffres.', 'OACI Doc 4444, appendice 2'],
+    ['B2-033-04', '033', 'Plan de vol OACI', 'mcq', 'Case 10 : que signifie la lettre « S » pour l\'équipement ?', ['Équipement normalisé : VHF RTF, VOR et ILS', 'Équipement satellite', 'Transpondeur mode S', 'SELCAL'], 0, '« S » = équipement standard (VHF radiotéléphonie, VOR, ILS), sauf autre prescription de l\'autorité.', 'OACI Doc 4444, appendice 2'],
+    ['B2-033-05', '033', 'Plan de vol OACI', 'mcq', 'Au plus tard quand doit-on déposer un plan de vol IFR (cas général OACI) ?', ['60 minutes avant l\'heure estimée de départ du poste (EOBT)', '30 minutes avant', '3 heures avant', '10 minutes avant'], 0, 'En règle générale, au moins 60 min avant l\'EOBT (davantage pour certains vols soumis à la régulation des flux).', 'OACI Doc 4444, 11.4.2.2 · SERA.4001'],
+    ['B2-033-06', '033', 'Politique carburant', 'mcq', 'Que couvre le carburant de roulage (taxi fuel) ?', ['Le carburant consommé avant le décollage, y compris l\'APU', 'Le roulage à l\'arrivée', 'L\'attente au point d\'arrêt uniquement', 'Le carburant de remise de gaz'], 0, 'Taxi fuel : mise en route, APU, roulage jusqu\'au décollage, compte tenu des conditions locales.', 'CAT.OP.MPA.181 · AMC'],
+    ['B2-033-07', '033', 'Politique carburant', 'mcq', 'Le carburant de dégagement (alternate fuel) doit permettre :', ['une remise de gaz à destination, puis le vol jusqu\'au dégagement, l\'approche et l\'atterrissage', 'une attente de 30 min à destination', 'le vol retour vers le départ', 'une approche supplémentaire à destination'], 0, 'Il couvre la remise de gaz (MAPt), la montée, la croisière, la descente, l\'approche et l\'atterrissage au dégagement.', 'AMC CAT.OP.MPA.181'],
+    ['B2-033-08', '033', 'Calcul temps / carburant', 'calc', 'Distance 1 260 NM, vitesse sol 420 kt, consommation 2 400 kg/h. Carburant d\'étape ?', ['7 200 kg', '6 000 kg', '8 400 kg', '5 040 kg'], 0, 'Temps = 1 260 / 420 = 3 h ; 3 × 2 400 = 7 200 kg.', 'Calcul de navigation (manuels ATPL 033)'],
+    ['B2-033-09', '033', 'Point critique / PNR', 'calc', 'Distance 1 000 NM. Vitesse sol aller 400 kt, retour 600 kt. Distance du point équitemps (point critique) depuis le départ ?', ['600 NM', '400 NM', '500 NM', '667 NM'], 0, 'D_ETP = D × GS retour / (GS aller + GS retour) = 1 000 × 600 / 1 000 = 600 NM.', 'Calcul ETP (manuels ATPL 033)'],
+    ['B2-033-10', '033', 'Point critique / PNR', 'calc', 'Autonomie utilisable 5 h. GS aller 400 kt, GS retour 600 kt. Distance du point de non-retour ?', ['1 200 NM', '1 000 NM', '2 000 NM', '1 500 NM'], 0, 'Temps jusqu\'au PNR = E × H / (O + H) = 5 × 600 / 1 000 = 3 h ; 3 × 400 = 1 200 NM.', 'Calcul PNR (manuels ATPL 033)'],
+    ['B2-033-11', '033', 'Altitudes de sécurité', 'mcq', 'Sur cartes Jeppesen, quelle marge assure la Grid MORA au-dessus d\'un relief culminant à 3 000 ft ?', ['1 000 ft', '2 000 ft', '500 ft', '1 500 ft'], 0, 'Grid MORA : 1 000 ft au-dessus du point le plus haut si celui-ci est à 5 000 ft ou moins ; 2 000 ft au-dessus de 5 000 ft.', 'Jeppesen, Introduction — Grid MORA'],
+    ['B2-033-12', '033', 'Information aéronautique', 'mcq', 'Dans l\'AIP, quelle partie contient les informations propres à chaque aérodrome ?', ['AD', 'GEN', 'ENR', 'NOTAM'], 0, 'AIP : GEN (généralités), ENR (en route), AD (aérodromes).', 'OACI Annexe 15 / Doc 10066 (PANS-AIM)'],
+    ['B2-033-13', '033', 'Calcul temps / carburant', 'calc', 'TAS 200 kt, vent de face 30 kt. Temps pour parcourir 255 NM ?', ['1 h 30', '1 h 17', '1 h 45', '1 h 15'], 0, 'GS = 200 − 30 = 170 kt ; 255 / 170 = 1,5 h.', 'Calcul de navigation (manuels ATPL 033)'],
+
+    /* ===================== 040 PERFORMANCES HUMAINES ===================== */
+    ['B2-040-01', '040', 'Hypoxie', 'mcq', 'Ordre de grandeur du temps de conscience utile (TUC) à FL350, au repos ?', ['30 à 60 secondes', '3 à 5 minutes', '15 à 20 minutes', '5 secondes'], 0, 'Valeurs indicatives : FL250 3 à 5 min ; FL300 1 à 2 min ; FL350 30 à 60 s ; FL400 15 à 20 s. Beaucoup moins en décompression rapide ou en activité.', 'Physiologie aéronautique (manuels ATPL 040)'],
+    ['B2-040-02', '040', 'Hypoxie', 'mcq', 'Quelle hypoxie est provoquée par l\'intoxication au monoxyde de carbone ?', ['Hypoxie anémique', 'Hypoxie hypoxique', 'Hypoxie stagnante', 'Hypoxie histotoxique'], 0, 'Le CO se fixe sur l\'hémoglobine (environ 200 fois plus que l\'O₂) : le sang transporte moins d\'oxygène (anémique). Hypoxique = altitude ; stagnante = mauvaise circulation (facteur de charge) ; histotoxique = cellules intoxiquées (alcool).', 'Physiologie aéronautique (manuels ATPL 040)'],
+    ['B2-040-03', '040', 'Hyperventilation', 'mcq', 'Quelle est la cause de l\'hyperventilation ?', ['Une baisse excessive du CO₂ dans le sang due à une respiration trop rapide', 'Un manque d\'oxygène', 'Un excès de CO₂', 'Un excès d\'azote'], 0, 'Respiration trop rapide (stress, peur) → hypocapnie. Symptômes proches de l\'hypoxie (fourmillements, vertiges). Remède : ralentir la respiration.', 'Physiologie aéronautique (manuels ATPL 040)'],
+    ['B2-040-04', '040', 'Plongée et vol', 'mcq', 'Recommandation usuelle avant de voler après une plongée en scaphandre ayant nécessité des paliers de décompression ?', ['Attendre au moins 24 h', 'Attendre 2 h', 'Aucune restriction', 'Attendre 6 h'], 0, 'Recommandation courante enseignée : 12 h après une plongée sans palier, 24 h après une plongée avec paliers (risque d\'accident de décompression).', 'Physiologie aéronautique (manuels ATPL 040)'],
+    ['B2-040-05', '040', 'Vision', 'mcq', 'Quelles cellules de la rétine permettent surtout la vision de nuit ?', ['Les bâtonnets, en périphérie', 'Les cônes, au centre', 'Les cellules du point aveugle', 'Les cônes, en périphérie'], 0, 'Les bâtonnets, sensibles à faible luminosité, sont en périphérie : la nuit on regarde légèrement à côté de l\'objet. Adaptation complète à l\'obscurité : environ 30 min.', 'Physiologie aéronautique (manuels ATPL 040)'],
+    ['B2-040-06', '040', 'Illusions sensorielles', 'mcq', 'Quels capteurs de l\'oreille interne détectent les accélérations angulaires ?', ['Les canaux semi-circulaires', 'Les otolithes', 'La cochlée', 'Le tympan'], 0, 'Canaux semi-circulaires : rotations (accélérations angulaires). Otolithes (utricule, saccule) : accélérations linéaires et gravité.', 'Physiologie aéronautique (manuels ATPL 040)'],
+    ['B2-040-07', '040', 'Illusions sensorielles', 'mcq', 'Approche de nuit au-dessus de l\'eau ou d\'un terrain sans lumière vers une piste éclairée (« trou noir »). Quel risque ?', ['Se croire trop haut et faire une approche trop basse', 'Se croire trop bas et faire une approche trop haute', 'Se croire en virage', 'Aucun si la piste est éclairée'], 0, 'Sans repères au premier plan, on surestime sa hauteur ; d\'où des impacts avant la piste. Utiliser le glide, le PAPI ou une approche aux instruments.', 'Physiologie aéronautique (manuels ATPL 040)'],
+    ['B2-040-08', '040', 'Illusions sensorielles', 'mcq', 'Piste en montée (upslope) en approche à vue : quelle illusion et quel risque ?', ['Impression d\'être trop haut → risque d\'approche trop basse', 'Impression d\'être trop bas → risque d\'approche trop haute', 'Impression d\'aller trop vite', 'Aucune illusion'], 0, 'Piste montante ou plus étroite que d\'habitude → sensation d\'être haut → on descend trop. Piste descendante ou plus large → effet inverse.', 'Physiologie aéronautique (manuels ATPL 040)'],
+    ['B2-040-09', '040', 'Alcool', 'mcq', 'Taux d\'alcoolémie maximal au début d\'une période de service de vol (Part-CAT, sauf règle nationale plus stricte) ?', ['0,2 g/L (0,2 ‰)', '0,5 g/L', '0,8 g/L', '0 g/L'], 0, 'AMC : ne pas dépasser le plus bas des deux, exigence nationale ou 0,2 pour mille ; aucune consommation pendant la période de service ou l\'astreinte.', 'AMC1 CAT.GEN.MPA.100(c)(1)'],
+    ['B2-040-10', '040', 'Fatigue', 'mcq', 'Selon la définition EASA (FTL), quelle plage horaire correspond au creux circadien (WOCL) ?', ['02h00 – 05h59', '00h00 – 04h00', '13h00 – 15h00', '22h00 – 02h00'], 0, 'WOCL : de 02h00 à 05h59 dans le fuseau auquel l\'équipage est acclimaté.', 'Part-ORO, ORO.FTL.105'],
+    ['B2-040-11', '040', 'Stress et performance', 'mcq', 'Selon la loi de Yerkes-Dodson, la performance est maximale quand le niveau d\'éveil (stress) est :', ['moyen', 'minimal', 'maximal', 'nul'], 0, 'Courbe en U inversé : trop peu de stimulation (ennui) ou trop (surcharge) dégrade la performance.', 'Facteurs humains (manuels ATPL 040)'],
+    ['B2-040-12', '040', 'Mémoire', 'mcq', 'Capacité usuelle de la mémoire de travail (à court terme) ?', ['Environ 7 ± 2 éléments', 'Environ 20 éléments', 'Illimitée', '2 éléments'], 0, 'Environ 7 ± 2 éléments pendant une vingtaine de secondes sans répétition ; d\'où le collationnement et les check-lists écrites.', 'Facteurs humains (manuels ATPL 040)'],
+    ['B2-040-13', '040', 'Attitudes dangereuses', 'mcq', 'Quel « antidote » correspond à l\'attitude dangereuse « invulnérabilité » ?', ['« Ça peut m\'arriver à moi aussi »', '« Pas si vite, réfléchis d\'abord »', '« Suis les règles, elles sont souvent justes »', '« Je ne suis pas impuissant »'], 0, 'Anti-autorité → suivre les règles ; impulsivité → pas si vite ; invulnérabilité → ça peut m\'arriver ; macho → prendre des risques est stupide ; résignation → je ne suis pas impuissant.', 'Facteurs humains (FAA Aeronautical Decision Making, manuels ATPL 040)'],
+    ['B2-040-14', '040', 'CRM', 'mcq', 'Un gradient d\'autorité trop fort dans le cockpit risque surtout de :', ['dissuader le copilote de signaler une erreur du commandant', 'rendre les décisions trop lentes par excès de discussion', 'supprimer le leadership', 'améliorer la communication'], 0, 'Trop fort : l\'équipier n\'ose pas intervenir. Trop faible : manque de leadership, décisions floues.', 'CRM (manuels ATPL 040)'],
+    ['B2-040-15', '040', 'TEM', 'mcq', 'Dans le modèle TEM, un orage sur la route prévue est :', ['une menace (threat)', 'une erreur', 'un état indésirable de l\'avion', 'une violation'], 0, 'Menace : événement extérieur à l\'équipage qui augmente la complexité. Erreur : action ou inaction de l\'équipage. État indésirable : écart de trajectoire ou de configuration.', 'OACI Doc 9683 · LOSA (TEM)'],
+
+    /* ===================== 050 MÉTÉOROLOGIE ===================== */
+    ['B2-050-01', '050', 'Atmosphère standard', 'mcq', 'Dans l\'atmosphère standard OACI, quelle est la température à la tropopause (11 km) ?', ['−56,5 °C', '−50 °C', '−60 °C', '−44,5 °C'], 0, 'ISA : 15 °C et 1 013,25 hPa au niveau de la mer, −6,5 °C/km (≈ −1,98 °C/1 000 ft) jusqu\'à 11 km, puis −56,5 °C constant.', 'OACI Doc 7488 (atmosphère type)'],
+    ['B2-050-02', '050', 'Atmosphère standard', 'calc', 'Température ISA au FL200 ?', ['−25 °C', '−15 °C', '−40 °C', '−5 °C'], 0, '15 − 2 × 20 = −25 °C (règle des 2 °C par 1 000 ft).', 'OACI Doc 7488'],
+    ['B2-050-03', '050', 'Stabilité', 'mcq', 'L\'air est absolument stable quand le gradient vertical réel de température est :', ['inférieur au gradient adiabatique saturé', 'supérieur au gradient adiabatique sec', 'compris entre les deux', 'égal au gradient adiabatique sec'], 0, 'Gradient réel < gradient saturé : stable. > gradient sec (≈ 3 °C/1 000 ft) : instable. Entre les deux : instabilité conditionnelle.', 'Météorologie (manuels ATPL 050)'],
+    ['B2-050-04', '050', 'Nuages', 'calc', 'Température 20 °C, point de rosée 12 °C. Base approximative des cumulus ?', ['3 200 ft', '1 600 ft', '2 400 ft', '8 000 ft'], 0, 'Base ≈ (T − Td) × 400 ft = 8 × 400 = 3 200 ft.', 'Météorologie (manuels ATPL 050)'],
+    ['B2-050-05', '050', 'Vent', 'mcq', 'Hémisphère nord, dos au vent : où se trouve la dépression ?', ['À gauche', 'À droite', 'Devant', 'Derrière'], 0, 'Loi de Buys-Ballot : dans l\'hémisphère nord, dos au vent, les basses pressions sont à gauche.', 'Météorologie (manuels ATPL 050)'],
+    ['B2-050-06', '050', 'Vent', 'mcq', 'Hémisphère nord : de la surface vers l\'altitude (sortie de la couche de frottement), le vent :', ['tourne à droite (vire) et forcit', 'tourne à gauche (recule) et faiblit', 'ne change pas', 'tourne à gauche et forcit'], 0, 'Au sol, le frottement ralentit le vent et le fait couper les isobares vers les basses pressions ; en altitude il devient géostrophique, plus fort et tourné à droite.', 'Météorologie (manuels ATPL 050)'],
+    ['B2-050-07', '050', 'Fronts', 'mcq', 'Après le passage d\'un front froid (hémisphère nord), on observe en général :', ['une baisse de température, une hausse de pression, une rotation du vent à droite et une meilleure visibilité', 'une hausse de température et une baisse de pression', 'un vent qui recule et de la bruine', 'un brouillard persistant'], 0, 'Air plus froid, plus sec, plus instable : averses, mais visibilité souvent meilleure hors averses.', 'Météorologie (manuels ATPL 050)'],
+    ['B2-050-08', '050', 'Orages', 'mcq', 'Quelle phase d\'un orage est caractérisée par des courants ascendants et descendants et le début des précipitations au sol ?', ['La maturité', 'Le stade cumulus', 'La dissipation', 'L\'initiation'], 0, 'Cumulus : ascendances. Maturité : ascendances et descendances, précipitations, rafales, grêle. Dissipation : descendances dominantes.', 'Météorologie (manuels ATPL 050)'],
+    ['B2-050-09', '050', 'Givrage', 'mcq', 'Dans un nuage, dans quelle plage de température le risque de givrage est-il généralement le plus fort ?', ['Entre 0 °C et environ −15 °C', 'Entre −20 °C et −40 °C', 'Entre +5 °C et 0 °C', 'Sous −40 °C'], 0, 'C\'est là que les gouttelettes surfondues sont les plus nombreuses et les plus grosses. Sous −40 °C, l\'eau est entièrement glacée.', 'Météorologie (manuels ATPL 050)'],
+    ['B2-050-10', '050', 'Givrage', 'mcq', 'La pluie verglaçante au sol indique généralement :', ['une couche d\'air plus chaud (> 0 °C) en altitude au-dessus d\'une couche froide', 'un air uniformément froid', 'un orage', 'du brouillard givrant'], 0, 'La neige fond dans la couche chaude puis les gouttes surfondues tombent dans l\'air froid : souvent à l\'avant d\'un front chaud (inversion).', 'Météorologie (manuels ATPL 050)'],
+    ['B2-050-11', '050', 'Brouillard', 'mcq', 'Le brouillard d\'advection se forme quand :', ['de l\'air chaud et humide se déplace au-dessus d\'une surface plus froide', 'le sol se refroidit par ciel clair et vent nul', 'de l\'air froid passe sur une mer chaude', 'il pleut sur un sol froid'], 0, 'Contrairement au brouillard de rayonnement, il peut se former et persister avec du vent, de jour comme de nuit.', 'Météorologie (manuels ATPL 050)'],
+    ['B2-050-12', '050', 'METAR / TAF', 'mcq', 'Dans un METAR, « BKN » signifie une couverture de :', ['5 à 7 octas', '3 à 4 octas', '1 à 2 octas', '8 octas'], 0, 'FEW 1–2, SCT 3–4, BKN 5–7, OVC 8 octas.', 'OACI Annexe 3'],
+    ['B2-050-13', '050', 'METAR / TAF', 'mcq', 'Le terme CAVOK implique notamment :', ['visibilité ≥ 10 km, pas de nuage sous 5 000 ft (ou l\'altitude minimale de secteur si plus élevée), pas de CB/TCU, pas de temps significatif', 'ciel totalement dégagé', 'visibilité ≥ 5 km et plafond ≥ 1 500 ft', 'pas de vent'], 0, 'CAVOK n\'exige pas un ciel clair : des nuages au-dessus de 5 000 ft (ou MSA) sont possibles.', 'OACI Annexe 3'],
+    ['B2-050-14', '050', 'METAR / TAF', 'mcq', 'Dans un TAF, « PROB30 » signifie :', ['une probabilité de 30 % que la condition se produise', 'une variation pendant 30 minutes', 'une visibilité de 3 000 m', 'un changement dans 30 minutes'], 0, 'Seules les valeurs PROB30 et PROB40 sont utilisées ; elles peuvent être associées à TEMPO.', 'OACI Annexe 3'],
+    ['B2-050-15', '050', 'Courant-jet et CAT', 'mcq', 'Par définition (OMM), un courant-jet est un vent d\'au moins :', ['60 kt', '30 kt', '100 kt', '150 kt'], 0, 'Courant-jet : vent fort concentré, d\'au moins 60 kt (30 m/s) le long de l\'axe.', 'OMM / manuels ATPL 050'],
+    ['B2-050-16', '050', 'Ondes orographiques', 'mcq', 'Sous un nuage lenticulaire, sous le vent d\'une montagne, quel phénomène dangereux peut-on trouver à basse altitude ?', ['Des rotors très turbulents', 'Du brouillard', 'Une inversion stable sans turbulence', 'Des orages en ligne'], 0, 'Les ondes de relief s\'accompagnent de rotors sous les crêtes de l\'onde, très turbulents.', 'Météorologie (manuels ATPL 050)'],
+    ['B2-050-17', '050', 'Tropopause', 'mcq', 'Où la tropopause est-elle la plus haute ?', ['À l\'équateur (environ 16 à 18 km)', 'Aux pôles', 'Aux latitudes moyennes', 'Elle a la même hauteur partout'], 0, 'Environ 16–18 km à l\'équateur, 8–9 km aux pôles.', 'Météorologie (manuels ATPL 050)'],
+    ['B2-050-18', '050', 'Cisaillement / microrafale', 'mcq', 'En finale, le vent de face diminue brutalement. Effet immédiat ?', ['L\'IAS diminue et l\'avion passe sous le plan', 'L\'IAS augmente et l\'avion passe au-dessus du plan', 'Aucun effet', 'L\'avion part en roulis'], 0, 'Perte de vent de face = perte de vitesse air et de portance : l\'avion s\'enfonce. Typique de la sortie d\'une microrafale.', 'Météorologie (manuels ATPL 050)'],
+    ['B2-050-19', '050', 'Messages', 'mcq', 'Lequel de ces phénomènes justifie l\'émission d\'un SIGMET ?', ['Une turbulence sévère', 'Une turbulence légère', 'Des cumulus de beau temps', 'Une visibilité de 6 km'], 0, 'SIGMET : phénomènes dangereux en route (orages noyés ou en ligne, turbulence sévère, givrage sévère, onde orographique sévère, cendres volcaniques, cyclone…).', 'OACI Annexe 3'],
+    ['B2-050-20', '050', 'Pression', 'mcq', 'Le QNH est :', ['la pression ramenée au niveau de la mer avec l\'atmosphère standard ; calé, l\'altimètre indique l\'altitude du terrain au sol', 'la pression au niveau de l\'aérodrome', 'la pression au niveau de la mer calculée avec la température réelle', 'toujours 1 013,25 hPa'], 0, 'QFE : pression au niveau du terrain (hauteur). QNH : réduite au niveau de la mer selon l\'ISA (altitude). QFF : réduite avec la température réelle (cartes météo).', 'Météorologie (manuels ATPL 050)'],
+
+    /* ===================== 061 NAVIGATION GÉNÉRALE ===================== */
+    ['B2-061-01', '061', 'Unités', 'mcq', 'Combien vaut un mille nautique ?', ['1 852 m', '1 609 m', '1 000 m', '6 080 m'], 0, '1 NM = 1 852 m (environ 6 076 ft) ; 1 minute d\'arc de latitude = 1 NM.', 'Navigation (manuels ATPL 061)'],
+    ['B2-061-02', '061', 'Distances', 'calc', 'Deux points sur le même méridien : 45° N et 50° N. Distance ?', ['300 NM', '500 NM', '150 NM', '600 NM'], 0, 'Le long d\'un méridien, 1° de latitude = 60 NM : 5 × 60 = 300 NM.', 'Navigation (manuels ATPL 061)'],
+    ['B2-061-03', '061', 'Convergence', 'calc', 'Écart de longitude 20°, latitude moyenne 30°. Angle de conversion (entre orthodromie et loxodromie) ?', ['5°', '10°', '17,3°', '2,5°'], 0, 'Convergence = Δλ × sin(lat moyenne) = 20 × 0,5 = 10° ; angle de conversion = convergence / 2 = 5°.', 'Navigation (manuels ATPL 061)'],
+    ['B2-061-04', '061', 'Orthodromie / loxodromie', 'mcq', 'Sur une carte de Mercator, quelle ligne est représentée par une droite ?', ['La loxodromie', 'L\'orthodromie', 'Les deux', 'Aucune'], 0, 'Mercator : loxodromies rectilignes. Lambert conique conforme : une droite est très proche d\'une orthodromie.', 'Navigation (manuels ATPL 061)'],
+    ['B2-061-05', '061', 'Temps', 'calc', 'Écart d\'heure solaire (LMT) entre deux points distants de 45° de longitude ?', ['3 h', '4 h 30', '45 min', '1 h 30'], 0, '15° = 1 h, donc 45° = 3 h (1° = 4 min).', 'Navigation (manuels ATPL 061)'],
+    ['B2-061-06', '061', 'Magnétisme', 'calc', 'Cap vrai 090°, déclinaison 5° W. Cap magnétique ?', ['095°', '085°', '090°', '265°'], 0, 'Déclinaison ouest : magnétique plus grand (« West is best »). 090 + 5 = 095°.', 'Navigation (manuels ATPL 061)'],
+    ['B2-061-07', '061', 'Magnétisme', 'mcq', 'Où l\'inclinaison magnétique est-elle maximale ?', ['Aux pôles magnétiques', 'À l\'équateur magnétique', 'Sur la ligne agonique', 'Elle est constante'], 0, 'L\'inclinaison est de 90° aux pôles magnétiques : le compas y devient inutilisable. Elle est nulle à l\'équateur magnétique.', 'Navigation (manuels ATPL 061)'],
+    ['B2-061-08', '061', 'Cartes', 'calc', 'Échelle 1:500 000. Que représente 1 cm sur la carte ?', ['5 km', '50 km', '500 m', '0,5 km'], 0, '500 000 cm = 5 000 m = 5 km.', 'Navigation (manuels ATPL 061)'],
+    ['B2-061-09', '061', 'Règle du 1 sur 60', 'calc', 'Après 40 NM, l\'avion est à 4 NM à droite de la route ; il reste 80 NM. De combien faut-il corriger le cap pour rejoindre la destination ?', ['9° à gauche', '6° à gauche', '3° à gauche', '12° à gauche'], 0, 'Erreur de route : 4/40 × 60 = 6° ; angle de rapprochement : 4/80 × 60 = 3° ; correction totale = 9° à gauche.', 'Règle du 1 sur 60 (manuels ATPL 061)'],
+    ['B2-061-10', '061', 'Calcul mental', 'calc', 'Vitesse sol 240 kt. Combien de NM parcourt-on par minute ?', ['4 NM', '2,4 NM', '6 NM', '24 NM'], 0, '240 / 60 = 4 NM/min.', 'Calcul de navigation'],
+    ['B2-061-11', '061', 'Terre', 'mcq', 'Quelle est la forme de la Terre utilisée en navigation (WGS-84) ?', ['Un ellipsoïde aplati aux pôles (aplatissement ≈ 1/298)', 'Une sphère parfaite', 'Un ellipsoïde allongé aux pôles', 'Un cylindre'], 0, 'Ellipsoïde de révolution aplati : le rayon équatorial est plus grand que le rayon polaire.', 'WGS-84 · OACI Annexe 15'],
+    ['B2-061-12', '061', 'Vent', 'calc', 'Route 360°, vent du 090° pour 20 kt, TAS 200 kt. Dérive approximative ?', ['6° à gauche (cap ≈ 006°)', '6° à droite (cap ≈ 354°)', '10° à gauche', 'Pas de dérive'], 0, 'Vent plein travers de droite : dérive ≈ 60 × 20 / 200 = 6°. Le vent pousse vers la gauche, donc on met le nez au vent : cap ≈ 006°.', 'Navigation (manuels ATPL 061)'],
+
+    /* ===================== 062 RADIONAVIGATION ===================== */
+    ['B2-062-01', '062', 'VOR', 'mcq', 'Dans quelle bande de fréquences fonctionne le VOR ?', ['108,0 à 117,95 MHz', '190 à 1 750 kHz', '962 à 1 213 MHz', '329 à 335 MHz'], 0, 'VOR : VHF 108–117,95 MHz. NDB : LF/MF. DME : UHF 962–1 213 MHz. Glide ILS : UHF 329–335 MHz.', 'OACI Annexe 10, Vol. I'],
+    ['B2-062-02', '062', 'VOR', 'mcq', 'Un radial VOR est :', ['le relèvement magnétique de l\'avion depuis la station (QDR)', 'le relèvement magnétique vers la station (QDM)', 'le relèvement vrai depuis la station (QTE)', 'le cap de l\'avion'], 0, 'Radial = QDR (magnétique, depuis la station). QDM = magnétique vers la station. QTE = vrai depuis la station.', 'Radionavigation (manuels ATPL 062)'],
+    ['B2-062-03', '062', 'ILS', 'mcq', 'Fréquences du localizer ILS :', ['108,10 à 111,95 MHz, dixièmes impairs', '108,00 à 117,95 MHz, dixièmes pairs', '329 à 335 MHz', '118 à 137 MHz'], 0, 'Le LOC partage la bande VOR (108–112 MHz) sur les dixièmes impairs (108,10 ; 108,15 ; 108,30…).', 'OACI Annexe 10, Vol. I'],
+    ['B2-062-04', '062', 'NDB / ADF', 'calc', 'Cap magnétique 060°, relèvement relatif (RB) 330°. QDM ?', ['030°', '090°', '210°', '270°'], 0, 'QDM = Cm + RB = 060 + 330 = 390 → 030°.', 'Radionavigation (manuels ATPL 062)'],
+    ['B2-062-05', '062', 'NDB / ADF', 'mcq', 'Laquelle de ces erreurs affecte l\'ADF ?', ['L\'effet de nuit et la réfraction côtière', 'L\'erreur de site (slant range)', 'La perte de RAIM', 'L\'effet Doppler'], 0, 'ADF : effet de nuit, effet côtier, orages, relief, inclinaison (dip). Le slant range concerne le DME.', 'Radionavigation (manuels ATPL 062)'],
+    ['B2-062-06', '062', 'DME', 'mcq', 'Sur quel principe repose la mesure de distance DME ?', ['Le temps entre l\'interrogation de l\'avion et la réponse de la station', 'La comparaison de phase de deux signaux', 'L\'effet Doppler', 'La puissance du signal reçu'], 0, 'L\'avion interroge, la station répond après un retard fixe (50 µs) ; le temps aller-retour donne la distance oblique.', 'OACI Annexe 10, Vol. I · manuels ATPL 062'],
+    ['B2-062-07', '062', 'ILS', 'calc', 'Glide de 3°, vitesse sol 140 kt. Vitesse verticale approximative ?', ['700 ft/min', '420 ft/min', '1 000 ft/min', '500 ft/min'], 0, 'Règle pratique : Vz ≈ GS × 5 sur un plan de 3° → 140 × 5 = 700 ft/min.', 'Règle pratique (≈ 318 ft/NM sur 3°)'],
+    ['B2-062-08', '062', 'ILS', 'mcq', 'Quelle couleur et quelle modulation pour la radioborne extérieure (outer marker) ?', ['Bleu, 400 Hz', 'Ambre, 1 300 Hz', 'Blanc, 3 000 Hz', 'Vert, 400 Hz'], 0, 'OM bleu 400 Hz (traits) ; MM ambre 1 300 Hz ; IM blanc 3 000 Hz.', 'OACI Annexe 10, Vol. I'],
+    ['B2-062-09', '062', 'Portée VHF', 'calc', 'Portée VHF théorique ≈ 1,23 × (√h1 + √h2), h en ft. Avion à 10 000 ft, station au niveau de la mer ?', ['Environ 123 NM', 'Environ 100 NM', 'Environ 200 NM', 'Environ 50 NM'], 0, '1,23 × √10 000 = 1,23 × 100 = 123 NM (portée optique radio).', 'Radionavigation (manuels ATPL 062)'],
+    ['B2-062-10', '062', 'Radar secondaire', 'mcq', 'Fréquences d\'interrogation et de réponse du radar secondaire (SSR) ?', ['Interrogation 1 030 MHz, réponse 1 090 MHz', 'Interrogation 1 090 MHz, réponse 1 030 MHz', '108 et 118 MHz', '962 et 1 213 MHz'], 0, 'Sol → bord 1 030 MHz ; bord → sol 1 090 MHz (aussi utilisé par l\'ADS-B 1090ES).', 'OACI Annexe 10, Vol. IV'],
+    ['B2-062-11', '062', 'GNSS / RAIM', 'mcq', 'Combien de satellites faut-il au minimum pour une position 3D GNSS (sans aide) ?', ['4', '3', '5', '6'], 0, '4 satellites : 3 coordonnées + l\'erreur d\'horloge du récepteur. RAIM : 5 pour détecter une panne, 6 pour l\'exclure.', 'Radionavigation (manuels ATPL 062)'],
+    ['B2-062-12', '062', 'PBN', 'mcq', 'Qu\'est-ce qu\'un point de cheminement « fly-by » ?', ['Un point où le virage commence avant le point, pour rejoindre le segment suivant', 'Un point qu\'il faut survoler avant de virer', 'Un point d\'attente', 'Un point de report obligatoire'], 0, 'Fly-by : anticipation du virage. Fly-over : l\'avion survole le point puis vire.', 'OACI Doc 9613 (PBN Manual)'],
+    ['B2-062-13', '062', 'PBN', 'mcq', 'Quelle est la précision exigée en approche finale pour une RNP APCH ?', ['0,3 NM', '1 NM', '5 NM', '0,1 NM'], 0, 'RNP APCH : 1 NM en initiale et intermédiaire, 0,3 NM en finale.', 'OACI Doc 9613 (PBN Manual)'],
+    ['B2-062-14', '062', 'Radar météo', 'mcq', 'Que détecte principalement le radar météo de bord ?', ['Les précipitations (gouttes d\'eau)', 'La turbulence en air clair', 'Les cristaux de glace secs mieux que la pluie', 'Le cisaillement au sol uniquement'], 0, 'Le radar voit l\'eau liquide ; il ne voit pas la CAT et voit mal la neige sèche ou les cristaux.', 'Radar météo (manuels ATPL 062)'],
+    ['B2-062-15', '062', 'Communications longue distance', 'mcq', 'Pourquoi utilise-t-on la HF au-dessus des océans ?', ['Parce que les ondes HF se propagent au-delà de l\'horizon par réflexion ionosphérique', 'Parce qu\'elle est plus précise', 'Parce qu\'elle n\'est jamais perturbée', 'Parce que la VHF y est interdite'], 0, 'L\'onde d\'espace HF (3–30 MHz) se réfléchit sur l\'ionosphère. La VHF est limitée à la portée optique.', 'Radionavigation (manuels ATPL 062)'],
+
+    /* ===================== 070 PROCÉDURES OPÉRATIONNELLES ===================== */
+    ['B2-070-01', '070', 'Turbulence de sillage', 'mcq', 'Séparation radar minimale (PANS-ATM, catégories classiques) pour un avion MEDIUM derrière un HEAVY en approche ?', ['5 NM', '4 NM', '6 NM', '3 NM'], 0, 'HEAVY derrière HEAVY : 4 NM ; MEDIUM derrière HEAVY : 5 NM ; LIGHT derrière HEAVY : 6 NM ; LIGHT derrière MEDIUM : 5 NM.', 'OACI Doc 4444 (PANS-ATM), 8.7.3'],
+    ['B2-070-02', '070', 'Turbulence de sillage', 'mcq', 'Quand les tourbillons marginaux sont-ils les plus forts ?', ['Avion lourd, lisse et lent', 'Avion léger, rapide, volets sortis', 'Avion lourd, rapide, volets sortis', 'Avion léger et lent'], 0, 'Tourbillons maximaux à forte portance pour une vitesse faible : avion lourd, configuration lisse, lent.', 'Turbulence de sillage (manuels ATPL 070)'],
+    ['B2-070-03', '070', 'Turbulence de sillage', 'mcq', 'Comment se comportent les tourbillons de sillage après leur formation ?', ['Ils descendent, puis se stabilisent quelques centaines de pieds sous la trajectoire, et s\'écartent au sol', 'Ils montent', 'Ils restent au niveau de l\'avion', 'Ils disparaissent immédiatement'], 0, 'Descente de l\'ordre de quelques centaines de ft/min jusqu\'à environ 500 à 1 000 ft sous la trajectoire ; près du sol, ils s\'écartent latéralement (un vent traversier faible peut en maintenir un sur la piste).', 'Turbulence de sillage (manuels ATPL 070)'],
+    ['B2-070-04', '070', 'Opérations tous temps', 'mcq', 'Approche CAT I : hauteur de décision minimale et RVR minimale usuelles ?', ['DH 200 ft, RVR 550 m', 'DH 100 ft, RVR 300 m', 'DH 250 ft, RVR 800 m', 'DH 50 ft, RVR 200 m'], 0, 'CAT I : DH ≥ 200 ft, RVR ≥ 550 m. CAT II : DH entre 100 et 200 ft, RVR ≥ 300 m.', 'Part-CAT / OACI Annexe 6 (minima opérationnels)'],
+    ['B2-070-05', '070', 'Opérations tous temps', 'mcq', 'Règle d\'interdiction d\'approche (EASA) : la RVR transmise passe sous les minima. En dessous de quelle hauteur l\'approche ne doit-elle pas être poursuivie ?', ['1 000 ft au-dessus de l\'aérodrome', '500 ft', 'La DH', '2 000 ft'], 0, 'Sous 1 000 ft au-dessus de l\'aérodrome, on ne poursuit pas si la visibilité ou la RVR de contrôle transmise est inférieure aux minima. Au-dessous, si elle chute, on peut continuer jusqu\'à la DA/H.', 'CAT.OP.MPA.305'],
+    ['B2-070-06', '070', 'Approche stabilisée', 'mcq', 'Recommandation de la Flight Safety Foundation : en IMC, à quelle hauteur l\'approche doit-elle être stabilisée ?', ['1 000 ft au-dessus du seuil', '500 ft', '300 ft', '1 500 ft'], 0, '1 000 ft en IMC, 500 ft en VMC (critères repris par la plupart des exploitants). Sinon : remise de gaz.', 'FSF ALAR Toolkit, Briefing Note 7.1'],
+    ['B2-070-07', '070', 'Dégivrage', 'mcq', 'Quand commence la durée de protection (holdover time) d\'un fluide d\'antigivrage ?', ['Au début de la dernière application de fluide', 'À la fin du dégivrage', 'Au roulage', 'Au décollage'], 0, 'Le décompte commence au début de l\'application finale (anti-icing, 2e étape en procédure en deux étapes).', 'Holdover Time Guidelines (FAA / Transport Canada) · manuels ATPL 070'],
+    ['B2-070-08', '070', 'Dégivrage', 'mcq', 'Quel type de fluide offre généralement la plus longue durée de protection ?', ['Type IV', 'Type I', 'Type II', 'Eau chaude'], 0, 'Type I : fluide peu visqueux, surtout pour dégivrer, protection courte. Types II et IV : épaissis ; le type IV protège le plus longtemps.', 'Manuels ATPL 070 · guides de dégivrage'],
+    ['B2-070-09', '070', 'RVSM', 'mcq', 'Entre quels niveaux s\'applique le RVSM ?', ['FL290 à FL410 inclus', 'FL250 à FL450', 'FL200 à FL400', 'FL310 à FL430'], 0, 'RVSM : séparation verticale de 1 000 ft entre FL290 et FL410 inclus.', 'OACI Doc 9574'],
+    ['B2-070-10', '070', 'Procédures océaniques', 'mcq', 'Atlantique Nord : à quoi sert la procédure SLOP ?', ['Décaler légèrement la route (1 ou 2 NM à droite) pour réduire le risque de collision', 'Changer de niveau', 'Ralentir', 'Contacter le contrôle par HF'], 0, 'Strategic Lateral Offset Procedure : décalage à droite de 0, 1 ou 2 NM, car la navigation GNSS est si précise que tous volent exactement sur l\'axe.', 'OACI Doc 4444, 16.5 · NAT Doc 007'],
+    ['B2-070-11', '070', 'Marchandises dangereuses', 'mcq', 'Quel document informe le commandant de bord des marchandises dangereuses à bord ?', ['La NOTOC', 'Le devis de masse et centrage', 'Le plan de vol', 'Le compte rendu matériel'], 0, 'NOTOC (Notification to Captain) : nature, quantité et emplacement des marchandises dangereuses.', 'OACI Annexe 18 et Doc 9284 (Instructions techniques)'],
+    ['B2-070-12', '070', 'Cendres volcaniques', 'mcq', 'En rencontrant un nuage de cendres volcaniques, quelle action recommandée ?', ['Réduire la poussée si possible et faire demi-tour (virage de 180°)', 'Augmenter la poussée et monter', 'Poursuivre en ligne droite', 'Couper les moteurs immédiatement'], 0, 'Réduire la poussée limite la fusion des cendres dans les turbines ; un demi-tour fait sortir le plus vite du nuage. Les check-lists constructeur s\'appliquent.', 'OACI Doc 9691 (Volcanic Ash Manual)'],
+    ['B2-070-13', '070', 'Décollage interrompu', 'mcq', 'Panne moteur détectée après V1. Que faire ?', ['Poursuivre le décollage', 'Interrompre immédiatement', 'Interrompre si la piste est longue', 'Réduire la poussée'], 0, 'Au-delà de V1, l\'arrêt n\'est plus garanti dans la distance accélération-arrêt disponible : on poursuit.', 'CS 25.107 · performances (manuels ATPL 070/032)'],
+
+    /* ===================== 081 PRINCIPES DU VOL ===================== */
+    ['B2-081-01', '081', 'Portance', 'mcq', 'Si la vitesse double (à incidence et densité constantes), la portance est multipliée par :', ['4', '2', '√2', '8'], 0, 'Portance = ½ ρ V² S CL : proportionnelle au carré de la vitesse.', 'Principes du vol (manuels ATPL 081)'],
+    ['B2-081-02', '081', 'Décrochage', 'mcq', 'Le décrochage d\'une aile donnée (configuration fixée) se produit toujours :', ['à la même incidence (l\'incidence critique)', 'à la même vitesse indiquée', 'à la même assiette', 'au même facteur de charge'], 0, 'La vitesse de décrochage varie avec la masse, le facteur de charge et la configuration ; l\'incidence critique reste la même.', 'Principes du vol (manuels ATPL 081)'],
+    ['B2-081-03', '081', 'Facteur de charge', 'calc', 'Facteur de charge en virage en palier à 45° d\'inclinaison ?', ['Environ 1,41', '1,15', '2', '1,5'], 0, 'n = 1 / cos 45° ≈ 1,41.', 'Principes du vol (manuels ATPL 081)'],
+    ['B2-081-04', '081', 'Traînée', 'mcq', 'Comment varie la traînée induite quand la vitesse augmente (en palier) ?', ['Elle diminue (∝ 1/V²)', 'Elle augmente (∝ V²)', 'Elle reste constante', 'Elle augmente linéairement'], 0, 'Traînée induite ∝ 1/V² ; traînée de profil ∝ V². La traînée totale est minimale quand elles sont égales (Vmd).', 'Principes du vol (manuels ATPL 081)'],
+    ['B2-081-05', '081', 'Traînée', 'mcq', 'Quel est l\'effet d\'un allongement plus grand de l\'aile ?', ['Une traînée induite plus faible', 'Une traînée induite plus forte', 'Une vitesse de décrochage plus élevée', 'Aucun effet'], 0, 'Traînée induite ∝ CL² / (π × allongement × e). Les winglets réduisent aussi la traînée induite.', 'Principes du vol (manuels ATPL 081)'],
+    ['B2-081-06', '081', 'Effet de sol', 'mcq', 'Quel est l\'effet principal de l\'effet de sol ?', ['Une réduction de la traînée induite', 'Une augmentation de la traînée induite', 'Une baisse de la portance', 'Une hausse de la vitesse de décrochage'], 0, 'Près du sol (moins d\'une envergure), les tourbillons et la déflexion vers le bas sont réduits : moins de traînée induite, tendance à « flotter ».', 'Principes du vol (manuels ATPL 081)'],
+    ['B2-081-07', '081', 'Hypersustentateurs', 'mcq', 'Quel est l\'effet principal des becs de bord d\'attaque (slats) ?', ['Augmenter l\'incidence critique et le CL max', 'Diminuer la traînée en croisière', 'Diminuer l\'incidence critique', 'Augmenter la vitesse de décrochage'], 0, 'Les slats retardent le décollement et permettent de voler à plus forte incidence. Les volets de bord de fuite augmentent surtout le CL max à incidence donnée.', 'Principes du vol (manuels ATPL 081)'],
+    ['B2-081-08', '081', 'Aile en flèche', 'mcq', 'Pourquoi les avions de ligne ont-ils une aile en flèche ?', ['Pour augmenter le Mach critique', 'Pour diminuer la vitesse de décrochage', 'Pour améliorer la stabilité en lacet à basse vitesse', 'Pour augmenter le CL max'], 0, 'La flèche réduit la composante de vitesse perpendiculaire au bord d\'attaque : les ondes de choc apparaissent à un Mach plus élevé.', 'Principes du vol (manuels ATPL 081)'],
+    ['B2-081-09', '081', 'Haute vitesse', 'mcq', 'Le Mach critique (Mcrit) est le Mach de vol pour lequel :', ['l\'écoulement atteint localement Mach 1 quelque part sur l\'avion', 'l\'avion atteint Mach 1', 'les ondes de choc décollent la couche limite', 'le buffet apparaît'], 0, 'Au Mcrit, l\'écoulement accéléré sur l\'extrados atteint localement Mach 1.', 'Principes du vol (manuels ATPL 081)'],
+    ['B2-081-10', '081', 'Stabilité', 'mcq', 'Pour une stabilité longitudinale statique positive, le centre de gravité doit être :', ['en avant du point neutre', 'en arrière du point neutre', 'sur le foyer de l\'aile', 'n\'importe où'], 0, 'Marge statique = distance entre CG et point neutre. CG en arrière du point neutre : instable.', 'Principes du vol (manuels ATPL 081)'],
+    ['B2-081-11', '081', 'Stabilité', 'mcq', 'Le dièdre de l\'aile améliore principalement :', ['la stabilité latérale (en roulis)', 'la stabilité longitudinale', 'la stabilité en lacet', 'la maniabilité'], 0, 'En glissade, l\'aile basse voit une incidence plus forte et remonte. La dérive assure la stabilité de route (lacet).', 'Principes du vol (manuels ATPL 081)'],
+    ['B2-081-12', '081', 'Commandes', 'mcq', 'Qu\'est-ce que le lacet inverse ?', ['Le lacet opposé au virage dû à la traînée accrue de l\'aileron baissé', 'Le lacet dû au souffle hélicoïdal', 'Le lacet en cas de panne moteur', 'Le roulis induit par le lacet'], 0, 'L\'aile qui monte (aileron baissé) a plus de traînée : le nez part du côté opposé au virage. Ailerons différentiels ou Frise et conjugaison aux palonniers le réduisent.', 'Principes du vol (manuels ATPL 081)'],
+    ['B2-081-13', '081', 'Virage', 'mcq', 'À inclinaison constante, si la vitesse vraie double, le rayon de virage :', ['est multiplié par 4', 'est multiplié par 2', 'ne change pas', 'est divisé par 2'], 0, 'R = V² / (g × tan φ).', 'Principes du vol (manuels ATPL 081)'],
+    ['B2-081-14', '081', 'Virage', 'calc', 'Règle approchée : inclinaison d\'un virage au taux 1 ≈ TAS/10 + 7. Pour 150 kt ?', ['Environ 22°', 'Environ 15°', 'Environ 30°', 'Environ 25°'], 0, '150/10 + 7 = 22°. Taux 1 = 3°/s (360° en 2 min).', 'Règle pratique (manuels ATPL 081)'],
+    ['B2-081-15', '081', 'Couche limite', 'mcq', 'À quoi servent les générateurs de tourbillons sur une aile ?', ['À énergiser la couche limite pour retarder le décollement', 'À augmenter la traînée induite', 'À réduire le bruit', 'À dégivrer l\'aile'], 0, 'Ils mélangent l\'air rapide extérieur avec la couche limite, qui résiste mieux au gradient de pression défavorable.', 'Principes du vol (manuels ATPL 081)'],
+    ['B2-081-16', '081', 'Haute vitesse', 'mcq', 'Qu\'est-ce que le « Mach tuck » ?', ['Une tendance à piquer à haut Mach, due au recul du centre de poussée', 'Une tendance à cabrer au décrochage', 'Une oscillation en lacet', 'Un buffet de basse vitesse'], 0, 'Au-delà du Mcrit, l\'onde de choc fait reculer le centre de poussée : le nez tend à descendre. Le compensateur de Mach (Mach trim) le corrige.', 'Principes du vol (manuels ATPL 081)'],
+
+    /* ===================== 090 COMMUNICATIONS ===================== */
+    ['B2-090-01', '090', 'Messages d\'urgence', 'mcq', 'Que signifie le message commençant par « PAN PAN » ?', ['Un message d\'urgence : situation préoccupante sans besoin d\'assistance immédiate', 'Un message de détresse : danger grave et imminent', 'Une panne radio', 'Une fin de communication'], 0, 'MAYDAY : détresse (danger grave et imminent, assistance immédiate). PAN PAN : urgence (sécurité d\'un aéronef ou d\'une personne en jeu, sans assistance immédiate requise).', 'OACI Annexe 10, Vol. II, 5.3'],
+    ['B2-090-02', '090', 'Collationnement', 'mcq', 'Lequel de ces éléments doit obligatoirement être collationné ?', ['Le calage altimétrique', 'Les informations de trafic', 'Le vent', 'La température'], 0, 'À collationner : clairances de route, autorisations d\'entrer, d\'atterrir, de décoller, de traverser ou de remonter une piste, piste en service, calages, codes SSR, instructions de niveau, de cap et de vitesse, niveaux de transition.', 'OACI Doc 4444, 4.5.7.5 · SERA.8015'],
+    ['B2-090-03', '090', 'Phraséologie', 'mcq', 'Que signifie « AFFIRM » ?', ['Oui', 'Message reçu', 'Je me conformerai', 'Correct, je répète'], 0, 'AFFIRM : oui. NEGATIVE : non, ou permission refusée. ROGER : message reçu.', 'OACI Doc 9432'],
+    ['B2-090-04', '090', 'Phraséologie', 'mcq', 'Quel mot utiliser pour demander à quelqu\'un de répéter son message ?', ['SAY AGAIN', 'REPEAT', 'PARDON', 'AGAIN'], 0, '« REPEAT » n\'est pas utilisé en radiotéléphonie civile pour demander une répétition (il a un sens militaire particulier).', 'OACI Doc 9432'],
+    ['B2-090-05', '090', 'Phraséologie', 'mcq', 'Comment prononce-t-on la fréquence 118,025 MHz (espacement 8,33 kHz) ?', ['« One one eight decimal zero two five »', '« One one eight decimal zero two »', '« One eighteen zero twenty-five »', '« One one eight point two five »'], 0, 'Avec l\'espacement 8,33 kHz, on énonce les six chiffres.', 'OACI Doc 9432'],
+    ['B2-090-06', '090', 'Phraséologie', 'mcq', 'Comment annonce-t-on le niveau FL100 ?', ['« Flight level one hundred »', '« Flight level one zero zero »', '« Ten thousand »', '« Flight level ten »'], 0, 'Les niveaux ronds en centaines s\'annoncent « one hundred », « two hundred »… Les autres chiffre par chiffre (FL270 : « two seven zero »).', 'OACI Doc 9432'],
+    ['B2-090-07', '090', 'Lisibilité', 'mcq', 'Sur l\'échelle de lisibilité, « 5 » signifie :', ['parfaitement lisible', 'illisible', 'lisible par moments', 'lisible avec difficulté'], 0, '1 illisible ; 2 lisible par moments ; 3 lisible avec difficulté ; 4 lisible ; 5 parfaitement lisible.', 'OACI Annexe 10, Vol. II'],
+    ['B2-090-08', '090', 'Messages d\'urgence', 'mcq', 'Un message de détresse doit contenir, si possible :', ['le nom de la station appelée, l\'indicatif, la nature de la détresse, les intentions, la position, le niveau et le cap', 'seulement « MAYDAY » et l\'indicatif', 'le plan de vol complet', 'la liste des passagers'], 0, 'Après « MAYDAY MAYDAY MAYDAY » : station appelée, indicatif, nature de la détresse, intentions du commandant, position, niveau, cap, et toute information utile.', 'OACI Annexe 10, Vol. II, 5.3.2'],
+    ['B2-090-09', '090', 'Phraséologie', 'mcq', 'Que signifie « MONITOR » suivi d\'une fréquence ?', ['Écoutez cette fréquence (sans appeler)', 'Appelez sur cette fréquence', 'Changez de transpondeur', 'Répétez sur cette fréquence'], 0, 'MONITOR : écoute. CONTACT : établir le contact sur la fréquence.', 'OACI Doc 9432'],
+    ['B2-090-10', '090', 'Phraséologie', 'mcq', 'Que signifie « BREAK BREAK » ?', ['Séparation entre des messages destinés à des aéronefs différents, en fréquence chargée', 'Fin de la communication', 'Interruption pour une urgence', 'Demande de silence radio'], 0, 'BREAK sépare les parties d\'un même message ; BREAK BREAK sépare des messages pour des aéronefs différents.', 'OACI Doc 9432'],
+    ['B2-090-11', '090', 'Indicatifs', 'mcq', 'Quand un pilote peut-il utiliser une forme abrégée de son indicatif ?', ['Seulement après que la station sol l\'a abrégé la première', 'Dès le premier contact', 'Jamais', 'Dès qu\'il le souhaite en fréquence chargée'], 0, 'Le pilote n\'abrège son indicatif qu\'après que l\'ATC l\'a fait.', 'OACI Doc 9432 · Annexe 10, Vol. II'],
+    ['B2-090-12', '090', 'Panne de communication', 'mcq', 'Le récepteur est en panne mais l\'émetteur semble fonctionner. Comment transmettre ?', ['En aveugle, en précédant le message de « TRANSMITTING BLIND »', 'Ne rien transmettre', 'Uniquement sur 121,5 MHz', 'En affichant 7500'], 0, 'On transmet les messages en aveugle (deux fois) sur la fréquence en usage, précédés de « transmitting blind », et on affiche 7600.', 'OACI Annexe 10, Vol. II · SERA.14083'],
+    ['B2-090-13', '090', 'Messages d\'urgence', 'mcq', 'Comment annule-t-on un message de détresse ?', ['« MAYDAY … CANCEL DISTRESS »', '« PAN PAN cancelled »', '« Disregard »', 'En changeant de fréquence'], 0, 'L\'aéronef informe toutes les stations que la détresse est annulée ; pour l\'urgence : « cancel PAN PAN ».', 'OACI Doc 9432'],
+    ['B2-090-14', '090', 'Phraséologie', 'mcq', 'Que signifie « UNABLE » ?', ['Je ne peux pas me conformer à votre demande, instruction ou clairance', 'Je n\'ai pas compris', 'Attendez', 'Négatif'], 0, 'UNABLE s\'accompagne normalement de la raison.', 'OACI Doc 4444 · Doc 9432']
+  ];
+  B.forEach(function (x) {
+    var tf = x[3] === 'truefalse';
+    R.questions.push({ id: x[0], s: x[1], st: x[2], tr: 'atpl', tags: [], d: 2, ty: x[3], fr: x[4], en: null,
+      o: x[5].map(function (t) { return [t, tf ? (t === 'Vrai' ? 'True' : 'False') : null]; }), c: x[6], ex: x[7], ref: x[8], chk: CHK, rel: 'reviewed' });
+  });
+})(this);
+
+</script>
 <script>/* js/data/n1.js */
 /* Fiche résumé « Panne moteur N-1 » (v7.4).
  * Sources : OM-B DA42 VI Issue C (p.95, 98-108), check-list DA42-VI Issue C (p.1), PDP DA42 VI V1.2 (flow charts OEI p.237-239),
@@ -7828,6 +8125,200 @@ TF.DATA.imcPng = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAIyCAYAAAAz
           { q: 'What are travellers advised to do?', o: ['Check their flight status online', 'Arrive three hours early', 'Take the train', 'Avoid the motorway'], c: 0, ex: '« check their flight status online before leaving home ».' }
         ] }
     ]
+  };
+})(this);
+
+</script>
+<script>/* js/data/entretien.js */
+/* TIFFAN'IR 8.2 — Données du module « Entretien compagnie ».
+ * 1) Questionnaire de personnalité ORIGINAL, inspiré de la structure du SOSIE 2nd Generation (ECPA / Pearson TalentLens :
+ *    8 traits de personnalité + des valeurs, choix forcé « le plus moi / le moins moi »). Ce n'est PAS le SOSIE :
+ *    aucun item du test officiel n'est repris, le questionnaire n'est pas étalonné ni validé. Résultat indicatif.
+ * 2) Questions types d'entretien (aviation de ligne / aviation d'affaires) avec ce que cherche le recruteur, les pièges et une piste.
+ * 3) Quiz de mises en situation (jugement situationnel) : réponses attendues fondées sur les principes CRM, SOP et culture juste.
+ */
+(function (root) {
+  'use strict';
+  var TF = root.TF; TF.DATA = TF.DATA || {};
+
+  /* ---------------- dimensions : 8 traits + 4 valeurs ----------------
+   * hi / lo : description du pôle ; q : qualité en compagnie (note haute) ; w : défaut si note basse ; x : défaut si note très haute ;
+   * rl : point rédhibitoire si note basse ; rh : point rédhibitoire si note très haute (null = aucun). */
+  var DIMS = [
+    { k: 'DOM', g: 'trait', t: 'Ascendant', d: 'Prendre l\'initiative, s\'affirmer, diriger.',
+      q: 'Leadership naturel : tu sais trancher et tu as l\'étoffe d\'un futur commandant de bord.',
+      w: 'Tu t\'affirmes peu : en équipage il faut savoir dire « je ne suis pas d\'accord » ou annoncer une remise de gaz, même face à un commandant de bord expérimenté.',
+      x: 'Tu peux paraître directif : le recruteur vérifiera que tu sais écouter ton équipier et revenir sur une décision.',
+      rl: 'Ne pas oser exprimer un désaccord qui touche à la sécurité (manque d\'assertivité) est éliminatoire en CRM.', rh: null,
+      s: ['Dans un groupe, je prends naturellement la direction des opérations.', 'J\'aime défendre mon point de vue face à des interlocuteurs exigeants.', 'Quand une décision traîne, c\'est souvent moi qui tranche.', 'Je n\'hésite pas à dire non à un supérieur quand j\'ai de bonnes raisons.',
+        'On me confie volontiers la coordination d\'une équipe.', 'Je sais remettre de l\'ordre quand une réunion part dans tous les sens.', 'J\'aime peser sur les décisions importantes.', 'Je prends la parole facilement devant un public.'] },
+    { k: 'PER', g: 'trait', t: 'Persévérance', d: 'Rigueur, fiabilité, sens des responsabilités.',
+      q: 'Rigueur et fiabilité : tu prépares, tu vérifies, tu tiens tes engagements.',
+      w: 'Ton suivi peut manquer de régularité : le métier repose sur la préparation et sur des contrôles périodiques en simulateur et en ligne.',
+      x: 'Perfectionnisme possible : attention à ne pas t\'attarder sur un détail quand la situation impose de décider.',
+      rl: 'Un manque de rigueur dans la préparation (briefing, révisions, documents) est rédhibitoire.', rh: null,
+      s: ['Je termine ce que j\'ai commencé, même quand c\'est fastidieux.', 'Je prépare mes dossiers bien à l\'avance.', 'On peut compter sur moi pour tenir un engagement.', 'Je vérifie mon travail avant de le rendre.',
+        'Je travaille un sujet difficile jusqu\'à le maîtriser.', 'J\'organise mes semaines avec une liste de tâches précise.', 'Je ne laisse pas un problème sans suite.', 'Je respecte les délais qu\'on me donne.'] },
+    { k: 'STR', g: 'trait', t: 'Résistance au stress', d: 'Calme et lucidité sous pression, recul face à la critique.',
+      q: 'Calme sous pression : tu restes capable de hiérarchiser quand tout s\'accélère.',
+      w: 'La pression te touche davantage : c\'est un point très observé en sélection (panne en simulateur, entretien volontairement déstabilisant).',
+      x: 'Tu peux paraître détaché : montre que tu perçois les enjeux.',
+      rl: 'Une mauvaise gestion du stress (perte de moyens, irritabilité) est l\'un des points les plus observés et peut être éliminatoire.', rh: null,
+      s: ['Je garde mon calme quand tout s\'accélère.', 'Une critique sévère ne me déstabilise pas longtemps.', 'Je dors bien la veille d\'un examen important.', 'Sous pression, je reste capable de hiérarchiser.',
+        'Après une erreur, une fois analysée, je passe vite à autre chose.', 'Les imprévus ne me mettent pas de mauvaise humeur.', 'Je reste lucide quand plusieurs problèmes arrivent en même temps.', 'Je supporte bien les périodes de forte charge de travail.'] },
+    { k: 'SOC', g: 'trait', t: 'Sociabilité', d: 'Goût du contact, aisance avec des inconnus.',
+      q: 'Contact facile : tu crées vite un climat de travail avec un équipage que tu ne connais pas, et avec les passagers ou les clients.',
+      w: 'Tu es plutôt réservé : en compagnie l\'équipage change à chaque rotation ; en aviation d\'affaires le contact client est permanent.',
+      x: 'Attention à rester concentré sur la tâche dans les phases critiques (cockpit « stérile »).',
+      rl: null, rh: null,
+      s: ['J\'aime rencontrer de nouvelles personnes.', 'Je me sens à l\'aise dans une soirée où je ne connais personne.', 'J\'engage facilement la conversation avec des inconnus.', 'Je préfère travailler en équipe plutôt que seul.',
+        'J\'aime organiser des moments conviviaux avec mes collègues.', 'Je me fais vite des contacts dans un nouvel environnement.', 'Les longues journées sans échanges me pèsent.', 'J\'aime les métiers où l\'on côtoie beaucoup de monde.'] },
+    { k: 'CIR', g: 'trait', t: 'Circonspection', d: 'Prudence, réflexion avant d\'agir, anticipation.',
+      q: 'Prudence et anticipation : tu gardes des marges et une solution de repli.',
+      w: 'Tu décides vite, parfois sans évaluer assez : la culture sécurité repose sur l\'anticipation et les marges.',
+      x: 'Trop de prudence peut ralentir la décision ; en vol il faut savoir trancher dans un temps limité.',
+      rl: 'Un goût du risque ou une impulsivité visible est très mal vu en compagnie.', rh: null,
+      s: ['Je pèse le pour et le contre avant de m\'engager.', 'Je me méfie des solutions qui paraissent trop simples.', 'Je préfère prendre le temps de réfléchir plutôt que de décider vite.', 'Je lis les conditions en détail avant de signer.',
+        'J\'évite de prendre des risques inutiles.', 'J\'envisage ce qui pourrait mal tourner avant d\'agir.', 'Je vérifie une information avant de la transmettre.', 'Je garde toujours une solution de repli.'] },
+    { k: 'CUR', g: 'trait', t: 'Curiosité d\'esprit', d: 'Goût d\'apprendre, de comprendre, ouverture aux idées.',
+      q: 'Curiosité : tu apprends vite et tu cherches à comprendre les systèmes et les procédures.',
+      w: 'Peu d\'appétit pour la nouveauté : la qualification de type et l\'évolution des procédures demandent d\'apprendre en continu.',
+      x: 'Risque de vouloir tout comprendre ou remettre en cause au mauvais moment : en vol, on applique d\'abord la procédure.',
+      rl: null, rh: null,
+      s: ['J\'aime comprendre comment fonctionnent les choses.', 'Je lis volontiers sur des sujets éloignés de mon métier.', 'Les problèmes complexes me stimulent.', 'J\'aime apprendre une nouvelle méthode de travail.',
+        'Je pose beaucoup de questions quand je découvre un sujet.', 'J\'aime imaginer d\'autres façons de faire.', 'Les débats d\'idées me passionnent.', 'Je me forme régulièrement de ma propre initiative.'] },
+    { k: 'ACC', g: 'trait', t: 'Acceptation des autres', d: 'Confiance, tolérance, patience envers les autres.',
+      q: 'Ouverture aux autres : tu travailles bien avec des personnes très différentes et tu acceptes d\'être corrigé.',
+      w: 'Tu peux être méfiant ou impatient avec les autres : en équipage on vole avec des inconnus et on doit accepter les remarques.',
+      x: 'Trop d\'indulgence peut t\'empêcher de recadrer un écart.',
+      rl: null, rh: null,
+      s: ['Je fais facilement confiance aux gens avec qui je travaille.', 'Je supporte bien les personnes très différentes de moi.', 'Je laisse les autres s\'exprimer jusqu\'au bout.', 'Je pardonne facilement une maladresse.',
+        'Je cherche à comprendre le point de vue de quelqu\'un qui me contredit.', 'Je juge rarement les gens sur une première impression.', 'Je reste patient avec un collègue moins rapide que moi.', 'J\'accepte qu\'on fasse les choses autrement que moi.'] },
+    { k: 'DYN', g: 'trait', t: 'Dynamisme', d: 'Énergie, rythme, endurance.',
+      q: 'Énergie : tu tiens les rythmes soutenus (rotations, découchers, décalages horaires).',
+      w: 'Rythme plus posé : veille à ta gestion de la fatigue sur des horaires décalés.',
+      x: 'Risque d\'impatience ou de précipitation.',
+      rl: null, rh: null,
+      s: ['J\'ai beaucoup d\'énergie, du matin au soir.', 'J\'aime les journées bien remplies.', 'Je fais du sport régulièrement et intensément.', 'Je travaille vite.',
+        'J\'enchaîne facilement plusieurs activités.', 'Je n\'aime pas rester inactif.', 'Je récupère vite après un effort.', 'J\'aime les rythmes soutenus.'] },
+    { k: 'CON', g: 'val', t: 'Respect des règles', d: 'Adhésion aux procédures, au cadre et à la hiérarchie.',
+      q: 'Discipline : tu appliques les procédures, ce qui permet de voler avec n\'importe quel collègue.',
+      w: 'Tu prends des libertés avec les règles quand tu penses avoir mieux.',
+      x: 'Rigidité possible face à une situation que les procédures n\'ont pas prévue.',
+      rl: 'Le non-respect des procédures (SOP) est le point le plus rédhibitoire en compagnie : tout le système repose sur la standardisation.', rh: null,
+      s: ['Je respecte une procédure même si je pense pouvoir faire plus vite autrement.', 'Je trouve normal de suivre les consignes de l\'organisation.', 'Je suis à l\'aise dans un cadre bien défini.', 'Je signale un écart à la règle, même mineur.',
+        'Je fais les choses comme elles ont été apprises.', 'Je respecte la hiérarchie.', 'Je m\'informe des règles avant de commencer quelque chose.', 'J\'applique une check-list en entier, même pour une tâche que je connais par cœur.'] },
+    { k: 'IND', g: 'val', t: 'Indépendance', d: 'Besoin de liberté d\'action et d\'autonomie.',
+      q: 'Autonomie : tu sais décider seul, ce qui compte en aviation d\'affaires où l\'équipage gère beaucoup de choses lui-même.',
+      w: 'Tu as besoin d\'être guidé : comme commandant de bord, il faudra décider sans attendre de validation.',
+      x: 'Fort besoin de liberté : en ligne, le cadre (planning, SOP, hiérarchie) est très présent ; le recruteur vérifiera que tu l\'acceptes.',
+      rl: null, rh: null,
+      s: ['J\'aime organiser mon travail comme je l\'entends.', 'Je préfère qu\'on me fixe un objectif plutôt qu\'une méthode.', 'Je supporte mal d\'être trop encadré.', 'J\'aime décider sans avoir à attendre un accord.',
+        'Je travaille bien seul, sans supervision.', 'Je tiens à garder du temps pour mes propres projets.', 'J\'aime choisir moi-même mes horaires.', 'Je me fie d\'abord à mon propre jugement.'] },
+    { k: 'BIE', g: 'val', t: 'Intérêt pour les autres', d: 'Bienveillance, entraide, transmission.',
+      q: 'Esprit d\'équipage : tu veilles sur les autres et tu aimes transmettre (un atout pour devenir instructeur).',
+      w: 'Tu es plus centré sur la tâche que sur les personnes : le recruteur cherche quelqu\'un qui veille sur l\'équipage et les passagers.',
+      x: 'Attention à ne pas tout prendre sur toi.',
+      rl: null, rh: null,
+      s: ['J\'aime rendre service.', 'Je remarque vite quand un collègue ne va pas bien.', 'J\'aide volontiers un nouveau à prendre ses marques.', 'Je m\'investis dans des actions d\'entraide.',
+        'J\'aime transmettre ce que je sais.', 'Je prends le temps d\'écouter les problèmes des autres.', 'Le bien-être de l\'équipe compte autant pour moi que le résultat.', 'Je prends des nouvelles des gens que j\'ai perdus de vue.'] },
+    { k: 'REU', g: 'val', t: 'Goût de la réussite', d: 'Ambition, recherche de résultats et de reconnaissance.',
+      q: 'Motivation : tu te fixes des objectifs élevés et tu t\'en donnes les moyens.',
+      w: 'Ta motivation se voit moins : en entretien, montre clairement ce qui te pousse vers ce métier.',
+      x: 'Ambition très marquée : un discours trop centré sur la carrière peut inquiéter (en ligne, l\'avancement suit souvent l\'ancienneté).',
+      rl: null, rh: null,
+      s: ['Je me fixe des objectifs élevés.', 'J\'aime être reconnu pour mes résultats.', 'Je veux progresser vite dans ma carrière.', 'J\'aime me comparer aux meilleurs.',
+        'Je cherche à être le premier dans ce que j\'entreprends.', 'Gagner compte beaucoup pour moi.', 'Je vise des postes à responsabilités.', 'Je suis prêt à beaucoup d\'efforts pour un objectif ambitieux.'] }
+  ];
+
+  /* 24 blocs de 4 affirmations, chaque dimension apparaît 8 fois, jamais deux fois dans le même bloc :
+   * blocs 1 à 12 → dimensions t, t+1, t+4, t+6 ; blocs 13 à 24 → t, t+2, t+5, t+9 (modulo 12). */
+  var BLOCKS = [], used = DIMS.map(function () { return 0; });
+  [[0, 1, 4, 6], [0, 2, 5, 9]].forEach(function (off) {
+    for (var t = 0; t < 12; t++) BLOCKS.push(off.map(function (o) { var k = (t + o) % 12, it = [k, used[k]]; used[k]++; return it; }));
+  });
+
+  /* combinaisons à surveiller (notes sur 10) */
+  var COMBOS = [
+    { if: [['DOM', '>=', 8], ['ACC', '<=', 3]], t: 'Profil « autoritaire »', d: 'Ascendant fort et peu d\'acceptation des autres : risque de gradient d\'autorité trop fort dans le cockpit. C\'est rédhibitoire si cela apparaît en entretien ou en exercice de groupe.', red: true },
+    { if: [['IND', '>=', 8], ['CON', '<=', 3]], t: 'Profil « franc-tireur »', d: 'Fort besoin d\'autonomie et peu d\'adhésion aux règles : préférence pour sa propre façon de faire au détriment des SOP. C\'est le profil le plus redouté en compagnie.', red: true },
+    { if: [['CIR', '<=', 3], ['DYN', '>=', 8]], t: 'Profil « fonceur »', d: 'Rapide et peu prudent : décisions prises avant d\'avoir évalué la situation. Montre que tu sais t\'arrêter, faire le point et consulter ton équipier.', red: true },
+    { if: [['STR', '<=', 3], ['CIR', '>=', 8]], t: 'Risque de blocage sous pression', d: 'Stress plus marqué et grande prudence : risque d\'hésiter quand il faut trancher vite. Entraîne-toi aux méthodes de décision (FOR-DEC, DODAR…) en simulateur.', red: false },
+    { if: [['SOC', '<=', 3], ['BIE', '<=', 3]], t: 'Profil distant', d: 'Peu de goût pour le contact et l\'entraide : à travailler pour l\'intégration dans l\'équipage et, en aviation d\'affaires, pour la relation client.', red: false },
+    { if: [['DOM', '<=', 3], ['IND', '<=', 3]], t: 'Profil effacé', d: 'Peu d\'affirmation et besoin d\'être guidé : le jury cherchera ta capacité à devenir commandant de bord. Prépare des exemples où tu as pris une décision seul.', red: false }
+  ];
+
+  /* ---------------- questions types d'entretien ----------------
+   * sec : L = aviation de ligne, A = aviation d'affaires, * = les deux. en : question posée en anglais.
+   * look : ce que cherche le recruteur · trap : pièges · tip : piste de réponse. */
+  var CATS = [['motiv', 'Motivation'], ['parcours', 'Parcours et reconversion'], ['perso', 'Personnalité'], ['crm', 'Mises en situation'], ['secu', 'Sécurité et CRM'], ['cie', 'Entreprise et secteur'], ['client', 'Relation client'], ['en', 'En anglais']];
+  var QS = [
+    { id: 'm1', cat: 'motiv', sec: 'L', q: 'Pourquoi voulez-vous devenir pilote de ligne ?', look: 'Une motivation réfléchie et concrète : le travail en équipage, la responsabilité des passagers, la technicité, le réseau.', trap: 'Parler seulement de la passion du vol ou du salaire ; une réponse récitée.', tip: 'Un déclic précis, ce que tu as fait pour y arriver, et ce qui t\'attire dans le quotidien (pas seulement le pilotage).' },
+    { id: 'm2', cat: 'motiv', sec: '*', q: 'Pourquoi notre compagnie plutôt qu\'une autre ?', look: 'Une connaissance réelle de l\'entreprise (flotte, réseau, culture, actualité) et un lien avec ton projet.', trap: 'Des généralités valables pour n\'importe quelle compagnie ; dénigrer un concurrent.', tip: 'Deux ou trois éléments précis et vérifiés, reliés à ce que tu recherches.' },
+    { id: 'm3', cat: 'motiv', sec: '*', q: 'Où vous voyez-vous dans dix ans ?', look: 'Une projection réaliste et durable dans l\'entreprise.', trap: 'Viser un poste précis trop vite, ou laisser entendre que tu partiras.', tip: 'Commandant de bord compétent dans la compagnie, éventuellement instructeur ou impliqué dans la sécurité des vols, sans brûler les étapes.' },
+    { id: 'm4', cat: 'motiv', sec: 'A', q: 'Pourquoi l\'aviation d\'affaires plutôt que la ligne ?', look: 'Un vrai choix : variété des destinations et des terrains, autonomie, relation client, polyvalence.', trap: 'Laisser croire que c\'est un second choix en attendant une compagnie.', tip: 'Ce que tu aimes dans la préparation de missions variées et le service sur mesure, avec des exemples tirés de ton parcours.' },
+    { id: 'm5', cat: 'motiv', sec: '*', q: 'Qu\'est-ce qui vous plaira le moins dans ce métier ?', look: 'Une vision lucide des contraintes : horaires décalés, découchers, vie de famille, routine, contrôles réguliers.', trap: 'Répondre « rien » ou citer une contrainte centrale du métier comme insupportable.', tip: 'Une vraie contrainte, et comment tu t\'organises déjà pour la gérer (en famille notamment).' },
+    { id: 'p1', cat: 'parcours', sec: '*', q: 'Présentez-vous en deux minutes.', look: 'Une présentation structurée, fluide, qui donne envie de poser des questions.', trap: 'Réciter le CV, dépasser le temps, se perdre dans les détails techniques.', tip: 'Qui tu es, ton parcours en trois temps forts, pourquoi tu es là aujourd\'hui. Chronomètre-toi.' },
+    { id: 'p2', cat: 'parcours', sec: '*', q: 'Pourquoi quitter l\'armée de l\'Air ?', look: 'Un projet positif vers la compagnie, pas une fuite.', trap: 'Critiquer l\'institution, parler surtout d\'argent ou de lassitude.', tip: 'La fin d\'un cycle choisi, ce que tu as accompli, et l\'envie de mettre ton expérience au service du transport de passagers.' },
+    { id: 'p3', cat: 'parcours', sec: '*', q: 'Qu\'apporte un pilote de chasse à une compagnie, et que lui manque-t-il ?', look: 'De la lucidité sur tes forces (gestion de charge, décision, débriefing, rigueur) et sur tes manques (multipilote, gestion de l\'énergie d\'un avion lourd, relation passagers et PNC).', trap: 'Arrogance (« je sais déjà piloter ») ou fausse modestie.', tip: 'Deux forces avec un exemple, deux axes de progrès et ce que tu fais déjà pour les combler (MCC, ATPL, simulateur).' },
+    { id: 'p4', cat: 'parcours', sec: '*', q: 'Vous avez dirigé des équipes. Comment allez-vous vivre le rôle de copilote ?', look: 'L\'acceptation sincère du rôle et du cadre, la capacité à apporter sans prendre le dessus.', trap: 'Laisser entendre que tu attends vite d\'être commandant de bord, ou que tu corrigeras ton commandant.', tip: 'Le rôle de copilote est un métier à part entière ; ton expérience servira à travers le CRM, dans le respect du commandant de bord.' },
+    { id: 'p5', cat: 'parcours', sec: '*', q: 'Racontez votre plus grand échec.', look: 'Un vrai échec, assumé, et ce que tu en as appris.', trap: 'Un faux échec (« j\'ai trop travaillé »), rejeter la faute sur d\'autres.', tip: 'Méthode STAR : situation, tâche, action, résultat, puis ce que tu fais différemment depuis.' },
+    { id: 'p6', cat: 'parcours', sec: '*', q: 'Qu\'est-ce qui, dans votre parcours, vous prépare au travail en équipage multipilote ?', look: 'Des expériences concrètes de partage des tâches, de communication et de contrôle croisé.', trap: 'Rester sur le vol monoplace sans faire le lien.', tip: 'Vol en patrouille, biplace, instruction, formation MCC : montre le partage PF/PM et le contrôle croisé.' },
+    { id: 'q1', cat: 'perso', sec: '*', q: 'Citez trois qualités et trois défauts.', look: 'La connaissance de soi et l\'honnêteté.', trap: 'Des défauts déguisés en qualités, ou un défaut incompatible avec le métier (désinvolture vis-à-vis des règles).', tip: 'Chaque qualité avec un exemple ; chaque défaut avec ce que tu fais pour le corriger.' },
+    { id: 'q2', cat: 'perso', sec: '*', q: 'Comment vos collègues vous décriraient-ils ?', look: 'La cohérence entre ton image et ton comportement.', trap: 'Une liste d\'adjectifs flatteurs sans exemple.', tip: 'Ce qu\'on t\'a réellement dit en débriefing ou en notation, avec un exemple.' },
+    { id: 'q3', cat: 'perso', sec: '*', q: 'Comment gérez-vous le stress ? Donnez un exemple.', look: 'Des méthodes concrètes et un exemple réel.', trap: 'Prétendre ne jamais être stressé.', tip: 'Une situation réelle, ce que tu as ressenti, ce que tu as fait (respiration, priorités, communication), et le résultat.' },
+    { id: 'q4', cat: 'perso', sec: '*', q: 'Racontez un désaccord avec un supérieur. Comment l\'avez-vous géré ?', look: 'L\'assertivité respectueuse : dire les choses, avec des faits, puis accepter la décision ou escalader si la sécurité est en jeu.', trap: 'Un récit où tu as « gagné » contre ton chef, ou au contraire où tu t\'es tu.', tip: 'Les faits, ta façon de t\'exprimer, la décision finale et ce que tu en as tiré.' },
+    { id: 'q5', cat: 'perso', sec: '*', q: 'Comment réagissez-vous à une critique ?', look: 'L\'ouverture au débriefing, la capacité à progresser.', trap: 'Se justifier, minimiser.', tip: 'Un exemple de critique reçue et de ce que tu as changé ensuite.' },
+    { id: 'q6', cat: 'perso', sec: '*', q: 'Que faites-vous en dehors du travail ?', look: 'Un équilibre de vie, des activités qui montrent une personnalité.', trap: 'Rien, ou uniquement l\'aviation.', tip: 'Deux activités réelles, ce qu\'elles t\'apportent, sans en faire trop.' },
+    { id: 'c1', cat: 'crm', sec: '*', q: 'Votre commandant de bord prend une décision que vous jugez dangereuse. Que faites-vous ?', look: 'Une assertivité graduée : faits, question ouverte, proposition, puis annonce claire de la limite si le danger persiste, conformément aux SOP.', trap: 'Se taire, ou prendre les commandes d\'emblée.', tip: 'Décris l\'escalade : « Je constate… », « Qu\'en penses-tu ? », « Je propose… », puis l\'annonce prévue par les SOP. Après le vol, débriefing.' },
+    { id: 'c2', cat: 'crm', sec: '*', q: 'Au briefing, votre commandant de bord sent l\'alcool. Que faites-vous ?', look: 'La priorité absolue à la sécurité, avec tact : en parler, empêcher le vol si nécessaire, alerter selon les procédures de la compagnie.', trap: 'Fermer les yeux par solidarité ; ou un esclandre public.', tip: 'Lui en parler en privé, ne pas partir si le doute persiste, utiliser les canaux prévus (chef pilote, programme de soutien) : protéger le vol et la personne.' },
+    { id: 'c3', cat: 'crm', sec: '*', q: 'Vous découvrez une erreur que vous avez commise, personne ne l\'a vue. Que faites-vous ?', look: 'L\'honnêteté et l\'adhésion à la culture juste.', trap: 'La cacher, même « parce qu\'elle était sans conséquence ».', tip: 'L\'annoncer à l\'équipage, corriger, en parler au débriefing et faire un compte rendu si les procédures le prévoient.' },
+    { id: 'c4', cat: 'crm', sec: '*', q: 'Racontez une décision prise avec des informations incomplètes.', look: 'Une méthode de décision (recueil d\'informations, options, risques, choix, réévaluation).', trap: 'Une décision prise « au feeling ».', tip: 'Un exemple réel décrit avec une méthode de type FOR-DEC ou DODAR.' },
+    { id: 'c5', cat: 'crm', sec: '*', q: 'Vous êtes fatigué au moment de prendre votre service. Que faites-vous ?', look: 'La responsabilité personnelle : savoir se déclarer inapte.', trap: 'Dire qu\'on vole quand même pour ne pas pénaliser la compagnie.', tip: 'Évaluer honnêtement, en parler, et se déclarer inapte si la fatigue compromet la sécurité, selon les procédures de la compagnie.' },
+    { id: 'c6', cat: 'crm', sec: 'L', q: 'Un passager refuse d\'obéir au personnel de cabine. Comment gérez-vous ?', look: 'Le soutien au PNC, une réponse graduée, la porte du cockpit qui reste fermée, la décision de dérouter si nécessaire.', trap: 'Sortir du cockpit pour régler le problème soi-même.', tip: 'Recueillir les informations du chef de cabine, appliquer les procédures, informer le sol, envisager les mesures prévues (avertissement, déroutement).' },
+    { id: 's1', cat: 'secu', sec: '*', q: 'Qu\'est-ce que la culture juste ?', look: 'Une définition juste : on encourage les comptes rendus, on ne sanctionne pas les erreurs de bonne foi, mais on ne tolère pas les négligences graves ni les violations délibérées.', trap: 'Confondre avec « aucune sanction jamais ».', tip: 'Définition, puis un exemple où un compte rendu a fait progresser la sécurité.' },
+    { id: 's2', cat: 'secu', sec: '*', q: 'Qu\'est-ce que le CRM pour vous ?', look: 'Une compréhension pratique : utiliser toutes les ressources (équipage, ATC, PNC, automatismes) pour un vol sûr et efficace.', trap: 'Une définition scolaire sans exemple.', tip: 'Définition courte, puis un exemple vécu de communication ou de contrôle croisé qui a évité une erreur.' },
+    { id: 's3', cat: 'secu', sec: '*', q: 'Citez un accident qui vous a marqué et ce qu\'il vous a appris.', look: 'Une analyse factuelle, centrée sur les enseignements (facteurs humains, CRM).', trap: 'Des erreurs factuelles, juger l\'équipage.', tip: 'Un accident dont tu as lu le rapport officiel, deux ou trois enseignements, et ce que tu en fais.' },
+    { id: 's4', cat: 'secu', sec: '*', q: 'Que signifie pour vous une approche stabilisée ?', look: 'Des critères concrets et la remise de gaz comme réflexe normal.', trap: 'Voir la remise de gaz comme un échec.', tip: 'Trajectoire, vitesse, configuration, vario, puissance et check-list faite à une hauteur définie par l\'exploitant ; sinon remise de gaz.' },
+    { id: 'e1', cat: 'cie', sec: '*', q: 'Que savez-vous de notre compagnie ?', look: 'De la préparation : flotte, réseau, bases, alliances, actualité, valeurs.', trap: 'Des chiffres faux ou périmés.', tip: 'Vérifie les chiffres sur le site officiel ou le dernier rapport annuel la veille de l\'entretien.' },
+    { id: 'e2', cat: 'cie', sec: '*', q: 'Quels sont les grands défis du transport aérien aujourd\'hui ?', look: 'Une culture générale du secteur : environnement, concurrence, coûts, recrutement, sécurité.', trap: 'Un avis tranché et polémique.', tip: 'Deux ou trois enjeux expliqués de façon nuancée, et le rôle du pilote (procédures d\'économie de carburant, par exemple).' },
+    { id: 'e3', cat: 'cie', sec: 'L', q: 'Comment voyez-vous la carrière d\'un pilote dans notre compagnie ?', look: 'Une connaissance du fonctionnement (progression, qualifications, ancienneté le cas échéant).', trap: 'Des attentes irréalistes sur la vitesse de progression.', tip: 'Renseigne-toi auprès de pilotes de la compagnie et reste ouvert.' },
+    { id: 'a1', cat: 'client', sec: 'A', q: 'Le client veut décoller malgré une météo sous vos minima. Que faites-vous ?', look: 'La fermeté sur la sécurité et le sens du service.', trap: 'Céder, ou refuser sèchement sans solution.', tip: 'Expliquer simplement, proposer des solutions (attendre, autre aérodrome, autre horaire), informer l\'exploitant.' },
+    { id: 'a2', cat: 'client', sec: 'A', q: 'Le propriétaire change de destination une heure avant le départ. Comment réagissez-vous ?', look: 'La flexibilité et la méthode : nouvelle préparation complète (météo, NOTAM, carburant, créneaux, autorisations, douanes).', trap: 'Promettre un départ à l\'heure sans avoir vérifié.', tip: 'Accueillir positivement, annoncer un délai réaliste, préparer de façon complète, tenir le client informé.' },
+    { id: 'a3', cat: 'client', sec: 'A', q: 'En aviation d\'affaires, vous gérerez aussi bagages, catering et accueil. Cela vous convient-il ?', look: 'L\'absence d\'ego et le goût du service.', trap: 'Laisser paraître que ces tâches sont indignes d\'un pilote.', tip: 'Montrer que le service fait partie de la mission, avec un exemple où tu as rendu service.' },
+    { id: 'a4', cat: 'client', sec: 'A', q: 'Comment gérez-vous la discrétion sur ce que vous voyez et entendez à bord ?', look: 'Une confidentialité absolue.', trap: 'Raconter une anecdote sur une personne connue.', tip: 'La confidentialité est une évidence ; tu as l\'habitude du secret professionnel.' },
+    { id: 'a5', cat: 'client', sec: '*', q: 'Comment allez-vous concilier disponibilité (astreintes, découchers) et vie de famille ?', look: 'Une organisation réaliste, en accord avec ta famille.', trap: 'Nier la contrainte.', tip: 'Montrer que le projet est discuté et préparé en famille, avec une organisation concrète.' },
+    { id: 'n1', cat: 'en', sec: '*', en: true, q: 'Tell me about yourself.', look: 'Fluency and structure in English.', trap: 'Reading a memorised text, too long.', tip: 'Three parts: who you are, your career highlights, why you are here today. About ninety seconds.' },
+    { id: 'n2', cat: 'en', sec: '*', en: true, q: 'Why do you want to work for us?', look: 'Specific, researched reasons.', trap: 'Generic answers.', tip: 'Two concrete reasons linked to the company and to your goals.' },
+    { id: 'n3', cat: 'en', sec: '*', en: true, q: 'Describe a situation where you had to work with a difficult colleague.', look: 'Teamwork and conflict management, STAR structure.', trap: 'Blaming the colleague.', tip: 'Situation, task, action, result, and what you learned.' },
+    { id: 'n4', cat: 'en', sec: '*', en: true, q: 'What would you do if your captain did not follow the SOPs?', look: 'Assertiveness and safety culture.', trap: 'Staying silent or taking control at once.', tip: 'State the facts, ask, suggest, then use the SOP escalation; debrief after the flight.' },
+    { id: 'n5', cat: 'en', sec: '*', en: true, q: 'Describe the last aircraft you flew.', look: 'Clear technical English.', trap: 'Getting lost in details or using French words.', tip: 'Type, engines, main systems, role, and what you liked about it.' }
+  ];
+
+  /* ---------------- quiz de mises en situation ----------------
+   * Une meilleure réponse par situation (c = index), fondée sur CRM, SOP, culture juste et sécurité d'abord. */
+  var SJT = [
+    { sec: '*', q: 'Au briefing, le commandant de bord veut partir avec le carburant minimal alors que la météo à destination se dégrade.', o: ['Exprimer ton inquiétude avec des faits (TAF, tendance) et proposer d\'emporter du carburant supplémentaire', 'Ne rien dire : c\'est sa décision', 'Refuser de partir sans discuter', 'En parler au chef pilote après le vol'], c: 0, ex: 'Assertivité graduée : on s\'exprime tôt, avec des faits, en proposant une solution. La décision finale reste au commandant de bord.' },
+    { sec: '*', q: 'En approche, à la hauteur de stabilisation, l\'avion est trop rapide et trop haut. Le commandant de bord (PF) continue.', o: ['Annoncer clairement l\'écart et demander la remise de gaz, comme les SOP le prévoient', 'Se taire pour ne pas le déstabiliser', 'En parler au débriefing', 'Prendre les commandes sans rien dire'], c: 0, ex: 'Les critères de stabilisation sont fixés par l\'exploitant ; une approche non stabilisée se termine par une remise de gaz. Le PM doit l\'annoncer clairement.' },
+    { sec: '*', q: 'Tu t\'es trompé de calage altimétrique, tu l\'as corrigé toi-même sans conséquence.', o: ['L\'annoncer à l\'équipage, en parler au débriefing et faire un compte rendu si les procédures le prévoient', 'Ne rien dire : il n\'y a pas eu de conséquence', 'Le dire seulement si quelqu\'un l\'a remarqué', 'Attendre de voir si l\'ATC le signale'], c: 0, ex: 'Culture juste : les erreurs de bonne foi sont signalées pour que tout le monde en tire les leçons.' },
+    { sec: '*', q: 'Le matin d\'une rotation, tu as de la fièvre et tu te sens nettement diminué.', o: ['Te déclarer inapte selon la procédure de la compagnie', 'Voler quand même pour ne pas désorganiser le planning', 'Prendre un médicament et voler', 'Voler et prévenir le commandant de bord pour qu\'il fasse tout'], c: 0, ex: 'Un pilote ne doit pas exercer ses privilèges s\'il se sait en état de moindre aptitude (Part-MED, MED.A.020). Se déclarer inapte est un acte de sécurité.' },
+    { sec: '*', q: 'Désaccord avec le commandant de bord sur une méthode de travail, sans enjeu de sécurité.', o: ['Appliquer sa décision et en discuter calmement au débriefing', 'Faire à ta façon', 'Argumenter jusqu\'à ce qu\'il cède', 'En parler aux autres collègues après le vol'], c: 0, ex: 'Sans enjeu de sécurité, on respecte l\'autorité du commandant de bord et on garde la discussion pour un moment adapté.' },
+    { sec: '*', q: 'Exercice de groupe en sélection : un candidat monopolise la parole.', o: ['Recentrer sur l\'objectif, inviter ceux qui parlent peu à s\'exprimer et proposer une organisation du temps', 'Parler plus fort que lui', 'Te taire pour éviter le conflit', 'Le critiquer devant le jury'], c: 0, ex: 'Le jury observe la coopération : écoute, facilitation, contribution au résultat collectif, pas la domination.' },
+    { sec: 'A', q: 'Le client exige de décoller alors que la météo est sous tes minima.', o: ['Refuser poliment, expliquer simplement et proposer des alternatives (attendre, autre aérodrome)', 'Décoller pour ne pas perdre le client', 'Refuser sans explication', 'Laisser le copilote décider'], c: 0, ex: 'La sécurité n\'est pas négociable ; le sens du service consiste à expliquer et à proposer des solutions.' },
+    { sec: 'A', q: 'Un passager veut emporter en cabine un objet qui relève des marchandises dangereuses.', o: ['Refuser, expliquer la réglementation et chercher une solution conforme', 'Accepter pour faire plaisir au client', 'Accepter s\'il est bien emballé', 'Le cacher en soute sans le dire'], c: 0, ex: 'Le transport de marchandises dangereuses est réglementé (OACI Annexe 18) ; le commandant de bord doit refuser ce qui n\'est pas conforme.' },
+    { sec: '*', q: 'Le chef de cabine signale une odeur de brûlé en cabine.', o: ['Prendre l\'information au sérieux, appliquer les procédures, demander des précisions et préparer un déroutement', 'Lui demander de vérifier et de rappeler plus tard', 'Attendre que l\'odeur se dissipe', 'Ouvrir la porte du cockpit pour aller voir'], c: 0, ex: 'Fumée ou odeur de brûlé : procédure immédiate, communication avec la cabine, et déroutement envisagé sans attendre.' },
+    { sec: '*', q: 'En préparation, tu découvres un équipement en panne. Le commandant de bord dit : « On part quand même. »', o: ['Consulter la MEL ensemble : départ seulement si elle l\'autorise, avec ses conditions', 'Partir : il a l\'expérience', 'Refuser de partir sans vérifier', 'Appeler l\'ATC'], c: 0, ex: 'C\'est la MEL qui dit si l\'avion peut partir avec cet équipement inopérant, et à quelles conditions.' },
+    { sec: '*', q: 'Gros retard, le sol presse l\'équipage de partir vite.', o: ['Garder le rythme normal des check-lists et le dire calmement', 'Sauter les vérifications non essentielles', 'Faire les check-lists de mémoire pour gagner du temps', 'Laisser le commandant de bord tout faire seul'], c: 0, ex: 'La pression commerciale est une menace classique (TEM) : les SOP et les check-lists ne se raccourcissent pas.' },
+    { sec: '*', q: 'Un membre d\'équipage fait des remarques déplacées et répétées à une collègue.', o: ['Intervenir pour y mettre fin, soutenir la collègue et signaler les faits selon les procédures', 'Ne rien dire, ce n\'est pas ton affaire', 'En rire pour détendre l\'ambiance', 'Attendre la fin de la rotation'], c: 0, ex: 'Un climat de travail sain fait partie de la sécurité et de la responsabilité de chacun ; les compagnies ont des procédures pour ces situations.' },
+    { sec: '*', q: 'Après un incident, le service sécurité des vols te demande ton témoignage.', o: ['Donner un récit factuel et honnête, y compris sur tes propres erreurs', 'Minimiser ton rôle', 'Rester vague pour protéger l\'équipage', 'Refuser de répondre'], c: 0, ex: 'Le but est de prévenir les prochains incidents. Un récit factuel et honnête est la base de la culture juste.' },
+    { sec: '*', q: 'En entretien, le jury te demande ton principal défaut.', o: ['Un vrai défaut, compatible avec le métier, et ce que tu fais pour le corriger', '« Je suis trop perfectionniste », sans exemple', '« Je n\'en vois pas »', 'Un défaut grave pour paraître sincère'], c: 0, ex: 'Le jury teste la connaissance de soi et la capacité à progresser, pas la perfection.' },
+    { sec: 'L', q: 'Le jury demande si tu accepteras d\'être copilote d\'un commandant de bord plus jeune et moins expérimenté que toi.', o: ['Oui : tu respectes la fonction, et ton expérience servira par le CRM, sans prendre le dessus', 'Oui, mais tu le corrigeras si besoin', 'C\'est un peu frustrant, mais temporaire', 'Tu préférerais voler avec des commandants plus anciens'], c: 0, ex: 'L\'autorité vient de la fonction de commandant de bord. Le jury vérifie que tu l\'acceptes sincèrement.' },
+    { sec: '*', q: 'En croisière, ton équipier semble s\'endormir alors que tu es seul aux commandes et la charge de travail est faible.', o: ['Appliquer la politique de la compagnie sur le repos aux commandes et la surveillance mutuelle, et le lui dire', 'Le laisser dormir sans rien dire', 'Le réveiller brusquement', 'Dormir à ton tour plus tard sans prévenir'], c: 0, ex: 'Le repos aux commandes n\'est possible que s\'il est prévu et encadré par l\'exploitant ; sinon la vigilance mutuelle s\'impose. Communiquer reste la clé.' }
+  ];
+
+  TF.DATA.entretien = {
+    dims: DIMS, blocks: BLOCKS, combos: COMBOS, cats: CATS, qs: QS, sjt: SJT,
+    disclaimer: 'Questionnaire original inspiré de la structure du SOSIE 2nd Generation (ECPA / Pearson TalentLens : traits de personnalité et valeurs, choix forcé). Ce n\'est pas le test officiel : aucun item n\'en est repris, il n\'est ni étalonné ni validé. Les résultats sont indicatifs et servent à préparer l\'entretien, pas à décider de quoi que ce soit.'
   };
 })(this);
 
@@ -16479,7 +16970,7 @@ TF.DATA.imcPng = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAIyCAYAAAAz
 <script>/* js/ui/reclear.js */
 /* TIFFAN'IR 7.3 — Outil « RE-CLEAR » : remise à niveau ATPL (portage hors ligne de l'appli RE-CLEAR, Google Apps Script).
  * Même logique que RE-CLEAR (Code.gs) : modes Mission du jour · ATPL Refresh · Airline Selection · Weak Spots · Révision rapide,
- * boîtes de Leitner [0, 1, 3, 7, 16, 35] jours, XP (5 + 5 × difficulté, bonus précision, 1re session du jour, mission du jour,
+ * boîtes de Leitner [0, 1, 3, 7, 16, 35] jours, XP (10 par bonne réponse, bonus précision, 1re session du jour, mission du jour,
  * rendement réduit au-delà de 400 XP/jour), séries, badges, débrief avec explications.
  * Différences : pas de compte e-mail (on utilise le pilote TIFFAN'IR), progression enregistrée dans le profil (p.reclear),
  * classement entre les pilotes de l'équipe. Les questions viennent de js/data/reclear.js (copie du classeur au 2026-11-16).
@@ -16491,8 +16982,8 @@ TF.DATA.imcPng = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAIyCAYAAAAz
   var R = TF.Reclear = { view: 'home' };
   var LEITNER = [0, 1, 3, 7, 16, 35], XP_DAILY_CAP = 400, SEC_PER_EXAM_QUESTION = 75;
   var LET = ['A', 'B', 'C', 'D'];
-  var DIFF = ['', 'Facile', 'Moyen', 'Difficile'];
   var QTYPE = { mcq: 'QCM', truefalse: 'Vrai / Faux', calc: 'Calcul', scenario: 'Scénario', identify: 'Identification' };
+  var XPQ = 10; // XP par bonne réponse (pas de niveau de difficulté)
   var REL = { draft: ['Brouillon', 'rc-c-am'], reviewed: ['Relue — à valider', 'rc-c-cy'], validated: ['Validée instructeur', 'rc-c-ok'], disputed: ['Contestée', 'rc-c-bad'] };
   var MODE = { daily: 'Mission du jour', subject: 'ATPL Refresh', exam: 'Airline Selection', weak: 'Weak Spots', quick: 'Révision rapide' };
   var LEVELS = [[0, 'Cadet', 'CDT'], [250, 'Second Officer', 'SO'], [750, 'First Officer', 'FO'], [1750, 'Senior First Officer', 'SFO'], [3500, 'Captain', 'CPT'], [6500, 'Training Captain', 'TRI'], [11000, 'Chief Pilot', 'CP']];
@@ -16569,7 +17060,7 @@ TF.DATA.imcPng = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAIyCAYAAAAz
     } else if (mode === 'subject') {
       var n = Math.min(30, Math.max(5, +o.count || 10));
       var rank = function (q) { var s = st(q); if (s && s.box < 5 && s.due <= t && s.err > 0) return 0; if (!s) return 1; return s.due <= t ? 2 : 3; };
-      ids = shuffle(all.filter(function (q) { return q.s === o.subject && (!o.difficulty || q.d === +o.difficulty); }))
+      ids = shuffle(all.filter(function (q) { return q.s === o.subject; }))
         .sort(function (a, b) { return rank(a) - rank(b); }).slice(0, n).map(function (q) { return q.id; });
     } else if (mode === 'exam') {
       var ne = [15, 30, 50].indexOf(+o.count) >= 0 ? +o.count : 15;
@@ -16607,7 +17098,7 @@ TF.DATA.imcPng = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAIyCAYAAAAz
     if (!PLAY) return null;
     stopTimer();
     var r = me(), t = today(), P = PLAY, total = P.qs.length, answered = 0, correct = 0, base = 0;
-    P.qs.forEach(function (q) { var a = P.ans[q.id]; if (!a) return; answered++; if (a[1]) { correct++; base += 5 + 5 * q.d; } });
+    P.qs.forEach(function (q) { var a = P.ans[q.id]; if (!a) return; answered++; if (a[1]) { correct++; base += XPQ; } });
     var sc = total ? round1(100 * correct / total) : 0, br = [], xp = base, b, dy = dayRec(r);
     if (base) br.push({ label: 'Bonnes réponses (' + correct + '/' + total + ')', xp: base });
     if (total >= 5 && sc >= 100) { b = Math.ceil(base * 0.3); br.push({ label: 'Précision 100 %', xp: b }); xp += b; }
@@ -16676,7 +17167,6 @@ TF.DATA.imcPng = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAIyCAYAAAAz
     return D().subjects.map(function (s) {
       var mine = D().questions.filter(function (q) { return q.s === s.code; }), x = r.stats[s.code] || { n: 0, c: 0 };
       return { s: s, total: mine.length, airline: mine.filter(function (q) { return q.tr === 'airline'; }).length,
-        d: [1, 2, 3].map(function (k) { return mine.filter(function (q) { return q.d === k; }).length; }),
         answers: x.n, acc: x.n ? round1(100 * x.c / x.n) : null,
         mastered: mine.filter(function (q) { var v = qs(r, q.id); return v && v.box >= 3; }).length,
         seen: mine.filter(function (q) { return !!qs(r, q.id); }).length };
@@ -16768,10 +17258,9 @@ TF.DATA.imcPng = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAIyCAYAAAAz
   }
   function subjectHtml(code) {
     var o = null; subjectsOverview().forEach(function (x) { if (x.s.code === code) o = x; }); if (!o) return subjectsHtml();
-    R.cfg = R.cfg || {}; var cnt = R.cfg.count || 10, dif = R.cfg.diff || 0;
+    R.cfg = R.cfg || {}; var cnt = R.cfg.count || 10;
     var h = top(o.s.i + ' ' + o.s.code + ' · ' + esc(o.s.fr), esc(o.s.en), 'subjects');
     h += '<div class="rc-card"><div class="rc-lab">Lancer une série</div><div class="rc-row"><span class="rc-fl">Questions</span>' + [5, 10, 20, 30].map(function (n) { return '<button class="rc-pick' + (cnt === n ? ' on' : '') + '" data-act="cfg" data-k="count" data-v="' + n + '">' + n + '</button>'; }).join('') + '</div>' +
-      '<div class="rc-row"><span class="rc-fl">Difficulté</span>' + [0, 1, 2, 3].map(function (n) { return '<button class="rc-pick' + (dif === n ? ' on' : '') + '" data-act="cfg" data-k="diff" data-v="' + n + '">' + (n ? DIFF[n] + ' (' + o.d[n - 1] + ')' : 'Toutes (' + o.total + ')') + '</button>'; }).join('') + '</div>' +
       '<button class="rc-btn bp rc-full" data-act="startsubj" data-v="' + code + '">▶ Commencer</button><small class="rc-mut">' + o.total + ' questions dans cette matière, dont ' + o.airline + ' de type sélection compagnie. Réussite : ' + pct(o.acc) + ' sur ' + o.answers + ' réponse(s).</small></div>';
     h += '<div class="rc-card rc-fiche"><div class="rc-lab">Fiche de rappel</div>' + (o.s.sheet.length ? o.s.sheet.map(function (b) { return '<h3>' + esc(b.t) + '</h3><ul>' + b.p.map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('') + '</ul>'; }).join('') : '<p class="rc-mut">Pas de fiche pour cette matière.</p>') + '</div>';
     return h + disc();
@@ -16821,7 +17310,7 @@ TF.DATA.imcPng = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAIyCAYAAAAz
   }
   function qHead(q) {
     var s = subj(q.s), rl = REL[q.rel] || REL.draft;
-    return '<div class="rc-qh"><span class="rc-chip rc-c-cy">' + (s ? s.i + ' ' + esc(s.short) : q.s) + '</span> <span class="rc-chip">' + esc(q.st) + '</span> <span class="rc-chip">' + (QTYPE[q.ty] || q.ty) + '</span> <span class="rc-chip">' + DIFF[q.d] + '</span>' + (q.tr === 'airline' ? ' <span class="rc-chip rc-c-vo">Sélection</span>' : '') + ' <span class="rc-chip ' + rl[1] + '">' + rl[0] + '</span></div>';
+    return '<div class="rc-qh"><span class="rc-chip rc-c-cy">' + (s ? s.i + ' ' + esc(s.short) : q.s) + '</span> <span class="rc-chip">' + esc(q.st) + '</span> <span class="rc-chip">' + (QTYPE[q.ty] || q.ty) + '</span>' + (q.tr === 'airline' ? ' <span class="rc-chip rc-c-vo">Sélection</span>' : '') + ' <span class="rc-chip ' + rl[1] + '">' + rl[0] + '</span></div>';
   }
   function playHtml() {
     var P = PLAY, q = P.qs[P.i], a = P.ans[q.id], exam = P.mode === 'exam', lang = P.lang;
@@ -16882,7 +17371,7 @@ TF.DATA.imcPng = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAIyCAYAAAAz
       subj: function (b) { go('subj:' + b.getAttribute('data-v')); },
       daily: function () { R.start({ mode: 'daily' }); },
       quick: function () { R.start({ mode: 'quick' }); },
-      startsubj: function (b) { R.start({ mode: 'subject', subject: b.getAttribute('data-v'), count: (R.cfg && R.cfg.count) || 10, difficulty: (R.cfg && R.cfg.diff) || 0 }); },
+      startsubj: function (b) { R.start({ mode: 'subject', subject: b.getAttribute('data-v'), count: (R.cfg && R.cfg.count) || 10}); },
       startexam: function () { R.start({ mode: 'exam', count: (R.cfg && R.cfg.ecount) || 15, track: (R.cfg && R.cfg.track) || '' }); },
       startweak: function () { R.start({ mode: 'weak', count: 10 }); },
       cfg: function (b) { R.cfg = R.cfg || {}; var k = b.getAttribute('data-k'), v = b.getAttribute('data-v'); R.cfg[k] = k === 'track' ? v : +v; var sc = el().scrollTop; render(); el().scrollTop = sc; },
@@ -17213,6 +17702,274 @@ TF.DATA.imcPng = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAIyCAYAAAAz
 })(this);
 
 </script>
+<script>/* js/ui/entretien.js */
+/* TIFFAN'IR 8.2 — Module « Entretien compagnie » (guide, chapitre 7 « Sélection compagnie »).
+ * - Test de personnalité : 24 blocs de 4 affirmations, « le plus moi » (+) et « le moins moi » (−) ; 12 dimensions notées de 1 à 10,
+ *   portrait, qualités, défauts et points rédhibitoires en compagnie. Inspiré de la structure du SOSIE 2nd Generation, ce n'est pas le test officiel.
+ * - Questions d'entretien : fiches (ligne / affaires), simulation chronométrée avec auto-évaluation, quiz de mises en situation.
+ * Résultats dans le profil du pilote (p.entretien). Rendu dans #persoApp (theo/perso) ou #entApp (theo/entretien).
+ */
+(function (root) {
+  'use strict';
+  var TF = root.TF, esc = TF.util.esc;
+  function $(id) { return TF.UI && TF.UI.$ ? TF.UI.$(id) : null; }
+  function toast(m, k) { if (TF.UI && TF.UI.toast) TF.UI.toast(m, k); }
+  var E = TF.Entretien = {};
+  var LET = ['A', 'B', 'C', 'D'];
+  var PT = null, PLAST = null, SIM = null, QZ = null, timer = null, view = 'home', sector = '*', cat = '';
+
+  function D() { return TF.DATA.entretien; }
+  function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function mmss(ms) { var s = Math.floor(ms / 1000), m = Math.floor(s / 60); s = s % 60; return m + ':' + (s < 10 ? '0' : '') + s; }
+  var mem = null;
+  function st() {
+    var p = TF.Profiles.current(), o;
+    if (p) { o = p.entretien = p.entretien || {}; } else { o = mem = mem || {}; }
+    o.perso = o.perso || null; o.hist = o.hist || []; o.rate = o.rate || {}; o.quiz = o.quiz || [];
+    if (o.sector) sector = o.sector;
+    return o;
+  }
+  function save() { if (TF.Profiles.current()) TF.Profiles.save(true); }
+  E.state = function () { return st(); };
+
+  /* ================= Test de personnalité ================= */
+  E.startPerso = function () {
+    PLAST = null;
+    PT = { i: 0, ans: [], blocks: D().blocks.map(function (b) { return shuffle(b); }) };
+    render(true);
+  };
+  E.mark = function (pos, kind) {
+    if (!PT) return; var a = PT.ans[PT.i] = PT.ans[PT.i] || [null, null], k = kind === 'm' ? 0 : 1;
+    a[k] = pos; if (a[1 - k] === pos) a[1 - k] = null; render();
+  };
+  E.nextBlock = function () {
+    if (!PT) return; var a = PT.ans[PT.i];
+    if (!a || a[0] === null || a[1] === null) { toast('Choisis l\'affirmation qui te ressemble le plus (+) et celle qui te ressemble le moins (−).', 'warn'); return; }
+    if (PT.i < PT.blocks.length - 1) { PT.i++; render(true); } else E.finishPerso();
+  };
+  E.prevBlock = function () { if (PT && PT.i > 0) { PT.i--; render(true); } };
+  /* note sur 10 : « le plus moi » = 2, non choisi = 1, « le moins moi » = 0 ; 8 apparitions → brut 0 à 16 */
+  E.score = function (blocks, ans) {
+    var raw = D().dims.map(function () { return 0; });
+    blocks.forEach(function (b, i) { var a = ans[i] || [null, null]; b.forEach(function (it, pos) { raw[it[0]] += pos === a[0] ? 2 : pos === a[1] ? 0 : 1; }); });
+    var sc = {}; D().dims.forEach(function (d, k) { sc[d.k] = Math.max(1, Math.min(10, Math.round(raw[k] / 16 * 9) + 1)); });
+    return sc;
+  };
+  E.finishPerso = function () {
+    var sc = E.score(PT.blocks, PT.ans), o = st();
+    o.perso = { d: TF.Profiles.dayId(), sc: sc };
+    o.hist.push({ d: o.perso.d, sc: sc }); if (o.hist.length > 5) o.hist = o.hist.slice(-5);
+    save(); PT = null; PLAST = sc; render(true);
+  };
+  /* portrait : qualités, défauts, points rédhibitoires */
+  E.portrait = function (sc) {
+    var dims = D().dims, by = function (k) { for (var i = 0; i < dims.length; i++) if (dims[i].k === k) return dims[i]; return null; };
+    var sorted = dims.slice().sort(function (a, b) { return sc[b.k] - sc[a.k]; }), top = sorted.slice(0, 3), low = sorted.slice(-3).reverse();
+    var qual = [], def = [], red = [], warn = [];
+    dims.forEach(function (d) {
+      var v = sc[d.k];
+      if (v >= 7) qual.push({ d: d, t: d.q });
+      if (v <= 4) def.push({ d: d, t: d.w });
+      if (v >= 9 && d.x) def.push({ d: d, t: d.x, hi: true });
+      if (v <= 3 && d.rl) red.push({ t: d.t + ' faible', d: d.rl });
+      if (v >= 9 && d.rh) red.push({ t: d.t + ' très élevé', d: d.rh });
+    });
+    if (!qual.length) top.forEach(function (d) { qual.push({ d: d, t: d.q }); });
+    if (!def.length) low.forEach(function (d) { def.push({ d: d, t: d.w }); });
+    D().combos.forEach(function (c) {
+      var ok = c.if.every(function (r) { var v = sc[r[0]]; return r[1] === '>=' ? v >= r[2] : v <= r[2]; });
+      if (ok) (c.red ? red : warn).push({ t: c.t, d: c.d });
+    });
+    var txt = 'Ton profil est surtout marqué par ' + list(top.map(function (d) { return d.t.toLowerCase(); })) + '. ' +
+      'Ce qui ressort le moins : ' + list(low.map(function (d) { return d.t.toLowerCase(); })) + '. ';
+    var hiDom = sc.DOM >= 7, hiCon = sc.CON >= 7, hiStr = sc.STR >= 7, hiAcc = sc.ACC >= 7;
+    if (hiDom && hiAcc) txt += 'Tu sais prendre la main tout en restant à l\'écoute, un équilibre recherché pour le travail en équipage. ';
+    else if (hiDom) txt += 'Tu prends facilement l\'ascendant : en entretien, montre aussi ta capacité d\'écoute. ';
+    if (hiCon && hiStr) txt += 'Discipline et calme sous pression forment une base solide pour l\'exploitation en ligne. ';
+    if (!red.length) txt += 'Aucun point rédhibitoire ne ressort de ce questionnaire.';
+    else txt += 'Un ou plusieurs points de vigilance ressortent : prépare des exemples concrets qui montrent le contraire.';
+    return { top: top, low: low, qual: qual, def: def, red: red, warn: warn, txt: txt, by: by };
+  };
+  function list(a) { return a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' et ' + a[a.length - 1]; }
+
+  function persoHomeHtml() {
+    var o = st(), h = '';
+    h += '<div class="gd-tool"><div class="gd-tool-h"><span class="gd-tool-i">Ψ</span><div><b>Test de personnalité (type SOSIE)</b><small>24 blocs de 4 affirmations. Dans chaque bloc, choisis celle qui te ressemble <b>le plus</b> (+) et celle qui te ressemble <b>le moins</b> (−). Réponds vite et spontanément, sans chercher la « bonne » réponse : environ 10 minutes.</small></div></div>' +
+      '<div class="gd-acts"><button class="gd-btn pri" data-act="enpstart">' + (o.perso ? 'Refaire le test' : 'Commencer le test') + '</button>' + (o.perso ? '<button class="gd-btn" data-act="enpres">Voir mon dernier résultat (' + esc(o.perso.d.split('-').reverse().join('/')) + ')</button>' : '') + '</div></div>';
+    h += '<h2 class="gd-h2">Ce qui est mesuré</h2><div class="en-dims">' + D().dims.map(function (d) { return '<div><b>' + esc(d.t) + '</b><small>' + (d.g === 'trait' ? 'Trait' : 'Valeur') + ' · ' + esc(d.d) + '</small></div>'; }).join('') + '</div>';
+    h += '<p class="gd-note">' + esc(D().disclaimer) + '</p>';
+    return h;
+  }
+  function persoPlayHtml() {
+    var b = PT.blocks[PT.i], a = PT.ans[PT.i] || [null, null], dims = D().dims, n = PT.blocks.length;
+    var h = '<div class="to-top"><span class="to-lab">Test de personnalité</span><span class="to-prog">Bloc ' + (PT.i + 1) + ' / ' + n + '</span><button class="gd-btn ghost" data-act="enpquit">Abandonner</button></div>';
+    h += '<div class="gd-bar"><i style="width:' + Math.round(100 * PT.i / n) + '%"></i></div>';
+    h += '<div class="to-card"><p class="en-ask">Parmi ces quatre affirmations, laquelle te ressemble <b>le plus</b> (+) et laquelle te ressemble <b>le moins</b> (−) ?</p>';
+    h += b.map(function (it, pos) {
+      var txt = dims[it[0]].s[it[1]], m = a[0] === pos, l = a[1] === pos;
+      return '<div class="en-it' + (m ? ' m' : l ? ' l' : '') + '"><span class="en-tx">' + esc(txt) + '</span>' +
+        '<button class="en-pm' + (m ? ' on' : '') + '" data-act="enmark" data-k="m" data-v="' + pos + '" aria-label="Le plus moi">+</button>' +
+        '<button class="en-pm mi' + (l ? ' on' : '') + '" data-act="enmark" data-k="l" data-v="' + pos + '" aria-label="Le moins moi">−</button></div>';
+    }).join('');
+    h += '<div class="to-go">' + (PT.i ? '<button class="gd-btn" data-act="enpprev">← Précédent</button> ' : '') + '<button class="gd-btn pri" data-act="enpnext"' + (a[0] === null || a[1] === null ? ' disabled' : '') + '>' + (PT.i < n - 1 ? 'Suivant →' : 'Voir mon profil') + '</button></div></div>';
+    return h;
+  }
+  function persoResultHtml(sc) {
+    var P = E.portrait(sc), dims = D().dims;
+    var h = '<div class="to-top"><span class="to-lab">Ton profil</span><span class="to-prog">Notes de 1 à 10, relatives les unes aux autres (choix forcé)</span><button class="gd-btn ghost" data-act="enphome">Retour</button></div>';
+    h += '<div class="to-card"><p class="en-portrait">' + esc(P.txt) + '</p><div class="en-prof">' + ['trait', 'val'].map(function (g) {
+      return '<div class="en-col"><div class="en-colh">' + (g === 'trait' ? 'Traits de personnalité' : 'Valeurs') + '</div>' + dims.filter(function (d) { return d.g === g; }).map(function (d) {
+        var v = sc[d.k];
+        return '<div class="en-row"><span class="en-rn">' + esc(d.t) + '</span><span class="en-rb"><i style="width:' + (v * 10) + '%" class="' + (v >= 8 ? 'hi' : v <= 3 ? 'lo' : '') + '"></i></span><b>' + v + '</b></div>';
+      }).join('') + '</div>';
+    }).join('') + '</div></div>';
+    h += '<div class="en-3"><div class="en-box ok"><h3>Qualités</h3><ul>' + P.qual.map(function (x) { return '<li><b>' + esc(x.d.t) + '.</b> ' + esc(x.t) + '</li>'; }).join('') + '</ul></div>' +
+      '<div class="en-box am"><h3>Défauts et axes de progrès</h3><ul>' + P.def.map(function (x) { return '<li><b>' + esc(x.d.t) + (x.hi ? ' (très élevé)' : '') + '.</b> ' + esc(x.t) + '</li>'; }).join('') + '</ul></div></div>';
+    h += '<div class="en-box ko"><h3>Ce qui pourrait être rédhibitoire en compagnie</h3>' + (P.red.length ? '<ul>' + P.red.map(function (x) { return '<li><b>' + esc(x.t) + '.</b> ' + esc(x.d) + '</li>'; }).join('') + '</ul>' : '<p>Aucun point rédhibitoire ne ressort de ce questionnaire. Rappel des incontournables : respect des SOP, assertivité, gestion du stress, esprit d\'équipage.</p>') +
+      (P.warn.length ? '<h4>À surveiller</h4><ul>' + P.warn.map(function (x) { return '<li><b>' + esc(x.t) + '.</b> ' + esc(x.d) + '</li>'; }).join('') + '</ul>' : '') + '</div>';
+    h += '<div class="en-box"><h3>Pour l\'entretien</h3><ul><li>Prépare un exemple concret (méthode STAR) pour chacune de tes trois qualités principales : ' + esc(list(P.top.map(function (d) { return d.t.toLowerCase(); }))) + '.</li>' +
+      '<li>Pour tes points faibles, prépare ce que tu fais déjà pour progresser : le jury cherche la lucidité, pas la perfection.</li>' +
+      '<li>En test réel, réponds spontanément : les questionnaires à choix forcé détectent les profils « trop parfaits » et les incohérences.</li></ul></div>';
+    h += '<div class="gd-acts"><button class="gd-btn pri" data-act="enpstart">Refaire le test</button><button class="gd-btn" data-act="enphome">Retour</button></div>';
+    h += '<p class="gd-note">' + esc(D().disclaimer) + '</p>';
+    return h;
+  }
+
+  /* ================= Questions d'entretien ================= */
+  function inSector(x) { return sector === '*' || x.sec === '*' || x.sec === sector; }
+  E.qList = function () { return D().qs.filter(function (q) { return inSector(q) && (!cat || q.cat === cat); }); };
+  E.startSim = function () {
+    var pool = D().qs.filter(inSector), en = shuffle(pool.filter(function (q) { return q.en; })).slice(0, 1), fr = shuffle(pool.filter(function (q) { return !q.en; }));
+    // une question de motivation, une de parcours, puis le reste au hasard
+    var first = [], rest = [];
+    ['motiv', 'parcours'].forEach(function (c) { for (var i = 0; i < fr.length; i++) if (fr[i].cat === c) { first.push(fr.splice(i, 1)[0]); break; } });
+    rest = shuffle(fr).slice(0, 7 - first.length - en.length);
+    SIM = { qs: first.concat(shuffle(rest.concat(en))), i: 0, t0: Date.now(), tq: Date.now(), show: false, rates: [] };
+    view = 'sim'; render(true);
+  };
+  E.rate = function (v) {
+    if (!SIM) return; var q = SIM.qs[SIM.i], o = st();
+    SIM.rates[SIM.i] = v; o.rate[q.id] = v; save();
+    if (SIM.i < SIM.qs.length - 1) { SIM.i++; SIM.show = false; SIM.tq = Date.now(); render(true); }
+    else { o.hist.push({ d: TF.Profiles.dayId(), sim: SIM.qs.length, ok: SIM.rates.filter(function (r) { return r === 2; }).length }); if (o.hist.length > 20) o.hist = o.hist.slice(-20); save(); view = 'simend'; render(true); }
+  };
+  E.startQuiz = function () {
+    var pool = D().sjt.filter(inSector);
+    QZ = { qs: shuffle(pool).slice(0, 10).map(function (x) { var perm = shuffle([0, 1, 2, 3]); return { x: x, perm: perm, good: perm.indexOf(x.c), sel: null }; }), i: 0, ok: 0, checked: false };
+    view = 'quiz'; render(true);
+  };
+  E.answer = function (i) {
+    if (!QZ || QZ.checked) return; var q = QZ.qs[QZ.i]; q.sel = i; QZ.checked = true; if (i === q.good) QZ.ok++; render();
+  };
+  E.nextQuiz = function () {
+    if (!QZ) return;
+    if (QZ.i < QZ.qs.length - 1) { QZ.i++; QZ.checked = false; render(true); }
+    else { var o = st(); o.quiz.push({ d: TF.Profiles.dayId(), n: QZ.qs.length, c: QZ.ok }); if (o.quiz.length > 20) o.quiz = o.quiz.slice(-20); save(); view = 'quizend'; render(true); }
+  };
+  E.quiz = function () { return QZ; };
+  E.sim = function () { return SIM; };
+
+  function secBtns() {
+    return '<div class="en-sec">Type de compagnie : ' + [['*', 'Les deux'], ['L', '✈ Aviation de ligne'], ['A', '◆ Aviation d\'affaires']].map(function (s) {
+      return '<button class="to-pill' + (sector === s[0] ? ' on' : '') + '" data-act="ensector" data-v="' + s[0] + '">' + s[1] + '</button>';
+    }).join('') + '</div>';
+  }
+  function entHomeHtml() {
+    var o = st(), lq = o.quiz[o.quiz.length - 1], nr = 0, n2 = 0; for (var k in o.rate) { nr++; if (o.rate[k] === 2) n2++; }
+    var h = secBtns();
+    h += '<div class="gd-kpis"><div><b>' + E.qList().length + '</b><small>questions types</small></div><div><b>' + nr + '</b><small>travaillées en simulation</small></div><div><b>' + n2 + '</b><small>jugées maîtrisées</small></div><div><b>' + (lq ? Math.round(100 * lq.c / lq.n) + ' %' : '—') + '</b><small>dernier quiz</small></div></div>';
+    h += '<div class="to-duo"><div class="gd-tool"><div class="gd-tool-h"><span class="gd-tool-i">▶</span><div><b>Simulation d\'entretien</b><small>7 questions tirées au hasard, dont une en anglais. Réponds à voix haute (2 minutes environ), puis affiche ce que cherche le recruteur et évalue-toi.</small></div></div><div class="gd-acts"><button class="gd-btn pri" data-act="ensim">Lancer la simulation</button></div></div>' +
+      '<div class="gd-tool"><div class="gd-tool-h"><span class="gd-tool-i">?</span><div><b>Quiz de mises en situation</b><small>10 situations de CRM, de sécurité et de relation client : choisis la meilleure réponse, avec l\'explication.</small></div></div><div class="gd-acts"><button class="gd-btn pri" data-act="enquiz">Commencer le quiz</button></div></div></div>';
+    h += '<h2 class="gd-h2">Les questions types</h2><div class="en-cats"><button class="to-pill' + (!cat ? ' on' : '') + '" data-act="encat" data-v="">Toutes</button>' + D().cats.map(function (c) {
+      var n = D().qs.filter(function (q) { return inSector(q) && q.cat === c[0]; }).length; return n ? '<button class="to-pill' + (cat === c[0] ? ' on' : '') + '" data-act="encat" data-v="' + c[0] + '">' + esc(c[1]) + ' (' + n + ')</button>' : '';
+    }).join('') + '</div>';
+    h += E.qList().map(function (q) {
+      var r = o.rate[q.id];
+      return '<details class="en-q"><summary><span class="en-tag ' + (q.sec === 'A' ? 'a' : q.sec === 'L' ? 'l' : '') + '">' + (q.sec === 'A' ? 'Affaires' : q.sec === 'L' ? 'Ligne' : 'Ligne et affaires') + '</span>' + (q.en ? '<span class="en-tag en">EN</span>' : '') +
+        (r !== undefined ? '<span class="en-r r' + r + '">' + ['À retravailler', 'Moyen', 'Maîtrisé'][r] + '</span>' : '') + '<b>' + esc(q.q) + '</b></summary>' + tipsHtml(q) + '</details>';
+    }).join('');
+    h += '<p class="gd-note">Questions types et conseils généraux rédigés pour TIFFAN\'IR. Chaque compagnie a son propre processus de sélection : renseigne-toi sur ses étapes officielles. La méthode STAR (Situation, Tâche, Action, Résultat) aide à structurer les exemples.</p>';
+    return h;
+  }
+  function tipsHtml(q) {
+    return '<div class="en-tips"><p><span>Ce que cherche le recruteur</span>' + esc(q.look) + '</p><p><span>Pièges</span>' + esc(q.trap) + '</p><p><span>Piste de réponse</span>' + esc(q.tip) + '</p></div>';
+  }
+  function simHtml() {
+    var q = SIM.qs[SIM.i], n = SIM.qs.length;
+    var h = '<div class="to-top"><span class="to-lab">Simulation d\'entretien</span><span class="to-prog">Question ' + (SIM.i + 1) + ' / ' + n + '</span><span class="to-clock" id="enClock">' + mmss(Date.now() - SIM.tq) + '</span><button class="gd-btn ghost" data-act="enhome">Arrêter</button></div>';
+    h += '<div class="to-bar">' + SIM.qs.map(function (x, i) { return '<i class="' + (i < SIM.i ? 'done' : i === SIM.i ? 'cur' : '') + '"></i>'; }).join('') + '</div>';
+    h += '<div class="to-card"><div class="to-kind">' + esc(catName(q.cat)) + (q.en ? ' · in English' : '') + '</div><p class="to-stem">« ' + esc(q.q) + ' »</p>';
+    h += '<p class="gd-note top">Réponds à voix haute comme devant le jury (visé : 1 à 2 minutes), puis affiche les conseils.</p>';
+    if (SIM.show) h += tipsHtml(q) + '<p class="en-ask">Comment as-tu répondu ?</p><div class="gd-acts"><button class="gd-btn" data-act="enrate" data-v="0">À retravailler</button><button class="gd-btn" data-act="enrate" data-v="1">Moyen</button><button class="gd-btn pri" data-act="enrate" data-v="2">Maîtrisé</button></div>';
+    else h += '<div class="to-go"><button class="gd-btn pri" data-act="enshow">Afficher les conseils</button></div>';
+    return h + '</div>';
+  }
+  function simEndHtml() {
+    var lab = ['À retravailler', 'Moyen', 'Maîtrisé'], dur = mmss(Date.now() - SIM.t0);
+    var h = '<div class="to-deb"><span class="to-score">' + SIM.rates.filter(function (r) { return r === 2; }).length + '/' + SIM.qs.length + '</span><div><b>Simulation terminée</b><small>Questions jugées maîtrisées · durée ' + dur + '</small></div></div>';
+    h += SIM.qs.map(function (q, i) { var r = SIM.rates[i]; return '<div class="to-err" style="border-left-color:' + (r === 2 ? '#3a9a62' : r === 1 ? '#c9a43c' : '#c4505a') + '"><small>' + lab[r] + '</small><p>' + esc(q.q) + '</p>' + (r < 2 ? '<p class="gd-note">' + esc(q.tip) + '</p>' : '') + '</div>'; }).join('');
+    return h + '<div class="gd-acts"><button class="gd-btn pri" data-act="ensim">Nouvelle simulation</button><button class="gd-btn" data-act="enhome">Retour</button></div>';
+  }
+  function quizHtml() {
+    var q = QZ.qs[QZ.i], n = QZ.qs.length;
+    var h = '<div class="to-top"><span class="to-lab">Mises en situation</span><span class="to-prog">Situation ' + (QZ.i + 1) + ' / ' + n + ' · ' + QZ.ok + ' bonne' + (QZ.ok > 1 ? 's' : '') + ' réponse' + (QZ.ok > 1 ? 's' : '') + '</span><button class="gd-btn ghost" data-act="enhome">Arrêter</button></div>';
+    h += '<div class="to-bar">' + QZ.qs.map(function (x, i) { return '<i class="' + (i < QZ.i ? 'done' : i === QZ.i ? 'cur' : '') + '"></i>'; }).join('') + '</div>';
+    h += '<div class="to-card"><div class="to-kind">' + (q.x.sec === 'A' ? 'Aviation d\'affaires' : q.x.sec === 'L' ? 'Aviation de ligne' : 'Ligne et affaires') + '</div><p class="to-stem">' + esc(q.x.q) + '</p><div class="to-opts">' + q.perm.map(function (k, i) {
+      var cls = 'to-o'; if (QZ.checked) cls += i === q.good ? ' good' : i === q.sel ? ' bad' : ' fade';
+      return '<button class="' + cls + '" data-act="enans" data-v="' + i + '"' + (QZ.checked ? ' disabled' : '') + '><span class="L">' + LET[i] + '</span><span>' + esc(q.x.o[k]) + '</span></button>';
+    }).join('') + '</div>';
+    if (QZ.checked) h += '<div class="to-fb ' + (q.sel === q.good ? 'ok' : 'ko') + '"><b>' + (q.sel === q.good ? '✓ Meilleure réponse.' : '✗ La meilleure réponse est ' + LET[q.good] + '.') + '</b> ' + esc(q.x.ex) + '</div><div class="to-go"><button class="gd-btn pri" data-act="ennext">' + (QZ.i < n - 1 ? 'Situation suivante →' : 'Voir le résultat') + '</button></div>';
+    return h + '</div>';
+  }
+  function quizEndHtml() {
+    var n = QZ.qs.length, h = '<div class="to-deb"><span class="to-score">' + Math.round(100 * QZ.ok / n) + ' %</span><div><b>' + QZ.ok + ' / ' + n + ' meilleures réponses</b><small>Situations à revoir ci-dessous</small></div></div>';
+    h += QZ.qs.filter(function (q) { return q.sel !== q.good; }).map(function (q) { return '<div class="to-err"><p>' + esc(q.x.q) + '</p><p class="to-ans">' + esc(q.x.o[q.x.c]) + '</p><p class="gd-note">' + esc(q.x.ex) + '</p></div>'; }).join('');
+    return h + '<div class="gd-acts"><button class="gd-btn pri" data-act="enquiz">Nouveau quiz</button><button class="gd-btn" data-act="enhome">Retour</button></div><p class="gd-note">Réponses attendues fondées sur les principes CRM, le respect des SOP et la culture juste. En sélection, c\'est surtout ta façon de raisonner qui est observée.</p>';
+  }
+  function catName(c) { var r = ''; D().cats.forEach(function (x) { if (x[0] === c) r = x[1]; }); return r; }
+
+  /* ================= affichage ================= */
+  E.persoHtml = function () { st(); return PT ? persoPlayHtml() : PLAST ? persoResultHtml(PLAST) : persoHomeHtml(); };
+  E.entHtml = function () {
+    st();
+    if (view === 'sim' && SIM) return simHtml(); if (view === 'simend' && SIM) return simEndHtml();
+    if (view === 'quiz' && QZ) return quizHtml(); if (view === 'quizend' && QZ) return quizEndHtml();
+    return entHomeHtml();
+  };
+  function render(top) {
+    var e = $('persoApp'), f = $('entApp'), t = e || f; if (!t) return;
+    t.innerHTML = e ? E.persoHtml() : E.entHtml();
+    if (top) { var m = $('gdMain'); if (m) { var r = t.getBoundingClientRect(), mr = m.getBoundingClientRect(); if (r.top < mr.top) m.scrollTop = Math.max(0, m.scrollTop + r.top - mr.top - 16); } }
+    if (f && view === 'sim' && SIM) startTimer(); else stopTimer();
+  }
+  E.render = render;
+  function startTimer() { stopTimer(); timer = setInterval(function () { var c = $('enClock'); if (!c || !SIM) return stopTimer(); c.textContent = mmss(Date.now() - SIM.tq); }, 1000); }
+  function stopTimer() { if (timer) clearInterval(timer); timer = null; }
+
+  E.acts = function () {
+    return {
+      enpstart: function () { E.startPerso(); },
+      enpres: function () { PLAST = st().perso && st().perso.sc; render(true); },
+      enphome: function () { PLAST = null; PT = null; render(true); },
+      enpquit: function () { PT = null; render(true); },
+      enmark: function (b) { E.mark(+b.getAttribute('data-v'), b.getAttribute('data-k')); },
+      enpnext: function () { E.nextBlock(); },
+      enpprev: function () { E.prevBlock(); },
+      ensector: function (b) { var o = st(); sector = b.getAttribute('data-v'); o.sector = sector; save(); render(); },
+      encat: function (b) { cat = b.getAttribute('data-v'); render(); },
+      ensim: function () { E.startSim(); },
+      enshow: function () { if (SIM) { SIM.show = true; render(); } },
+      enrate: function (b) { E.rate(+b.getAttribute('data-v')); },
+      enquiz: function () { E.startQuiz(); },
+      enans: function (b) { E.answer(+b.getAttribute('data-v')); },
+      ennext: function () { E.nextQuiz(); },
+      enhome: function () { view = 'home'; render(true); }
+    };
+  };
+  E.leave = function () { stopTimer(); };
+})(this);
+
+</script>
 <script>/* js/ui/guide.js */
 /* TIFFAN'IR 8.0 — Le guide : la page d'accueil devient un manuel clair, chapitré, avec un bandeau de chapitres à gauche.
  * 0 Introduction · 1 L'avion · 2 Le flow · 3 Les circuits de piste · 4 Le Garmin 1000 · 5 Les vols MEP · 6 Pré-test et test IFR.
@@ -17283,12 +18040,14 @@ TF.DATA.imcPng = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAIyCAYAAAAz
       subs: [{ id: 'trip', t: 'Vol IFR LFBU ⇄ LFBL', d: 'Roulage, départ, ILS à Limoges, retour.' },
         { id: 'ils', t: 'Approche ILS', d: 'Flow chart PDP 3D approach, en 3D.' },
         { id: 'nuls', t: 'L\'IFR pour les nuls', d: 'La réglementation et les réflexes IFR.' }] },
-    { id: 'theo', n: 7, t: 'ATPL et TOEIC', s: 'Théorie et anglais', c: '#8a6a1f',
-      lead: 'La remise à niveau ATPL (RE-CLEAR) et l\'entraînement au TOEIC Listening & Reading.',
+    { id: 'theo', n: 7, t: 'Sélection compagnie', s: 'ATPL, TOEIC, entretien', c: '#8a6a1f',
+      lead: 'Tout pour préparer la sélection : la théorie ATPL (RE-CLEAR), l\'anglais (TOEIC), un test de personnalité et les questions d\'entretien.',
       subs: [{ id: 'atpl', t: 'Test ATPL (RE-CLEAR)', d: 'Mission du jour, 13 matières avec fiches, simulation de sélection, points faibles.' },
-        { id: 'toeic', t: 'Entraîneur TOEIC', d: 'Parties 2 à 7 : écoute avec la voix de l\'appareil, lecture, mini-test et erreurs à revoir.' }] }
+        { id: 'toeic', t: 'Entraîneur TOEIC', d: 'Parties 2 à 7 : écoute avec la voix de l\'appareil, lecture, mini-test et erreurs à revoir.' },
+        { id: 'perso', t: 'Test de personnalité', d: 'Questionnaire type SOSIE : portrait, qualités, défauts et points rédhibitoires en compagnie.' },
+        { id: 'entretien', t: 'Questions d\'entretien', d: 'Ligne ou affaires : questions types, simulation d\'entretien et quiz de mises en situation.' }] }
   ];
-  var TAB2 = { atpl: 'theo/atpl', toeic: 'theo/toeic', avion: 'avion/fiche', tour: 'avion/tour', flow: 'flow/pas', brief: 'flow/brief', mem: 'flow/mem', n1: 'circ/n1', test: 'mep/test' };
+  var TAB2 = { atpl: 'theo/atpl', toeic: 'theo/toeic', perso: 'theo/perso', entretien: 'theo/entretien', avion: 'avion/fiche', tour: 'avion/tour', flow: 'flow/pas', brief: 'flow/brief', mem: 'flow/mem', n1: 'circ/n1', test: 'mep/test' };
   G.chapters = CH;
   function chap(id) { for (var i = 0; i < CH.length; i++) if (CH[i].id === id) return CH[i]; return CH[0]; }
   function sub(c, id) { for (var i = 0; i < c.subs.length; i++) if (c.subs[i].id === id) return c.subs[i]; return c.subs[0]; }
@@ -17309,6 +18068,7 @@ TF.DATA.imcPng = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAIyCAYAAAAz
     ls(LS_ROUTE, G.route);
     closeOthers();
     if (TF.Toeic && G.route !== 'theo/toeic') TF.Toeic.leave();
+    if (TF.Entretien && G.route !== 'theo/entretien') TF.Entretien.leave();
     var e = el(), same = G._shown === G.route && G.visible(), m = K.$('gdMain'), keep = same && m ? m.scrollTop : 0;
     e.className = 'gd'; document.body.classList.add('gd-on');
     e.innerHTML = layout();
@@ -17321,7 +18081,7 @@ TF.DATA.imcPng = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAIyCAYAAAAz
   G.visible = function () { var e = el(); return !!(e && !e.classList.contains('hidden') && e.classList.contains('gd')); };
   G.hide = function () { document.body.classList.remove('gd-on'); };
   /* « Lancer un outil » : quitter le guide (il reviendra au même chapitre) */
-  function leave() { if (TF.Toeic) TF.Toeic.leave(); if (TF.Ess) TF.Ess.close(); G.hide(); }
+  function leave() { if (TF.Toeic) TF.Toeic.leave(); if (TF.Entretien) TF.Entretien.leave(); if (TF.Ess) TF.Ess.close(); G.hide(); }
 
   /* ---------------------------------------------------------------- Mise en page ---------------------------------------------------------------- */
   function pilot() {
@@ -17411,6 +18171,8 @@ TF.DATA.imcPng = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAIyCAYAAAAz
       case 'ifr/nuls': return nulsHtml();
       case 'theo/atpl': return atplHtml();
       case 'theo/toeic': return '<div id="toeicApp">' + (TF.Toeic ? TF.Toeic.html() : '') + '</div>';
+      case 'theo/perso': return '<div id="persoApp">' + (TF.Entretien ? TF.Entretien.persoHtml() : '') + '</div>';
+      case 'theo/entretien': return '<div id="entApp">' + (TF.Entretien ? TF.Entretien.entHtml() : '') + '</div>';
     }
     return '';
   }
@@ -17486,7 +18248,7 @@ TF.DATA.imcPng = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAIyCAYAAAAz
   }
   function atplHtml() {
     var s = TF.Reclear && TF.Reclear.summary(TF.Profiles.current());
-    var h = tool({ icon: 'mep', t: 'RE-CLEAR — remise à niveau ATPL', d: 'Mission du jour, 13 matières avec fiches, simulation de sélection compagnie chronométrée, points faibles.', acts: [['reclear', 'Ouvrir RE-CLEAR']],
+    var h = tool({ icon: 'mep', t: 'RE-CLEAR — remise à niveau ATPL', d: (TF.DATA.reclear ? TF.DATA.reclear.questions.length + ' questions, ' : '') + '13 matières avec fiches, mission du jour, simulation de sélection compagnie chronométrée, points faibles. Les questions jamais vues passent en priorité.', acts: [['reclear', 'Ouvrir RE-CLEAR']],
       note: 'Outil pédagogique privé, non approuvé par l\'EASA, sans lien avec l\'ECQB.' });
     if (s) h += '<div class="gd-kpis"><div><b>' + s.xp + '</b><small>XP RE-CLEAR</small></div><div><b>' + s.streak + '</b><small>jours de série</small></div><div><b>' + (s.acc === null ? '—' : Math.round(s.acc) + ' %') + '</b><small>réussite</small></div><div><b>' + s.sessions + '</b><small>sessions</small></div></div>';
     return h;
@@ -17554,6 +18316,7 @@ TF.DATA.imcPng = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAIyCAYAAAAz
     // contenus de l'ancien « Mon vol » (fiche, tour avion, flow, briefing, mémoire, class test, N-1)
     if (TF.Ess && TF.Ess.tabActs) { var la = TF.Ess.tabActs(); for (var k in la) if (!acts[k]) acts[k] = la[k]; }
     if (TF.Toeic) { var ta = TF.Toeic.acts(); for (var k2 in ta) acts[k2] = ta[k2]; if (K.$('toeicApp') && TF.Toeic.session()) TF.Toeic.render(); }
+    if (TF.Entretien) { var ea = TF.Entretien.acts(); for (var k3 in ea) acts[k3] = ea[k3]; if (K.$('entApp') && TF.Entretien.sim()) TF.Entretien.render(); }
     K.bindActs(e, acts);
     var ph = K.$('gdPhoto'); if (ph) ph.onchange = function () { if (ph.files && ph.files[0]) loadPhoto(ph.files[0]); };
     if (TF.Ess && TF.Ess.afterTab) TF.Ess.afterTab(e);
